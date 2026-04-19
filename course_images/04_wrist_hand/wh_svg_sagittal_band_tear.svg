@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <!-- MC Head Gradient -->
+    <radialGradient id="mcHeadGradient" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#f7ecd0"/>
+      <stop offset="100%" stop-color="#c4a868"/>
+    </radialGradient>
+
+    <!-- Drop Shadow Filter -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+      <feOffset dx="1" dy="1" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Arrow markers -->
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#e8a44a"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#e05555"/>
+    </marker>
+  </defs>
+
+  <!-- Main background -->
+  <rect width="800" height="400" fill="#1a1a2e" rx="10"/>
+
+  <!-- Main Title -->
+  <text x="400" y="28" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700">SAGITTAL BAND INJURY — MCP FLEXION</text>
+  <text x="400" y="44" text-anchor="middle" fill="#8899aa" font-size="10">Short-axis view · Dorsal aspect · Radial sagittal band tear</text>
+
+  <!-- ═══ PANEL A: NORMAL ═══ -->
+  <rect x="20" y="56" width="240" height="280" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+
+  <!-- Panel title -->
+  <text x="140" y="78" text-anchor="middle" fill="#3fb950" font-size="13" font-weight="700">A. NORMAL</text>
+  <text x="140" y="93" text-anchor="middle" fill="#667788" font-size="10">MCP flexion — ED centralized</text>
+
+  <!-- Center reference line -->
+  <line x1="140" y1="105" x2="140" y2="310" stroke="#667788" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+
+  <!-- MC head -->
+  <ellipse cx="140" cy="200" rx="75" ry="68" fill="url(#mcHeadGradient)" stroke="#b8a060" stroke-width="1.5" filter="url(#dropShadow)"/>
+  <text x="140" y="207" text-anchor="middle" fill="#6b5a30" font-size="11" font-weight="600">MC Head</text>
+
+  <!-- Intact sagittal bands -->
+  <path d="M108,120 Q60,160 60,200 Q60,250 80,310" stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" filter="url(#dropShadow)"/>
+  <path d="M172,120 Q220,160 220,200 Q220,250 200,310" stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" filter="url(#dropShadow)"/>
+
+  <!-- Band labels -->
+  <text x="45" y="165" fill="#7ec88b" font-size="9" font-weight="600">Ulnar SB</text>
+  <text x="215" y="165" fill="#7ec88b" font-size="9" font-weight="600">Radial SB</text>
+
+  <!-- ED tendon (centered) -->
+  <ellipse cx="140" cy="120" rx="18" ry="14" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.5" filter="url(#dropShadow)"/>
+  <text x="140" y="125" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">ED</text>
+
+  <!-- ═══ PANEL B: SUBLUXATION ═══ -->
+  <rect x="280" y="56" width="240" height="280" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+
+  <!-- Panel title -->
+  <text x="400" y="78" text-anchor="middle" fill="#e8a44a" font-size="13" font-weight="700">B. SUBLUXATION</text>
+  <text x="400" y="93" text-anchor="middle" fill="#667788" font-size="10">Radial SB tear — ED shifts ulnar</text>
+
+  <!-- Center reference line -->
+  <line x1="400" y1="105" x2="400" y2="310" stroke="#667788" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+
+  <!-- MC head -->
+  <ellipse cx="400" cy="200" rx="75" ry="68" fill="url(#mcHeadGradient)" stroke="#b8a060" stroke-width="1.5" filter="url(#dropShadow)"/>
+  <text x="400" y="207" text-anchor="middle" fill="#6b5a30" font-size="11" font-weight="600">MC Head</text>
+
+  <!-- Intact ulnar sagittal band -->
+  <path d="M368,120 Q320,160 320,200 Q320,250 340,310" stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" filter="url(#dropShadow)"/>
+  <text x="310" y="165" fill="#7ec88b" font-size="9" font-weight="600">Intact</text>
+
+  <!-- Torn radial sagittal band - jagged red line for tear -->
+  <path d="M432,125 Q460,140 470,160 L475,165 L468,170 Q475,180 480,195" stroke="#e05555" stroke-width="6" fill="none" stroke-linecap="round" filter="url(#dropShadow)"/>
+
+  <!-- Tear marker - jagged line annotation -->
+  <path d="M468,165 L475,158 L472,165 L478,162 L472,168 L476,164" stroke="#e05555" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="460" y="145" fill="#e05555" font-size="9" font-weight="600">TEAR</text>
+
+  <!-- Prominent shift arrow -->
+  <path d="M380,110 L355,110" stroke="#e8a44a" stroke-width="3" fill="none" marker-end="url(#arrowOrange)" stroke-linecap="round"/>
+  <text x="365" y="100" text-anchor="middle" fill="#e8a44a" font-size="10" font-weight="700">↓ SHIFT</text>
+
+  <!-- ED tendon (shifted ulnar) -->
+  <ellipse cx="365" cy="120" rx="18" ry="14" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.5" filter="url(#dropShadow)"/>
+  <text x="365" y="125" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">ED</text>
+
+  <!-- ═══ PANEL C: DISLOCATION ═══ -->
+  <rect x="540" y="56" width="240" height="280" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+
+  <!-- Panel title -->
+  <text x="660" y="78" text-anchor="middle" fill="#e05555" font-size="13" font-weight="700">C. DISLOCATION</text>
+  <text x="660" y="93" text-anchor="middle" fill="#667788" font-size="10">Complete tear — ED into gutter</text>
+
+  <!-- Center reference line -->
+  <line x1="660" y1="105" x2="660" y2="310" stroke="#667788" stroke-width="1" stroke-dasharray="4,3" opacity="0.4"/>
+
+  <!-- MC head -->
+  <ellipse cx="660" cy="200" rx="75" ry="68" fill="url(#mcHeadGradient)" stroke="#b8a060" stroke-width="1.5" filter="url(#dropShadow)"/>
+  <text x="660" y="207" text-anchor="middle" fill="#6b5a30" font-size="11" font-weight="600">MC Head</text>
+
+  <!-- Intact ulnar sagittal band (lax) -->
+  <path d="M628,140 Q580,170 580,200 Q580,250 595,310" stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="3,2" opacity="0.7" filter="url(#dropShadow)"/>
+  <text x="570" y="180" fill="#7ec88b" font-size="8" font-weight="600">Lax</text>
+
+  <!-- Completely torn radial sagittal band (retracted) -->
+  <path d="M695,130 Q730,145 740,165" stroke="#e05555" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="3,2" opacity="0.5" filter="url(#dropShadow)"/>
+
+  <!-- Tear marker - jagged line -->
+  <path d="M735,160 L745,152 L740,162 L750,158 L742,168 L748,164" stroke="#e05555" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Large dramatic shift arrow -->
+  <path d="M625,110 Q590,90 560,125" stroke="#e05555" stroke-width="4" fill="none" marker-end="url(#arrowRed)" stroke-linecap="round"/>
+  <text x="580" y="95" text-anchor="middle" fill="#e05555" font-size="11" font-weight="700">↙ LARGE SHIFT</text>
+
+  <!-- ED tendon (fully dislocated into ulnar gutter) -->
+  <ellipse cx="580" cy="170" rx="18" ry="14" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.5" filter="url(#dropShadow)"/>
+  <text x="580" y="175" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">ED</text>
+
+  <!-- Gutter label -->
+  <text x="545" y="190" fill="#e05555" font-size="9" font-weight="600">Ulnar gutter</text>
+
+  <!-- ═══ CLINICAL NOTE BAR ═══ -->
+  <rect x="20" y="346" width="760" height="42" rx="6" fill="#1a2838" stroke="#2a4a5a" stroke-width="1.2"/>
+  <text x="38" y="368" fill="#5bb8e8" font-size="11" font-weight="700">Clinical Note:</text>
+  <text x="155" y="368" fill="#aabbcc" font-size="10">Dynamic assessment with MCP flexion is essential — subluxation may reduce in extension and only manifest during active flexion.</text>
+
+  <!-- Attribution -->
+  <text x="400" y="395" text-anchor="middle" fill="#445566" font-size="8">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

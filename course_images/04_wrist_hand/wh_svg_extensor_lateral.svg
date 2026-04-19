@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <!-- Drop shadow filter for bones -->
+    <filter id="ds">
+      <feDropShadow dx="1" dy="1.5" stdDeviation="2" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+
+    <!-- Bone gradient fill -->
+    <linearGradient id="boneGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0c890"/>
+      <stop offset="50%" stop-color="#f5e6c0"/>
+      <stop offset="100%" stop-color="#e0c890"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="860" height="420" fill="#1a1a2e" rx="10"/>
+
+  <!-- Title -->
+  <text x="430" y="32" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700">EXTENSOR APPARATUS — LATERAL VIEW</text>
+  <text x="430" y="50" text-anchor="middle" fill="#8899aa" font-size="10">Radial side · Dorsal at top · Finger extended</text>
+
+  <!-- ═══ BONES ═══ -->
+  <!-- Distal Phalanx (smaller, tapered) -->
+  <path d="M 40,190 L 40,230 Q 40,245 55,245 L 85,245 Q 100,245 100,230 L 100,190 Q 100,170 70,165 Q 40,170 40,190 Z"
+        fill="url(#boneGradient)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="70" y="215" text-anchor="middle" fill="#6b5a30" font-size="12" font-weight="700">DP</text>
+
+  <!-- Middle Phalanx (longest) -->
+  <rect x="155" y="180" width="200" height="75" rx="12" fill="url(#boneGradient)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="255" y="220" text-anchor="middle" fill="#6b5a30" font-size="12" font-weight="700">MP</text>
+
+  <!-- Proximal Phalanx (longest) -->
+  <rect x="400" y="175" width="220" height="85" rx="14" fill="url(#boneGradient)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="510" y="223" text-anchor="middle" fill="#6b5a30" font-size="12" font-weight="700">PP</text>
+
+  <!-- Metacarpal (wider) -->
+  <path d="M 655,168 L 800,168 Q 825,168 825,190 L 825,230 Q 825,252 800,252 L 655,252 Q 635,252 635,230 L 635,190 Q 635,168 655,168 Z"
+        fill="url(#boneGradient)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="730" y="217" text-anchor="middle" fill="#6b5a30" font-size="12" font-weight="700">MC</text>
+
+  <!-- Joint spaces -->
+  <rect x="105" y="180" width="48" height="75" rx="6" fill="#2a2a40" stroke="#555" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="129" y="222" text-anchor="middle" fill="#667" font-size="8" font-weight="600">DIP</text>
+
+  <rect x="360" y="177" width="38" height="81" rx="6" fill="#2a2a40" stroke="#555" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="379" y="223" text-anchor="middle" fill="#667" font-size="8" font-weight="600">PIP</text>
+
+  <rect x="625" y="168" width="28" height="84" rx="6" fill="#2a2a40" stroke="#555" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="639" y="214" text-anchor="middle" fill="#667" font-size="8" font-weight="600">MCP</text>
+
+  <!-- ═══ ED TENDON (main line, dorsal surface) ═══ -->
+  <path d="M 820,152 L 600,150 Q 575,150 510,148 Q 400,145 355,140 Q 255,132 160,128 Q 100,126 70,158"
+        stroke="#4a90d9" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.95"/>
+
+  <!-- ═══ TRIFURCATION POINT (more prominent) ═══ -->
+  <circle cx="410" cy="145" r="10" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4,3" opacity="0.9"/>
+  <circle cx="410" cy="145" r="6" fill="#4a90d9" opacity="0.6"/>
+
+  <!-- ═══ CENTRAL SLIP (branch down to PIP insertion) ═══ -->
+  <path d="M 410,145 L 385,152 Q 378,160 378,178"
+        stroke="#4a90d9" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Insertion marker -->
+  <circle cx="378" cy="177" r="5" fill="#4a90d9" stroke="#fff" stroke-width="1.5"/>
+
+  <!-- ═══ LATERAL BANDS (continue past PIP) ═══ -->
+  <path d="M 410,145 Q 375,132 310,125 Q 245,118 170,122 Q 130,125 90,155"
+        stroke="#5bb8e8" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="8,4" opacity="0.85"/>
+
+  <!-- ═══ TERMINAL TENDON (inserts at DP) ═══ -->
+  <circle cx="70" cy="168" r="5" fill="#5bb8e8" stroke="#fff" stroke-width="1.5"/>
+
+  <!-- ═══ TRIANGULAR LIGAMENT (connecting lateral bands at DIP) ═══ -->
+  <path d="M 120,130 Q 130,110 140,130" stroke="#e05555" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 120,130 Q 130,112 140,130 Z" fill="#e05555" opacity="0.18"/>
+
+  <!-- ═══ OBLIQUE RETINACULAR LIGAMENT (Landsmeer) ═══ -->
+  <path d="M 140,270 Q 215,248 320,190 Q 368,165 390,150"
+        stroke="#e8a44a" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- ═══ TRANSVERSE RETINACULAR LIGAMENT ═══ -->
+  <path d="M 365,275 Q 375,248 385,195"
+        stroke="#c084d9" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- ═══ SAGITTAL BAND (at MCP level) ═══ -->
+  <path d="M 620,140 Q 628,175 635,220 Q 638,270 638,295"
+        stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- ═══ INTRINSIC MUSCLES (lumbrical/interossei contribution) ═══ -->
+  <path d="M 638,295 Q 590,280 520,255 Q 470,235 420,205 Q 395,188 380,165"
+        stroke="#d47090" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- LABELS WITH LEADER LINES (NO OVERLAPS)                     -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+
+  <!-- ED Tendon label (top right) -->
+  <line x1="700" y1="150" x2="740" y2="110" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="742" y="108" fill="#4a90d9" font-size="11" font-weight="700">ED Tendon</text>
+
+  <!-- Trifurcation label (top center-right) -->
+  <line x1="410" y1="135" x2="420" y2="85" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="422" y="83" fill="#ccc" font-size="11" font-weight="700">Trifurcation</text>
+  <text x="422" y="96" fill="#8899aa" font-size="9">(→ 3 distal branches)</text>
+
+  <!-- Central Slip label (top left-center) -->
+  <line x1="378" y1="177" x2="320" y2="85" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="260" y="72" fill="#4a90d9" font-size="11" font-weight="700">Central Slip</text>
+  <text x="260" y="85" fill="#8899aa" font-size="9">inserts base MP</text>
+
+  <!-- Lateral Band label (left side) -->
+  <line x1="130" y1="125" x2="75" y2="70" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="45" y="65" fill="#5bb8e8" font-size="11" font-weight="700">Lateral Band</text>
+
+  <!-- Terminal Tendon label (far left) -->
+  <line x1="70" y1="168" x2="50" y2="280" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="20" y="298" text-anchor="start" fill="#5bb8e8" font-size="11" font-weight="700">Terminal Tendon</text>
+  <text x="20" y="311" text-anchor="start" fill="#8899aa" font-size="9">inserts base DP</text>
+
+  <!-- Triangular Ligament label (upper left) -->
+  <line x1="130" y1="120" x2="130" y2="55" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="130" y="52" text-anchor="middle" fill="#e05555" font-size="11" font-weight="700">Triangular Lig</text>
+
+  <!-- Oblique Retinacular label (bottom center-left) -->
+  <line x1="220" y1="270" x2="220" y2="330" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="220" y="345" text-anchor="middle" fill="#e8a44a" font-size="11" font-weight="700">Oblique Retinacular</text>
+  <text x="220" y="360" text-anchor="middle" fill="#e8a44a" font-size="10">Lig (Landsmeer)</text>
+
+  <!-- Transverse Retinacular label (bottom center) -->
+  <line x1="385" y1="275" x2="385" y2="330" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="385" y="345" text-anchor="middle" fill="#c084d9" font-size="11" font-weight="700">Transverse Retinacular</text>
+  <text x="385" y="360" text-anchor="middle" fill="#c084d9" font-size="10">Ligament</text>
+
+  <!-- Sagittal Band label (right side) -->
+  <line x1="638" y1="270" x2="715" y2="330" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="730" y="345" fill="#7ec88b" font-size="11" font-weight="700">Sagittal Band</text>
+
+  <!-- Intrinsic Muscles label (bottom right) -->
+  <line x1="550" y1="250" x2="600" y2="330" stroke="#aaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="615" y="345" fill="#d47090" font-size="11" font-weight="700">Lumbrical /</text>
+  <text x="615" y="360" fill="#d47090" font-size="11" font-weight="700">Interossei</text>
+
+  <!-- ═══ LEGEND BOX ═══ -->
+  <rect x="25" y="325" width="220" height="80" rx="8" fill="#111122" stroke="#333" stroke-width="1.2" filter="url(#ds)"/>
+  <text x="38" y="343" fill="#bbb" font-size="11" font-weight="700">LEGEND</text>
+
+  <!-- ED Tendon -->
+  <line x1="38" y1="358" x2="56" y2="358" stroke="#4a90d9" stroke-width="4"/>
+  <text x="62" y="362" fill="#aaa" font-size="10">ED Tendon / Central Slip</text>
+
+  <!-- Lateral Bands -->
+  <line x1="38" y1="375" x2="56" y2="375" stroke="#5bb8e8" stroke-width="4" stroke-dasharray="5,3"/>
+  <text x="62" y="379" fill="#aaa" font-size="10">Lateral Bands / Terminal</text>
+
+  <!-- Sagittal Band -->
+  <line x1="38" y1="392" x2="56" y2="392" stroke="#7ec88b" stroke-width="4"/>
+  <text x="62" y="396" fill="#aaa" font-size="10">Sagittal Band</text>
+
+  <!-- Additional Legend (right side) -->
+  <rect x="260" y="325" width="240" height="80" rx="8" fill="#111122" stroke="#333" stroke-width="1.2" filter="url(#ds)"/>
+
+  <!-- Oblique Retinacular -->
+  <line x1="273" y1="343" x2="291" y2="343" stroke="#e8a44a" stroke-width="4"/>
+  <text x="297" y="347" fill="#aaa" font-size="10">Oblique Retinacular Lig</text>
+
+  <!-- Transverse Retinacular -->
+  <line x1="273" y1="360" x2="291" y2="360" stroke="#c084d9" stroke-width="4"/>
+  <text x="297" y="364" fill="#aaa" font-size="10">Transverse Retinacular</text>
+
+  <!-- Triangular Ligament -->
+  <line x1="273" y1="377" x2="291" y2="377" stroke="#e05555" stroke-width="4"/>
+  <text x="297" y="381" fill="#aaa" font-size="10">Triangular Lig</text>
+
+  <!-- Intrinsic Muscles -->
+  <line x1="273" y1="394" x2="291" y2="394" stroke="#d47090" stroke-width="4"/>
+  <text x="297" y="398" fill="#aaa" font-size="10">Intrinsic Muscles</text>
+
+  <!-- Attribution -->
+  <text x="430" y="410" text-anchor="middle" fill="#445566" font-size="8">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

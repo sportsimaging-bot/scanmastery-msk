@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScanMastery: MSK Ultrasound — SonoAtlas Scan Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0F16;--surface:#0F172A;--card:#111827;--card-hover:#1a2332;--border:rgba(255,255,255,0.08);--border-accent:rgba(14,165,214,0.25);--accent:#0EA5D6;--accent-dim:rgba(14,165,214,0.08);--accent-glow:rgba(14,165,214,0.15);--teal:#14B8A6;--amber:#EEB430;--red:#EF4444;--green:#22C55E;--purple:#A78BFA;--text:#E2E8F0;--text-muted:#94A3B8;--text-dim:#64748B;--white:#FFFFFF;--font:'Open Sans',-apple-system,BlinkMacSystemFont,sans-serif;--radius:12px;--radius-sm:8px;--radius-xs:6px;--max-width:960px;--transition:0.25s ease}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;padding-top:40px}img{max-width:100%;display:block}a{color:var(--accent);text-decoration:none;transition:color var(--transition)}a:hover{color:#3CBDE8}
+
+.back-bar{position:fixed;top:0;left:0;right:0;z-index:10001;height:36px;background:rgba(11,15,22,0.98);backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,0.06);font-size:13px}.back-bar a{color:var(--accent);font-weight:600;display:flex;align-items:center;gap:6px}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:32px 24px 80px}
+
+.course-hero{text-align:center;padding:60px 0 48px;border-bottom:1px solid var(--border)}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--amber);background:rgba(238,180,48,0.1);padding:6px 18px;border-radius:24px;margin-bottom:20px}
+.course-hero h1{font-size:36px;font-weight:700;color:var(--white);margin-bottom:12px}
+.course-hero .subtitle{font-size:16px;color:var(--text-muted);max-width:700px;margin:0 auto 24px;line-height:1.7}
+.exam-alignment{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.exam-tag{font-size:11px;font-weight:600;padding:3px 10px;border-radius:12px;border:1px solid}
+.exam-tag.ardms{color:var(--accent);border-color:var(--accent);background:var(--accent-dim)}
+.exam-tag.sc{color:var(--teal);border-color:var(--teal);background:rgba(20,184,166,0.08)}
+.exam-tag.arrt{color:var(--purple);border-color:var(--purple);background:rgba(167,139,250,0.08)}
+.exam-tag.intl{color:var(--amber);border-color:var(--amber);background:rgba(238,180,48,0.08)}
+
+.course-stats{display:flex;justify-content:center;gap:32px;margin-top:28px;flex-wrap:wrap}
+.stat{text-align:center}
+.stat-value{font-size:28px;font-weight:700;color:var(--accent)}
+.stat-label{font-size:11px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-top:2px}
+
+.section-divider{display:flex;align-items:center;gap:12px;margin:48px 0 20px;padding-left:4px}
+.section-divider .divider-line{flex:1;height:1px;background:var(--border)}
+.section-divider .divider-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);white-space:nowrap}
+.section-divider .divider-accent{color:var(--accent)}
+
+.module-grid{display:grid;gap:12px}
+.module-card{display:flex;align-items:center;gap:16px;padding:20px 24px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);text-decoration:none;transition:all var(--transition)}
+.module-card:hover{border-color:var(--accent);background:var(--card-hover);transform:translateX(4px)}
+.module-num{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:var(--accent-dim);color:var(--accent);font-size:16px;font-weight:700;flex-shrink:0;transition:all var(--transition)}
+.module-card:hover .module-num{background:var(--accent);color:var(--white)}
+.module-info{flex:1;min-width:0}
+.module-title{font-size:15px;font-weight:600;color:var(--white);margin-bottom:4px}
+.module-desc{font-size:13px;color:var(--text-muted);line-height:1.5}
+.module-meta{display:flex;gap:12px;margin-top:8px;flex-wrap:wrap}
+.module-meta-tag{font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px;text-transform:uppercase;letter-spacing:0.5px}
+.module-meta-tag.sections{color:var(--accent);background:var(--accent-dim)}
+.module-meta-tag.quiz{color:var(--teal);background:rgba(20,184,166,0.08)}
+.module-meta-tag.interactive{color:var(--purple);background:rgba(167,139,250,0.08)}
+.module-arrow{color:var(--text-dim);font-size:18px;flex-shrink:0;transition:color var(--transition)}
+.module-card:hover .module-arrow{color:var(--accent)}
+
+h2{font-size:22px;font-weight:700;color:var(--white);margin:48px 0 8px;display:flex;align-items:center;gap:12px}
+h2 .section-icon{font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:4px 10px;border-radius:var(--radius-xs)}
+.section-desc{font-size:15px;color:var(--text-muted);margin-bottom:24px;line-height:1.7}
+h3{font-size:16px;font-weight:600;color:var(--white);margin:32px 0 12px;padding-left:12px;border-left:3px solid var(--amber)}
+
+.table-wrap{overflow-x:auto;margin:20px 0;border-radius:var(--radius-sm);border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead{background:var(--surface)}
+th{padding:12px 16px;text-align:left;font-weight:600;color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid var(--border)}
+td{padding:10px 16px;border-bottom:1px solid var(--border);color:var(--text-muted)}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:var(--accent-dim)}
+td strong{color:var(--text)}
+
+.callout{border-radius:var(--radius);padding:20px 24px;margin:20px 0;border-left:4px solid}
+.callout.tip{background:rgba(14,165,214,0.06);border-color:var(--accent)}
+.callout.pearl{background:rgba(238,180,48,0.06);border-color:var(--amber)}
+.callout-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}
+.callout.tip .callout-label{color:var(--accent)}
+.callout.pearl .callout-label{color:var(--amber)}
+
+.copyright-bar{text-align:center;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:32px;color:var(--text-dim);font-size:11px;letter-spacing:0.5px}
+.copyright-bar a{color:var(--amber);font-weight:600}
+.footer-note{text-align:center;padding:48px 0 24px;border-top:1px solid var(--border);margin-top:48px;color:var(--text-dim);font-size:13px}
+.footer-note a{color:var(--amber)}
+
+@media(max-width:700px){.course-hero h1{font-size:26px}.module-card{padding:16px}.module-num{width:36px;height:36px;font-size:13px}.course-stats{gap:20px}}
+.container{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+</style>
+</head>
+<body>
+
+<div class="back-bar">
+  <a href="/scan-academy"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0EA5D6" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Back to Courses</a>
+  <span style="color:#64748B;font-size:12px;">|</span>
+  <span style="color:#94A3B8;font-size:12px;">SonoAtlas Scan Academy</span>
+</div>
+
+<div class="container">
+
+<!-- HERO — Compact Card -->
+<section style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 28px;margin-bottom:24px">
+  <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+    <div style="flex:1;min-width:200px">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px">
+        <h1 style="font-size:20px;font-weight:700;color:var(--white);margin:0">ScanMastery: MSK Ultrasound</h1>
+        <span style="font-size:10px;font-weight:600;color:var(--amber);background:rgba(238,180,48,0.1);padding:3px 10px;border-radius:12px;white-space:nowrap">ScanMastery</span>
+      </div>
+      <div style="font-size:12px;font-style:italic;color:var(--text-muted);margin-bottom:6px;letter-spacing:0.2px">Curated by Jag Dhanju &mdash; SonoAtlas</div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--text-muted)">
+        <span style="color:var(--accent);font-weight:600">10 Modules</span>
+        <span style="color:var(--dim)">&bull;</span>
+        <span>185+ Questions</span>
+        <span style="color:var(--dim)">&bull;</span>
+        <span>ARDMS MSKS</span>
+        <span style="color:var(--dim)">&bull;</span>
+        <span>Sonography Canada</span>
+        <span style="color:var(--dim)">&bull;</span>
+        <span>ARRT Sonography</span>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;flex-shrink:0">
+      <a id="resume-btn" href="#" style="display:none;align-items:center;gap:6px;padding:10px 20px;background:rgba(34,197,94,0.1);color:#22C55E;font-size:13px;font-weight:700;border-radius:var(--radius-sm);border:1px solid rgba(34,197,94,0.3);text-decoration:none;transition:all 0.25s ease;white-space:nowrap" onmouseover="this.style.background='rgba(34,197,94,0.18)'" onmouseout="this.style.background='rgba(34,197,94,0.1)'"><span id="resume-label">Continue</span> &#8594;</a>
+      <a href="msk_foundations_tab1.html" style="display:inline-block;background:linear-gradient(135deg,#0EA5D6,#0EA5D6);color:#0B0F16;padding:10px 24px;border-radius:var(--radius-sm);font-weight:700;font-size:13px;text-decoration:none;transition:all 0.25s ease">Start Course &#8594;</a>
+    </div>
+  </div>
+</section>
+
+<!-- INTENDED AUDIENCE -->
+<section style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 28px;margin-bottom:16px">
+  <h2 style="font-size:15px;font-weight:700;color:var(--white);margin:0 0 10px 0;letter-spacing:0.3px">Who this course is for</h2>
+  <p style="font-size:14px;line-height:1.7;color:var(--text-muted);margin:0">This course is for anyone who works with, or is learning, musculoskeletal ultrasound &mdash; sonographers, physicians, physiotherapists, students, and other MSK clinicians. Its primary purpose is to build a strong foundation in MSK ultrasound anatomy, physics, scanning technique, and pathology the way a working clinician needs to know it. Because those foundations are also what every major certification tests, the course serves as thorough exam preparation as a natural consequence &mdash; not the other way around. All content is intentionally comprehensive and fully open; learners from different backgrounds benefit from every section.</p>
+</section>
+
+<!-- A LIVING COURSE -->
+<section style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 28px;margin-bottom:24px">
+  <h2 style="font-size:15px;font-weight:700;color:var(--white);margin:0 0 10px 0;letter-spacing:0.3px">A living course</h2>
+  <p style="font-size:14px;line-height:1.7;color:var(--text-muted);margin:0 0 10px 0">Musculoskeletal ultrasound keeps moving &mdash; new thresholds, new techniques, and new pathology cases enter the literature every year. This course updates with it. Cases, measurements, and references are revised as evidence evolves and as learners send us questions that uncover gaps worth filling.</p>
+  <p style="font-size:12px;color:var(--text-dim);margin:0;letter-spacing:0.3px"><strong style="color:var(--amber);font-weight:700">Version 2026.1</strong> &middot; Last updated 18 April 2026</p>
+</section>
+
+<!-- FOUNDATIONS -->
+<div class="section-divider">
+  <span class="divider-label divider-accent">Foundations</span>
+  <div class="divider-line"></div>
+</div>
+<div class="module-grid">
+
+  <a class="module-card" href="msk_foundations_tab1.html">
+    <div class="module-num">01</div>
+    <div class="module-info">
+      <div class="module-title">MSK Physics, Tissue Characterization &amp; Scanning Principles</div>
+      <div class="module-desc">High-frequency transducer selection, tissue echogenicity spectrum, anisotropy mastery, Doppler modes, elastography, dynamic scanning, patient positioning, measurement technique, documentation standards, and artifacts.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">12 Sections</span>
+        <span class="module-meta-tag quiz">15-Q Quiz</span>
+        <span class="module-meta-tag interactive">Tissue Echogenicity Trainer</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+</div>
+
+<!-- UPPER LIMB -->
+<div class="section-divider">
+  <span class="divider-label divider-accent">Upper Limb</span>
+  <div class="divider-line"></div>
+</div>
+<div class="module-grid">
+
+  <a class="module-card" href="msk_shoulder_tab2.html">
+    <div class="module-num">02</div>
+    <div class="module-info">
+      <div class="module-title">Shoulder &mdash; Rotator Cuff, Biceps, Labrum &amp; AC Joint</div>
+      <div class="module-desc">ABSIS scanning protocol, rotator cuff anatomy and pathology, supraspinatus tear signs (Naked Tuberosity, Cartilage Interface, Deltoid Herniation), biceps tendon, labral assessment, AC joint, impingement, and calcific tendinopathy.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">14 Sections</span>
+        <span class="module-meta-tag quiz">20-Q Quiz</span>
+        <span class="module-meta-tag interactive">Rotator Cuff Tear Classifier</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+  <a class="module-card" href="msk_elbow_tab3.html">
+    <div class="module-num">03</div>
+    <div class="module-info">
+      <div class="module-title">Elbow &mdash; Tendons, Ligaments, Nerves &amp; Dynamic Testing</div>
+      <div class="module-desc">4-region, 10-step protocol (Jag Dhanju method), lateral/medial epicondylitis, UCL with valgus stress testing, ulnar nerve at 5 entrapment sites, distal biceps, triceps, SWE, and interventional guidance.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">14 Sections</span>
+        <span class="module-meta-tag quiz">20-Q Quiz</span>
+        <span class="module-meta-tag interactive">UCL Stress Test Simulator</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+  <a class="module-card" href="msk_wrist_hand_tab4.html">
+    <div class="module-num">04</div>
+    <div class="module-info">
+      <div class="module-title">Wrist, Hand &amp; Carpal Tunnel</div>
+      <div class="module-desc">Carpal tunnel anatomy and CTS grading (&Delta;CSA, WFR, severity classification), 6 dorsal compartments, de Quervain's, trigger finger, ganglion cysts, rheumatoid hand with OMERACT scoring, and wrist joint assessment.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">12 Sections</span>
+        <span class="module-meta-tag quiz">15-Q Quiz</span>
+        <span class="module-meta-tag interactive">CTS Severity Calculator</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+</div>
+
+<!-- LOWER LIMB -->
+<div class="section-divider">
+  <span class="divider-label divider-accent">Lower Limb</span>
+  <div class="divider-line"></div>
+</div>
+<div class="module-grid">
+
+  <a class="module-card" href="msk_hip_pelvis_tab5.html">
+    <div class="module-num">05</div>
+    <div class="module-info">
+      <div class="module-title">Hip, Pelvis &amp; Groin</div>
+      <div class="module-desc">Hip anterior recess effusion assessment, greater trochanteric pain syndrome, gluteal tendinopathy grading, snapping hip syndromes (dynamic), hamstring origin, sciatic nerve, athletic pubalgia, and ischiofemoral impingement.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">12 Sections</span>
+        <span class="module-meta-tag quiz">15-Q Quiz</span>
+        <span class="module-meta-tag interactive">Hip Effusion Trainer</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+  <a class="module-card" href="msk_knee_tab6.html">
+    <div class="module-num">06</div>
+    <div class="module-info">
+      <div class="module-title">Knee &mdash; Tendons, Ligaments, Menisci &amp; Bursae</div>
+      <div class="module-desc">Four-compartment approach, suprapatellar effusion, quadriceps and patellar tendons (Jumper&rsquo;s Knee), MCL/LCL injury grading, meniscal extrusion, Baker&rsquo;s cyst, OA cartilage grading, and common peroneal nerve.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">14 Sections</span>
+        <span class="module-meta-tag quiz">20-Q Quiz</span>
+        <span class="module-meta-tag interactive">Knee Effusion Grading Trainer</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+  <a class="module-card" href="msk_ankle_foot_tab7.html">
+    <div class="module-num">07</div>
+    <div class="module-info">
+      <div class="module-title">Ankle, Foot &amp; Achilles</div>
+      <div class="module-desc">Achilles 3-zone assessment with &Ouml;hberg scoring, peroneal tendon subluxation, ATFL/CFL tears with anterior drawer test, posterior tibialis dysfunction, plantar fasciitis, Morton&rsquo;s neuroma, and crystal arthropathy at the foot.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">13 Sections</span>
+        <span class="module-meta-tag quiz">15-Q Quiz</span>
+        <span class="module-meta-tag interactive">Achilles Measurement Trainer</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+</div>
+
+<!-- SPECIALTY -->
+<div class="section-divider">
+  <span class="divider-label divider-accent">Specialty</span>
+  <div class="divider-line"></div>
+</div>
+<div class="module-grid">
+
+  <a class="module-card" href="msk_rheumatology_tab8.html">
+    <div class="module-num">08</div>
+    <div class="module-info">
+      <div class="module-title">Rheumatology &mdash; Inflammatory Arthropathy, Scoring &amp; Disease Monitoring</div>
+      <div class="module-desc">OMERACT ultrasound definitions, EULAR-OMERACT synovitis scoring (GS + PD 0&ndash;3), tenosynovitis and enthesitis grading (9 elementary lesions), RA vs PsA differentiation, gout &amp; CPPD, MASEI index, and multi-joint assessment dashboards.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">12 Sections</span>
+        <span class="module-meta-tag quiz">20-Q Quiz</span>
+        <span class="module-meta-tag interactive">OMERACT Synovitis Scorer</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+  <a class="module-card" href="msk_sports_medicine_tab9.html">
+    <div class="module-num">09</div>
+    <div class="module-info">
+      <div class="module-title">Sports Medicine &mdash; Muscle Injuries, Interventions &amp; Advanced Topics</div>
+      <div class="module-desc">Muscle strain classification (Grade I&ndash;III), sport-specific injury patterns, tendinopathy continuum, US-guided injections (in-plane/out-of-plane), PRP, nerve entrapment review, pediatric sports injuries, soft tissue masses, and foreign body detection.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">13 Sections</span>
+        <span class="module-meta-tag quiz">20-Q Quiz</span>
+        <span class="module-meta-tag interactive">Muscle Injury Classifier</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+</div>
+
+<!-- REVIEW -->
+<div class="section-divider">
+  <span class="divider-label divider-accent">Review &amp; Exam Prep</span>
+  <div class="divider-line"></div>
+</div>
+<div class="module-grid">
+
+  <a class="module-card" href="msk_exam_review_tab10.html">
+    <div class="module-num">10</div>
+    <div class="module-info">
+      <div class="module-title">Case Studies, Protocols &amp; Certification Exam Review</div>
+      <div class="module-desc">ARDMS MSKS domain deep dive, international certification comparison, quick protocol reference cards for all joints, normal values master table, grading systems master reference, 5 clinical case studies, and a 30-question domain-weighted practice exam.</div>
+      <div class="module-meta">
+        <span class="module-meta-tag sections">11 Sections</span>
+        <span class="module-meta-tag quiz">30-Q Practice Exam</span>
+        <span class="module-meta-tag interactive">Domain-Weighted Scoring</span>
+      </div>
+    </div>
+    <span class="module-arrow">&#8594;</span>
+  </a>
+
+</div>
+
+<!-- ARDMS DOMAIN MAP -->
+<h2><span class="section-icon">&#9635;</span> ARDMS MSKS Exam Domain Coverage</h2>
+<p class="section-desc">Every tab is mapped to the ARDMS MSKS exam content domains, ensuring comprehensive coverage across all four tested areas.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Domain</th><th>Weight</th><th>Primary Tabs</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>General Anatomy &amp; Physiology</strong></td><td>33%</td><td>Tabs 1, 2, 3, 4, 5, 6, 7</td></tr>
+<tr><td><strong>General Pathology</strong></td><td>42%</td><td>Tabs 2, 3, 4, 5, 6, 7, 8, 9</td></tr>
+<tr><td><strong>Protocols &amp; Integration of Data</strong></td><td>21%</td><td>Tabs 1, 2&ndash;7, 10</td></tr>
+<tr><td><strong>Interventional Procedures</strong></td><td>4%</td><td>Tab 9</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- RELEVANCE HIGHLIGHTER GUIDE -->
+<h2><span class="section-icon">&#9670;</span> Who This Course Serves</h2>
+<p class="section-desc">Every tab is tagged so you can see at a glance which sections map most directly to your practice. Content is never hidden &mdash; the highlighter simply draws your eye to what is most relevant, and you can ignore it and read the whole tab end-to-end any time.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Audience</th><th>What gets highlighted for you</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>All Learners</strong></td><td>No highlights &mdash; the course reads uniformly from start to finish</td></tr>
+<tr><td><strong>Student</strong></td><td>Core concepts, anatomy, measurement technique, exam preparation</td></tr>
+<tr><td><strong>Sonographer</strong></td><td>Scanning protocols, documentation, optimization, pitfalls</td></tr>
+<tr><td><strong>MSK Specialist</strong></td><td>Advanced pathology, rare conditions, surgical correlation, research</td></tr>
+<tr><td><strong>Sports Medicine</strong></td><td>Athletic injuries, dynamic testing, return-to-play, sport-specific patterns</td></tr>
+<tr><td><strong>Rheumatology</strong></td><td>Inflammatory arthropathy, OMERACT scoring, treatment monitoring</td></tr>
+<tr><td><strong>ER / POCUS</strong></td><td>Focused exams, fracture detection, effusion, tendon rupture, rapid assessment</td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- INTERNATIONAL CREDENTIALING -->
+<h3>International Standards &amp; Credentialing Bodies</h3>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Organization</th><th>Region</th><th>MSK Relevance</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>ARDMS</strong></td><td>USA / International</td><td>RMSKS credential &mdash; primary MSK sonography certification</td></tr>
+<tr><td><strong>ACR</strong></td><td>USA</td><td>RhMSUS &mdash; rheumatology MSK US competency certification</td></tr>
+<tr><td><strong>AIUM</strong></td><td>USA</td><td>Practice parameters, accreditation, terminology consensus</td></tr>
+<tr><td><strong>Sonography Canada</strong></td><td>Canada</td><td>CRGS generalist with MSK competencies</td></tr>
+<tr><td><strong>ESSR</strong></td><td>Europe</td><td>Technical US guidelines per joint, clinical consensus</td></tr>
+<tr><td><strong>EULAR</strong></td><td>Europe</td><td>Standardized procedures, reporting, course curricula</td></tr>
+<tr><td><strong>OMERACT</strong></td><td>International</td><td>Ultrasound definitions &amp; scoring for rheumatic diseases</td></tr>
+<tr><td><strong>EFSUMB</strong></td><td>Europe</td><td>MSK ultrasound guidelines</td></tr>
+<tr><td><strong>BMUS</strong></td><td>UK</td><td>Professional practice &amp; MSK injection guidance</td></tr>
+<tr><td><strong>ASAR</strong></td><td>Australia/NZ</td><td>MSK interventions certificate, accreditation</td></tr>
+<tr><td><strong>BSR</strong></td><td>UK</td><td>Ultrasound competency outcomes &amp; training</td></tr>
+<tr><td><strong>Ontario Health</strong></td><td>Ontario, Canada</td><td>Provincial imaging quality standards</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout pearl">
+<div class="callout-label">Course Blueprint</div>
+<p style="font-size:14px;color:var(--text-muted);line-height:1.7;">This course was built using the clinical teaching methodology and scanning protocols of <strong style="color:var(--white)">Jag Dhanju, DMS</strong> (CCMSU Medical Imaging, Toronto) as the depth and quality standard for every tab. International research from ARDMS, EULAR, OMERACT, ESSR, AIUM, ACR, BMUS, ASAR, EFSUMB, Sonography Canada, BSR, and Ontario Health was integrated to create a comprehensive, globally relevant MSK education resource.</p>
+</div>
+
+<div class="callout tip">
+<div class="callout-label">SonaCalc Integration</div>
+<p style="font-size:14px;color:var(--text-muted);line-height:1.7;">Throughout this course, you&rsquo;ll find references to <strong style="color:var(--white)">SonaCalc MSK Edition</strong> &mdash; including the Modified &Ouml;hberg Score, EULAR-OMERACT Synovitis Scorer, OMERACT Tenosynovitis Tool, and Multi-Joint Assessment Dashboard. These clinical calculators complement the educational content and are available for use in your daily practice.</p>
+</div>
+
+<!-- FOOTER -->
+<div class="copyright-bar">
+  &copy; 2026 <a href="#">SonoAtlas</a> &mdash; Scan Academy &bull; MSK Ultrasound Course &bull; All rights reserved. Unauthorized reproduction prohibited.
+</div>
+
+</div><!-- /container -->
+
+<script>
+(function() {
+  var STORAGE_KEY = 'sonoatlas_msk_progress';
+  var MODULE_NAMES = {
+    'msk_foundations_tab1.html': 'Module 01 — MSK Physics, Tissue Characterization & Scanning Principles',
+    'msk_shoulder_tab2.html': 'Module 02 — Shoulder - Rotator Cuff, Biceps, Labrum & AC Joint',
+    'msk_elbow_tab3.html': 'Module 03 — Elbow - Tendons, Ligaments, Nerves & Dynamic Testing',
+    'msk_wrist_hand_tab4.html': 'Module 04 — Wrist, Hand & Carpal Tunnel',
+    'msk_hip_pelvis_tab5.html': 'Module 05 — Hip, Pelvis & Groin',
+    'msk_knee_tab6.html': 'Module 06 — Knee - Tendons, Ligaments, Menisci & Bursae',
+    'msk_ankle_foot_tab7.html': 'Module 07 — Ankle, Foot & Achilles',
+    'msk_rheumatology_tab8.html': 'Module 08 — Rheumatology - Inflammatory Arthropathy, Scoring & Disease Monitoring',
+    'msk_sports_medicine_tab9.html': 'Module 09 — Sports Medicine - Muscle Injuries, Interventions & Advanced Topics',
+    'msk_exam_review_tab10.html': 'Module 10 — Case Studies, Protocols & Certification Exam Review',
+  };
+
+  /* Show resume button if progress exists */
+  try {
+    var saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    if (saved && saved.href && saved.name) {
+      var btn = document.getElementById('resume-btn');
+      var label = document.getElementById('resume-label');
+      if (btn) {
+        btn.href = saved.href;
+        btn.style.display = 'inline-flex';
+        btn.title = saved.name;
+        /* Shorten module name for button */
+        var shortName = saved.name.replace(/^Module \d+ — /, '');
+        if (shortName.length > 18) shortName = shortName.substring(0, 16) + '…';
+        if (label) label.textContent = 'Continue: ' + shortName;
+      }
+    }
+  } catch(e) {}
+
+  /* Track clicks on module cards */
+  document.querySelectorAll('.module-card').forEach(function(el) {
+    el.addEventListener('click', function() {
+      var href = el.getAttribute('href') || '';
+      if (!href || href === '#') return;
+      var filename = href.split('/').pop();
+      var name = MODULE_NAMES[filename] || filename;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ href: href, name: name, ts: Date.now() }));
+      } catch(e) {}
+    });
+  });
+
+  /* Also track the Start Course CTA */
+  document.querySelectorAll('a[href="msk_foundations_tab1.html"]').forEach(function(el) {
+    el.addEventListener('click', function() {
+      var href = el.getAttribute('href') || '';
+      if (!href || href === '#') return;
+      var filename = href.split('/').pop();
+      var name = MODULE_NAMES[filename] || filename;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ href: href, name: name, ts: Date.now() }));
+      } catch(e) {}
+    });
+  });
+})();
+</script>
+
+<script>
+document.addEventListener('contextmenu',function(e){e.preventDefault()});
+document.addEventListener('copy',function(e){e.preventDefault()});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&['c','u','s','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+</script>
+</body>
+</html>

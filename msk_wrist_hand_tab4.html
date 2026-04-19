@@ -1,0 +1,2426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wrist, Hand &amp; Carpal Tunnel &mdash; SonoAtlas Scan Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0F16;--surface:#0F172A;--card:#111827;--card-hover:#1a2332;--border:rgba(255,255,255,0.08);--border-accent:rgba(14,165,214,0.25);--accent:#0EA5D6;--accent-dim:rgba(14,165,214,0.08);--accent-glow:rgba(14,165,214,0.15);--teal:#14B8A6;--amber:#EEB430;--red:#EF4444;--green:#22C55E;--purple:#A78BFA;--text:#E2E8F0;--text-muted:#94A3B8;--text-dim:#64748B;--white:#FFFFFF;--font:'Open Sans',-apple-system,BlinkMacSystemFont,sans-serif;--radius:12px;--radius-sm:8px;--radius-xs:6px;--max-width:960px;--transition:0.25s ease}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;padding-top:88px}img{max-width:100%;display:block}a{color:var(--accent);text-decoration:none;transition:color var(--transition)}a:hover{color:#3CBDE8}
+.page-layout{display:grid;grid-template-columns:260px 1fr;gap:40px;max-width:1280px;margin:0 auto;padding:0 24px}@media(max-width:1024px){.page-layout{grid-template-columns:1fr}.sidebar{display:none}.mobile-toc-toggle{display:flex!important}}.main-content{padding:32px 0 80px;max-width:var(--max-width)}.section{padding:48px 0;border-bottom:1px solid var(--border);scroll-margin-top:100px}.section:last-child{border-bottom:none}
+.back-bar{position:fixed;top:0;left:0;right:0;z-index:10001;height:36px;background:rgba(11,15,22,0.98);backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,0.06);font-size:13px}.back-bar a{color:var(--accent);font-weight:600;display:flex;align-items:center;gap:6px}
+.tab-nav{position:fixed;top:36px;left:0;right:0;z-index:1000;background:rgba(11,15,22,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.08)}.tab-nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;height:48px;padding:0 12px}.tab-nav-home{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;color:#EEB430;font-size:18px;text-decoration:none;transition:all .25s;flex-shrink:0}.tab-nav-home:hover{background:rgba(238,180,48,0.1)}.tab-nav-divider{width:1px;height:28px;background:rgba(255,255,255,0.08);margin:0 8px;flex-shrink:0}.tab-nav-tabs{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}.tab-nav-tabs::-webkit-scrollbar{display:none}.tab-nav-tab{display:flex;align-items:center;justify-content:center;min-width:38px;height:34px;padding:0 10px;border-radius:6px;font-size:12px;font-weight:600;color:#64748B;text-decoration:none;transition:all .25s;white-space:nowrap;flex-shrink:0}.tab-nav-tab:hover{background:rgba(14,165,214,0.08);color:#94A3B8}.tab-nav-tab.active{background:rgba(14,165,214,0.15);color:#0EA5D6}.tab-nav-arrows{display:flex;align-items:center;gap:4px;margin-left:8px;flex-shrink:0}.tab-nav-arrow{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:6px;border:1px solid rgba(255,255,255,0.08);color:#94A3B8;text-decoration:none;font-size:16px;transition:all .25s}.tab-nav-arrow:hover{border-color:#0EA5D6;color:#0EA5D6;background:rgba(14,165,214,0.08)}.tab-nav-arrow.disabled{opacity:.3;pointer-events:none}
+.sidebar{position:sticky;top:112px;align-self:start;max-height:calc(100vh - 130px);overflow-y:auto;padding:20px 0;scrollbar-width:thin;scrollbar-color:var(--text-dim) transparent}.toc-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);margin-bottom:16px;padding-left:12px}.toc-section-title{font-size:15px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:10px;padding-left:12px;letter-spacing:0.2px}.toc-list{list-style:none}.toc-list li{margin-bottom:2px}.toc-list a{display:flex;align-items:center;gap:8px;padding:7px 12px;font-size:13px;color:var(--text-muted);border-radius:var(--radius-xs);border-left:2px solid transparent;transition:all var(--transition)}.toc-list a:hover{color:var(--text);background:var(--accent-dim);border-left-color:var(--accent)}.toc-list a.active{color:var(--accent);background:var(--accent-dim);border-left-color:var(--accent);font-weight:600}.toc-list .toc-number{font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:2px 6px;border-radius:4px;min-width:22px;text-align:center}.toc-progress{margin-top:16px;padding:12px;border-radius:var(--radius-sm);background:var(--surface)}.toc-progress-label{font-size:11px;color:var(--text-dim);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}.toc-progress-bar{height:4px;background:var(--border);border-radius:2px;overflow:hidden}.toc-progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width .4s;width:0%}
+.mobile-toc-toggle{display:none!important;position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:var(--accent);color:var(--white);border:none;cursor:pointer;z-index:1000;align-items:center;justify-content:center;font-size:20px;box-shadow:0 4px 20px rgba(14,165,214,0.4)}.mobile-toc-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;overflow-y:auto;padding:24px}.mobile-toc-overlay.open{display:block}.mobile-toc-close{position:absolute;top:16px;right:16px;background:none;border:none;color:var(--text);font-size:24px;cursor:pointer}
+.course-header{padding:48px 0 32px;border-bottom:1px solid var(--border)}.course-badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);background:rgba(238,180,48,0.1);padding:4px 12px;border-radius:20px;margin-bottom:16px}.course-header h1{font-size:28px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:12px}.course-header .subtitle{font-size:16px;color:var(--text-muted);line-height:1.6;max-width:680px}.exam-alignment{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.exam-tag{font-size:11px;font-weight:600;padding:3px 10px;border-radius:12px;border:1px solid}.exam-tag.ardms{color:var(--accent);border-color:var(--accent);background:var(--accent-dim)}.exam-tag.sc{color:var(--teal);border-color:var(--teal);background:rgba(20,184,166,0.08)}.exam-tag.arrt{color:var(--purple);border-color:var(--purple);background:rgba(167,139,250,0.08)}.exam-tag.intl{color:var(--amber);border-color:var(--amber);background:rgba(238,180,48,0.08)}
+h2{font-size:22px;font-weight:700;color:var(--white);margin-bottom:8px;display:flex;align-items:center;gap:12px}h2 .section-number{font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:4px 10px;border-radius:var(--radius-xs)}h3{font-size:18px;font-weight:600;color:var(--white);margin:32px 0 12px;padding-left:12px;border-left:3px solid var(--accent)}h4{font-size:15px;font-weight:600;color:var(--text);margin:24px 0 8px}.section-desc{font-size:15px;color:var(--text-muted);margin-bottom:24px;line-height:1.7}p{margin-bottom:16px}
+.info-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;transition:border-color var(--transition)}.info-card:hover{border-color:var(--border-accent)}.callout{border-radius:var(--radius);padding:20px 24px;margin:20px 0;border-left:4px solid}.callout.tip{background:rgba(14,165,214,0.06);border-color:var(--accent)}.callout.warn{background:rgba(239,68,68,0.06);border-color:var(--red)}.callout.pearl{background:rgba(238,180,48,0.06);border-color:var(--amber)}.callout.exam{background:rgba(167,139,250,0.06);border-color:var(--purple)}.callout-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}.callout.tip .callout-label{color:var(--accent)}.callout.warn .callout-label{color:var(--red)}.callout.pearl .callout-label{color:var(--amber)}.callout.exam .callout-label{color:var(--purple)}.ref-tag{display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:16px;height:16px;border-radius:50%;vertical-align:super;margin-left:2px;cursor:help}
+.accordion-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;overflow:hidden}.accordion-header{padding:16px 20px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:14px;color:var(--text);transition:background var(--transition)}.accordion-header:hover{background:var(--card-hover)}.accordion-header .arrow{transition:transform .3s;font-size:12px;color:var(--text-dim)}.accordion-item.open .accordion-header .arrow{transform:rotate(180deg)}.accordion-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.accordion-item.open .accordion-body{max-height:5000px;padding:0 20px 20px}
+.table-wrap{overflow-x:auto;margin:20px 0;border-radius:var(--radius-sm);border:1px solid var(--border)}table{width:100%;border-collapse:collapse;font-size:13px}thead{background:var(--surface)}th{padding:12px 16px;text-align:left;font-weight:600;color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid var(--border)}td{padding:10px 16px;border-bottom:1px solid var(--border);color:var(--text-muted)}tr:last-child td{border-bottom:none}tr:hover td{background:var(--accent-dim)}td strong{color:var(--text)}
+.knowledge-check{background:var(--surface);border:1px solid var(--border-accent);border-radius:var(--radius);padding:24px;margin:28px 0}.kc-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--teal);margin-bottom:12px}.kc-question{font-size:15px;font-weight:600;color:var(--white);margin-bottom:16px}.kc-options{display:flex;flex-direction:column;gap:8px}.kc-option{padding:12px 16px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--card);cursor:pointer;font-size:14px;color:var(--text-muted);transition:all var(--transition);font-family:var(--font);text-align:left;width:100%}.kc-option:hover{border-color:var(--accent);color:var(--text)}.kc-option.correct{border-color:var(--green);background:rgba(34,197,94,0.08);color:var(--green)}.kc-option.incorrect{border-color:var(--red);background:rgba(239,68,68,0.06);color:var(--red)}.kc-option.dimmed{opacity:.4;pointer-events:none}.kc-explanation{margin-top:16px;padding:16px;border-radius:var(--radius-sm);font-size:13px;line-height:1.6;display:none}.kc-explanation.show{display:block}.kc-explanation.correct-exp{background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.2);color:var(--text)}.kc-explanation.incorrect-exp{background:rgba(239,68,68,0.04);border:1px solid rgba(239,68,68,0.15);color:var(--text)}
+.diagram-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin:24px 0;text-align:center}.diagram-wrap svg{max-width:100%;height:auto;margin:0 auto;display:block}.diagram-caption{font-size:12px;color:var(--text-dim);margin-top:12px;font-style:italic}
+.img-placeholder{background:var(--surface);border:2px dashed var(--border);border-radius:var(--radius);padding:40px 24px;text-align:center;margin:24px 0}.img-placeholder .ph-number{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--white);font-size:13px;font-weight:700;margin-bottom:10px}.img-placeholder .ph-label{font-size:13px;color:var(--text-dim)}.img-placeholder .ph-desc{font-size:12px;color:var(--text-dim);opacity:.7;margin-top:4px}
+.deep-dive{background:rgba(14,165,214,0.03);border:1px solid var(--border);border-radius:var(--radius);margin:20px 0;overflow:hidden}.deep-dive-header{padding:14px 20px;cursor:pointer;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--accent);transition:background var(--transition)}.deep-dive-header:hover{background:var(--accent-dim)}.deep-dive-header .dd-icon{font-size:16px;transition:transform .3s}.deep-dive.open .deep-dive-header .dd-icon{transform:rotate(90deg)}.deep-dive-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.deep-dive.open .deep-dive-body{max-height:8000px;padding:0 20px 20px}
+
+.references-list{list-style:none;counter-reset:ref-counter}.references-list li{counter-increment:ref-counter;padding:8px 0 8px 32px;font-size:12px;color:var(--text-dim);line-height:1.5;border-bottom:1px solid var(--border);position:relative}.references-list li::before{content:counter(ref-counter);position:absolute;left:0;font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;top:9px}.references-list li:last-child{border-bottom:none}
+.bottom-nav{display:flex;justify-content:space-between;align-items:center;max-width:900px;margin:48px auto 0;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08)}.bottom-nav-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;border:1px solid rgba(255,255,255,0.08);background:#111827;color:#E2E8F0;text-decoration:none;transition:all .25s;max-width:45%}.bottom-nav-btn:hover{border-color:#0EA5D6;background:#1a2332;color:#FFF}.bottom-nav-btn .arrow{font-size:20px;color:#0EA5D6;flex-shrink:0}.bottom-nav-btn .label{font-size:11px;color:#64748B;text-transform:uppercase;letter-spacing:1px;display:block}.bottom-nav-btn .title{font-size:14px;font-weight:600;display:block;margin-top:2px}.bottom-nav-btn.index-btn .arrow{color:#EEB430}
+@media(max-width:700px){.course-header h1{font-size:22px}h2{font-size:19px}.info-card{padding:16px}}
+.main-content{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+.kc-option,.role-btn,.tab-btn,.accordion-header,.deep-dive-header,.tab-nav-tab,.tab-nav-arrow,.bottom-nav-btn{-webkit-user-select:none;-moz-user-select:none;user-select:none}
+.copyright-bar{text-align:center;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:32px;color:var(--text-dim);font-size:11px;letter-spacing:0.5px}.copyright-bar a{color:var(--amber);font-weight:600}
+.checklist-item{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:6px;cursor:pointer;transition:all var(--transition)}.checklist-item:hover{border-color:var(--accent)}.checklist-item.checked{border-color:var(--green);background:rgba(34,197,94,0.06)}.checklist-item .check-box{width:22px;height:22px;border:2px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all var(--transition);font-size:14px;color:transparent}.checklist-item.checked .check-box{border-color:var(--green);background:rgba(34,197,94,0.15);color:var(--green)}.checklist-item .check-label{font-size:13px;color:var(--text-muted)}.checklist-item.checked .check-label{color:var(--text)}
+.sono-img-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:24px 0}.sono-img-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:border-color var(--transition),transform var(--transition)}.sono-img-card:hover{border-color:var(--border-accent);transform:translateY(-2px)}.sono-img-card img{width:100%;height:auto;max-height:340px;object-fit:contain;display:block;cursor:zoom-in;background:transparent;border-radius:4px}.sono-img-card video{width:100%;max-height:400px;object-fit:contain;display:block;background:#000;border-radius:4px}.sono-img-card .cap{padding:12px 14px;font-size:12.5px;color:var(--text-muted);line-height:1.5}.sono-img-card .cap strong{color:var(--text);display:block;margin-bottom:4px;font-size:13px}.sono-img-card .cite{font-size:10.5px;color:#0EA5D6;margin-top:6px;display:block;opacity:.85;letter-spacing:.2px}
+.sono-img-full{margin:24px 0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;text-align:center}.sono-img-full img{max-width:100%;max-height:640px;height:auto;margin:0 auto;display:block;cursor:zoom-in;border-radius:6px;background:transparent;padding:0}.sono-img-full .cap{font-size:13px;color:var(--text-muted);margin-top:12px;line-height:1.55}.sono-img-full .cap strong{color:var(--text);display:block;margin-bottom:4px}.sono-img-full .cite{font-size:11px;color:#0EA5D6;margin-top:6px;display:block;opacity:.85}
+.sono-lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:10050;display:none;align-items:center;justify-content:center;padding:32px;cursor:zoom-out}.sono-lightbox.open{display:flex}.sono-lightbox img{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:6px;box-shadow:0 0 40px rgba(14,165,214,.25)}.sono-lightbox .lb-close{position:absolute;top:16px;right:20px;color:#fff;font-size:28px;background:rgba(0,0,0,.4);border:none;border-radius:50%;width:44px;height:44px;cursor:pointer}.sono-lightbox .lb-cap{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(11,15,22,.9);color:#E2E8F0;padding:10px 20px;border-radius:6px;font-size:13px;max-width:80vw;text-align:center}
+.hotspot-figure{position:relative;display:inline-block;margin:20px auto;max-width:100%;line-height:0}.hotspot-figure img{display:block;max-width:100%;height:auto;border-radius:6px;cursor:default}.hotspot{position:absolute;width:22px;height:22px;border-radius:50%;background:rgba(14,165,214,.35);border:2px solid #0EA5D6;transform:translate(-50%,-50%);cursor:pointer;transition:all .25s;box-shadow:0 0 0 0 rgba(14,165,214,.5);animation:hotspot-pulse 2s infinite}.hotspot:hover{background:rgba(14,165,214,.85);transform:translate(-50%,-50%) scale(1.2);animation:none}@keyframes hotspot-pulse{0%{box-shadow:0 0 0 0 rgba(14,165,214,.45)}70%{box-shadow:0 0 0 12px rgba(14,165,214,0)}100%{box-shadow:0 0 0 0 rgba(14,165,214,0)}}.hotspot .hs-label{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:#0B0F16;border:1px solid #0EA5D6;color:#E2E8F0;padding:6px 12px;border-radius:6px;font-size:12.5px;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}.hotspot:hover .hs-label{opacity:1}.hotspot .hs-label::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#0EA5D6}
+.calculator-group{background:var(--surface);border:1px solid var(--border-accent);border-radius:var(--radius);padding:20px;margin:20px 0}.calc-input-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;align-items:end}@media(max-width:600px){.calc-input-row{grid-template-columns:1fr}}.calc-input-group{display:flex;flex-direction:column}.calc-input-label{font-size:13px;font-weight:600;color:var(--text);margin-bottom:6px}.calc-input-field{padding:10px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--card);color:var(--text);font-family:var(--font);font-size:14px}.calc-input-field:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(14,165,214,0.1)}.calc-input-unit{font-size:11px;color:var(--text-dim);margin-top:4px}.calc-result{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px;margin:12px 0}.calc-result-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--accent);margin-bottom:4px}.calc-result-value{font-size:18px;font-weight:700;color:var(--white)}.calc-result-detail{font-size:12px;color:var(--text-dim);margin-top:4px}.calc-button{padding:10px 20px;border-radius:var(--radius-sm);border:1px solid var(--accent);background:var(--accent);color:var(--white);cursor:pointer;font-family:var(--font);font-weight:600;transition:all var(--transition)}.calc-button:hover{background:#1BA9D0;border-color:#1BA9D0}.calc-interpretation{border-radius:var(--radius-sm);padding:16px;margin-top:16px;display:none}.calc-interpretation.show{display:block}.calc-interpretation.normal{background:rgba(34,197,94,0.08);border:1px solid rgba(34,197,94,0.2);color:var(--green)}.calc-interpretation.mild{background:rgba(238,180,48,0.08);border:1px solid rgba(238,180,48,0.2);color:var(--amber)}.calc-interpretation.moderate{background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.2);color:var(--red)}.calc-interpretation.severe{background:rgba(167,139,250,0.08);border:1px solid rgba(167,139,250,0.2);color:var(--purple)}
+
+.part-banner{margin:48px 0 24px;padding:14px 20px;border-radius:var(--radius-sm);background:linear-gradient(90deg,rgba(238,180,48,0.14) 0%,rgba(238,180,48,0.02) 100%);border-left:4px solid var(--amber);font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber)}
+.toc-part{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);margin:14px 0 6px 12px;border-top:1px solid rgba(238,180,48,0.25);padding-top:10px}
+.toc-part:first-child{border-top:none;margin-top:0;padding-top:0}
+.ref-block{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 22px;margin:18px 0}
+.ref-block h3{color:#8cc8ff;font-size:15px;margin:0 0 8px;padding:0;border:none;letter-spacing:.2px}
+.ref-block .ref-sub{color:var(--text-dim);font-size:12px;font-style:italic;margin:0 0 12px}
+.ref-block ol{margin:0;padding-left:22px;color:var(--text);font-size:13px;line-height:1.6}
+.ref-block ol li{margin-bottom:7px}
+.ref-block ol li em{color:var(--text-muted)}
+.ref-block ol li strong{color:#e6edf3}
+.ref-block .cite-key{color:var(--amber);font-weight:600;margin-right:4px}
+.callout.update{background:rgba(20,184,166,0.06);border-color:var(--teal)}
+.callout.update .callout-label{color:var(--teal)}
+.callout.dynamic{background:rgba(167,139,250,0.06);border-color:var(--purple)}
+.callout.dynamic .callout-label{color:var(--purple)}
+.callout.pitfall{background:rgba(239,68,68,0.06);border-color:var(--red)}
+.callout.pitfall .callout-label{color:var(--red)}
+/* Video-obvious badge: pulsing red "● VIDEO" tag on any card wrapping a <video> */
+.sono-img-card{position:relative}
+.sono-img-full{position:relative}
+.sono-img-card:has(video)::before,
+.sono-img-full:has(video)::before{
+  content:"\25CF VIDEO";
+  position:absolute;top:14px;left:14px;z-index:3;
+  background:#EF4444;color:#fff;font-size:10px;font-weight:800;letter-spacing:.8px;
+  padding:4px 8px;border-radius:4px;
+  box-shadow:0 2px 8px rgba(239,68,68,0.4);
+  pointer-events:none;
+  animation:videoPulse 2.2s ease-in-out infinite;
+}
+@keyframes videoPulse{
+  0%,100%{opacity:1;transform:scale(1)}
+  50%{opacity:.75;transform:scale(1.06)}
+}
+.sono-img-card.is-playing::before,
+.sono-img-full.is-playing::before{display:none}
+/* Wide video card — used when a clip should be featured below a 2-up row of stills */
+.sono-img-full video{width:100%;max-height:560px;height:auto;display:block;margin:0 auto;background:#000;border-radius:6px;object-fit:contain;cursor:default}
+</style>
+</head>
+<body>
+<div class="back-bar">
+  <a href="index.html">← ScanMastery: MSK Ultrasound</a>
+</div>
+
+<div class="tab-nav">
+  <div class="tab-nav-inner">
+    <a href="index.html" class="tab-nav-home" title="Course Index">◆</a>
+    <div class="tab-nav-divider"></div>
+    <div class="tab-nav-tabs">
+      <a href="msk_foundations_tab1.html" class="tab-nav-tab">01</a>
+      <a href="msk_shoulder_tab2.html" class="tab-nav-tab">02</a>
+      <a href="msk_elbow_tab3.html" class="tab-nav-tab">03</a>
+      <a href="msk_wrist_hand_tab4.html" class="tab-nav-tab active">04</a>
+      <a href="msk_hip_pelvis_tab5.html" class="tab-nav-tab">05</a>
+      <a href="msk_knee_tab6.html" class="tab-nav-tab">06</a>
+      <a href="msk_ankle_foot_tab7.html" class="tab-nav-tab">07</a>
+      <a href="msk_rheumatology_tab8.html" class="tab-nav-tab">08</a>
+      <a href="msk_sports_medicine_tab9.html" class="tab-nav-tab">09</a>
+      <a href="msk_exam_review_tab10.html" class="tab-nav-tab">10</a>
+    </div>
+    <div class="tab-nav-arrows">
+      <a href="msk_elbow_tab3.html" class="tab-nav-arrow" title="Previous">←</a>
+      <a href="msk_hip_pelvis_tab5.html" class="tab-nav-arrow" title="Next">→</a>
+    </div>
+  </div>
+</div>
+
+<div class="page-layout">
+  <aside class="sidebar">
+    <div class="toc-section-title">Wrist &amp; Hand</div>
+    <div class="toc-title">Contents</div>
+    <ul class="toc-list">
+      <div class="toc-part">Part I · Anatomy</div>
+      <li><a href="#sec-1" data-section="1"><span class="toc-number">1</span> Wrist &amp; Hand Anatomy</a></li>
+      <li><a href="#sec-2" data-section="2"><span class="toc-number">2</span> Scanning Protocol</a></li>
+      <div class="toc-part">Part II · Nerves</div>
+      <li><a href="#sec-3" data-section="3"><span class="toc-number">3</span> Median Nerve &amp; CTS</a></li>
+      <li><a href="#sec-4" data-section="4"><span class="toc-number">4</span> Ulnar Nerve</a></li>
+      <div class="toc-part">Part III · Tendons</div>
+      <li><a href="#sec-5" data-section="5"><span class="toc-number">5</span> Dorsal Compartments</a></li>
+      <li><a href="#sec-6" data-section="6"><span class="toc-number">6</span> Flexor Tendons</a></li>
+      <div class="toc-part">Part IV · Ligaments &amp; cysts</div>
+      <li><a href="#sec-7" data-section="7"><span class="toc-number">7</span> Collateral Ligaments</a></li>
+      <li><a href="#sec-8" data-section="8"><span class="toc-number">8</span> Ganglion Cysts</a></li>
+      <li><a href="#sec-9" data-section="9"><span class="toc-number">9</span> Wrist Joints</a></li>
+      <div class="toc-part">Part V · Inflammatory hand</div>
+      <li><a href="#sec-10" data-section="10"><span class="toc-number">10</span> Rheumatoid Hand</a></li>
+      <div class="toc-part">Part VI · Documentation</div>
+      <li><a href="#sec-11" data-section="11"><span class="toc-number">11</span> Measurement Table</a></li>
+      <li><a href="#sec-12" data-section="12"><span class="toc-number">12</span> Exam Checklist</a></li>
+    </ul>
+    <div class="toc-progress">
+      <div class="toc-progress-label">Progress</div>
+      <div class="toc-progress-bar">
+        <div class="toc-progress-fill"></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <div class="course-header">
+      <span class="course-badge">Scan Mastery MSK Course</span>
+      <h1>Wrist, Hand &amp; Carpal Tunnel</h1>
+      <p class="subtitle">Comprehensive ultrasound imaging of the wrist and hand, with emphasis on carpal tunnel syndrome diagnosis, ulnar neuropathy, extensor compartments, and rheumatologic involvement. Includes advanced measurement techniques, severity grading, and dynamic evaluation strategies.</p>
+      <div class="exam-alignment">
+        <span class="exam-tag ardms">ARDMS MSKS</span>
+        <span class="exam-tag sc">Sonography Canada</span>
+        <span class="exam-tag intl">ESSR Wrist Guidelines</span>
+        <span class="exam-tag intl">AIUM MSK</span>
+      </div>
+    </div>
+
+    <!-- ROLE FILTER -->
+    <!-- SECTION 1: WRIST & HAND ANATOMY -->
+    <div class="part-banner">Part I · Anatomy &amp; scanning approach</div>
+    <section id="sec-1" class="section">
+      <h2><span class="section-number">1</span> Wrist &amp; Hand Anatomy for Ultrasound</h2>
+      <p class="section-desc">Understanding the intricate anatomy of the wrist and hand is essential for targeted imaging. We'll focus on the structures relevant to ultrasound evaluation.</p>
+
+      <h3>The Carpal Tunnel: The 10-Structure Model</h3>
+      <p>The carpal tunnel is a confined space bounded by carpal bones (floor), flexor retinaculum (roof), and scaphoid and pisiform (sides). It contains 10 structures: 4 flexor digitorum superficialis (FDS) tendons, 4 flexor digitorum profundus (FDP) tendons, 1 flexor pollicis longus (FPL) tendon, and the median nerve.</p>
+
+      <div style="margin:1.5em 0;padding:1.5em;background:#111827;border:1px solid #1E293B;border-radius:8px;">
+  <div style="color:#0EA5D6;font-weight:bold;margin-bottom:0.5em;">Carpal Tunnel Cross-Section (Distal Wrist):</div>
+  <div style="color:#E2E8F0;line-height:1.6;">The carpal tunnel contains 9 tendons and 1 nerve. The median nerve is centrally located, appearing as an ovoid structure in transverse view (not circular). The flexor digitorum superficialis (FDS) and flexor digitorum profundus (FDP) tendons surround the median nerve, with the flexor pollicis longus (FPL) positioned laterally. On ultrasound, tendons appear ovoid due to their fiber orientation and cross-sectional anatomy. The nerve may appear flattened (platypneic) in carpal tunnel syndrome due to compression against the flexor retinaculum. Careful attention to actual nerve morphology (not idealized shapes) is essential for accurate diagnosis and severity assessment.</div>
+</div>
+
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/cureus-0014-00000027053-i01.jpg" alt="Carpal tunnel syndrome anatomy overview — median nerve, flexor tendons, transverse carpal ligament">
+        <div class="cap"><strong>Carpal Tunnel Syndrome — Anatomical Overview</strong> Median nerve compression within the carpal tunnel, showing the relationship between flexor tendons, transverse carpal ligament (flexor retinaculum), and the median nerve. <span class="cite">Source: Sevy JO et al., Cureus 2022. CC-BY 4.0</span></div>
+      </div>
+
+      <h3>Guyon's Canal</h3>
+      <p>The ulnar nerve and artery pass through Guyon's canal, a space between the pisiform (medial landmark) and hook of hamate (lateral landmark). The pisohamate and pisometacarpal ligaments form the roof. Normal ulnar nerve cross-sectional area at Guyon's is &lt;5 mm².</p>
+
+      <h3>Dorsal Extensor Compartments</h3>
+      <p>Six compartments run longitudinally on the dorsal wrist, separated by the extensor retinaculum over the distal radius. Each contains specific tendons:</p>
+      <ul style="margin-left: 20px; margin-bottom: 16px;">
+        <li><strong>Compartment 1:</strong> APL (abductor pollicis longus) + EPB (extensor pollicis brevis) — de Quervain's syndrome</li>
+        <li><strong>Compartment 2:</strong> ECRL (extensor carpi radialis longus) + ECRB (extensor carpi radialis brevis)</li>
+        <li><strong>Compartment 3:</strong> EPL (extensor pollicis longus) — Lister's tubercle</li>
+        <li><strong>Compartment 4:</strong> EDC (extensor digitorum communis) + EIP (extensor indicis proprius) — intersection syndrome</li>
+        <li><strong>Compartment 5:</strong> EDM (extensor digiti minimi)</li>
+        <li><strong>Compartment 6:</strong> ECU (extensor carpi ulnaris) — subluxation with wrist supination</li>
+      </ul>
+
+      <div class="callout pearl">
+        <div class="callout-label">Clinical Pearl</div>
+        <p><strong>The carpal tunnel has 10 structures: 9 tendons + 1 nerve. The nerve is the one that complains.</strong> When you see a swollen, flattened median nerve with increased vascularity on power Doppler, CTS is your diagnosis.</p>
+      </div>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Tip</div>
+        <p><strong>Dorsal compartment mnemonic (tendon count per compartment): 2-2-1-2-1-1.</strong> Compartment 1 has 2 tendons (APL + EPB), compartment 2 has 2 (ECRL + ECRB), compartment 3 has 1 (EPL), compartment 4 has 2 (EDC + EIP), compartment 5 has 1 (EDM), and compartment 6 has 1 (ECU). This pattern is commonly tested on the ARDMS MSKS exam.</p>
+      </div>
+
+      <h3>Volar Wrist Tendons</h3>
+      <p>The flexor carpi radialis (FCR) runs in its own canal through the carpal tunnel. The palmaris longus (PL) is superficial and useful as a landmark. The flexor carpi ulnaris (FCU) inserts on the pisiform and is distinct from structures within the carpal tunnel.</p>
+
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_svg_distal_forearm_axial.svg" alt="Distal forearm axial cross-section — flexor and extensor tendons, nerves, vessels">
+        <div class="cap"><strong>Distal Forearm — Axial Cross-Section</strong> Complete axial anatomy at the distal forearm level showing all flexor tendons (FDS ×4, FDP ×4, FPL, FCR, FCU, PL), extensor compartments, median and ulnar nerves, radial and ulnar arteries, and pronator quadratus. <span class="cite">© SonoAtlas / CCMSU — Original diagram</span></div>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 1</div>
+        <div class="kc-question">How many tendons pass through the carpal tunnel?</div>
+        <div class="kc-options">
+          <button class="kc-option" onclick="checkKC(this, false)">8</button>
+          <button class="kc-option" onclick="checkKC(this, true)">9</button>
+          <button class="kc-option" onclick="checkKC(this, false)">10</button>
+          <button class="kc-option" onclick="checkKC(this, false)">11</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> The carpal tunnel contains 9 tendons (4 FDS + 4 FDP + 1 FPL) plus the median nerve (10 structures total, but only 9 tendons).
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SCANNING PROTOCOL -->
+    <section id="sec-2" class="section">
+      <h2><span class="section-number">2</span> Scanning Protocol — Wrist &amp; Hand</h2>
+      <p class="section-desc">A systematic approach to wrist ultrasound ensures comprehensive evaluation and reproducible findings.</p>
+
+      <h3>Equipment Setup</h3>
+      <p>Use a <strong>linear probe ≥12 MHz</strong> for optimal resolution of small structures. A standoff pad (1–2 cm) is helpful for imaging superficial anatomical variations and to reduce transducer contact pressure, which can compress the median nerve artifactually.</p>
+
+      <h3>Patient Positioning</h3>
+      <ul style="margin-left: 20px; margin-bottom: 16px;">
+        <li><strong>Seated position:</strong> Patient sits facing the sonographer with arm supported at elbow</li>
+        <li><strong>Hand support:</strong> Place hand on a folded towel roll to elevate wrist slightly</li>
+        <li><strong>Dorsal wrist flexion:</strong> Ask patient to gently dorsiflex wrist (not fully extended) — this opens the carpal tunnel space</li>
+        <li><strong>Relaxation:</strong> Ensure all hand musculature is relaxed to avoid tensor artifacts</li>
+      </ul>
+
+      <h3>Systematic Scanning Approach</h3>
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Volar Wrist (Carpal Tunnel)</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="accordion-body">
+          <p><strong>Transverse scanning:</strong> Image at 3 levels:</p>
+          <ol style="margin-left: 16px;">
+            <li><strong>Forearm reference:</strong> 5–6 cm proximal to wrist crease (baseline CSA)</li>
+            <li><strong>Tunnel inlet:</strong> At level of proximal scaphoid (CSA measurement for CTS severity)</li>
+            <li><strong>Distal tunnel:</strong> At level of pisiform or hook of hamate</li>
+          </ol>
+          <p style="margin-top: 12px;"><strong>Longitudinal scanning:</strong> Trace the median nerve from forearm into and through the tunnel. Look for hypoechoic or hyperechoic intraneural changes (fascicular swelling).</p>
+          <p style="margin-top: 12px;"><strong>Guyon's canal:</strong> Lateral to the carpal tunnel. Assess ulnar nerve CSA (normal &lt;5 mm²) and screen for mass effect.</p>
+          <p style="margin-top: 12px;"><strong>Flexor tendon assessment:</strong> Visualize all flexor tendons for synovitis, tendon nodule, or pulley thickening (trigger finger).</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Dorsal Wrist (Extensor Compartments)</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="accordion-body">
+          <p><strong>Six-compartment survey:</strong> Start laterally (radial) and progress medially (ulnar). At each compartment:</p>
+          <ul style="margin-left: 16px;">
+            <li>Assess for tenosynovitis, tendon thickening, subluxation</li>
+            <li>Measure tendon thickness (compartment-specific normal values)</li>
+            <li>Perform dynamic maneuvers (wrist radial/ulnar deviation, supination for ECU)</li>
+          </ul>
+          <p style="margin-top: 12px;"><strong>Special attention:</strong> Lister's tubercle (landmark in compartment 3), intersection syndrome site (proximal to wrist, between compartments 2 and 4).</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Finger Examination</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="accordion-body">
+          <p>Examine each finger (index through little) for:</p>
+          <ul style="margin-left: 16px;">
+            <li><strong>A1 pulley:</strong> Transverse and longitudinal views. Measure thickness. Thickening >1 mm suggests trigger finger.</li>
+            <li><strong>Flexor tendons:</strong> Rule out tendon nodule or synovitis</li>
+            <li><strong>Extensor tendons:</strong> Assess thickness and echotexture over PIP and DIP joints</li>
+            <li><strong>Collateral ligaments (MCL/LCL):</strong> Especially thumb MCL for gamekeeper's thumb</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-label">Technical Tip</div>
+        <p><strong>The wrist is the most technically demanding MSK exam.</strong> Small structures, tight spaces, and lots of anatomy in a small area demand high-frequency probes, patience, and systematic approaches. Adequate time and attention to detail separate excellent from mediocre wrist sonography.</p>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-label">Common Pitfall</div>
+        <p><strong>Anisotropy artifact is the #1 source of false pathology in wrist scanning.</strong> Because the wrist has so many curves and angles, tendons frequently fall out of perpendicular alignment with the beam, making them appear hypoechoic (mimicking tendinopathy or tear). Always "heel-toe" the probe to confirm normal fibrillar pattern before calling pathology. If the hypoechoic appearance resolves with slight probe tilting, it was anisotropy — not disease.</p>
+      </div>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Tip</div>
+        <p><strong>Don't forget Guyon's canal on every carpal tunnel exam.</strong> It sits right next to the carpal tunnel and takes 30 seconds to assess. Exam questions frequently test whether students include the ulnar nerve in their CTS workup. Always document both the median nerve at the carpal tunnel and the ulnar nerve at Guyon's canal.</p>
+      </div>
+
+      <h3>Probe Positions — Visual Reference</h3>
+      <p>Photographs of the probe on the patient for every key wrist/hand scan segment. Use these as a quick reference before each exam — each photo is paired with the matching sonogram in the sections below.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_ct_trans.jpg" alt="Probe position — carpal tunnel SAX">
+          <div class="cap"><strong>Volar wrist — carpal tunnel SAX</strong> Probe transverse at the proximal scaphoid/pisiform level for median-nerve CSA measurement. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_ct_long.jpg" alt="Probe position — carpal tunnel LAX">
+          <div class="cap"><strong>Volar wrist — carpal tunnel LAX</strong> Probe rotated 90° to trace the median nerve from forearm into and through the tunnel. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_trans.jpg" alt="Probe position — volar wrist transverse general">
+          <div class="cap"><strong>Volar wrist — general transverse</strong> Probe transverse across the full volar wrist for a flexor-tendon survey and Guyon's canal sweep. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_finger.jpg" alt="Probe position — volar finger">
+          <div class="cap"><strong>Volar finger — A1 pulley / flexor tendon</strong> Probe longitudinal over the MCP for A1 pulley and FDS/FDP assessment (trigger finger workup). <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_dorsal_general.jpg" alt="Probe position — dorsal wrist general">
+          <div class="cap"><strong>Dorsal wrist — six-compartment survey</strong> Starting position for the radial-to-ulnar dorsal extensor sweep (Lister's tubercle is palpated to orient). <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_dorsal_c6.jpg" alt="Probe position — ECU / compartment 6 dynamic">
+          <div class="cap"><strong>Dorsal ulnar — compartment 6 (ECU) dynamic</strong> Probe transverse over the ECU groove for the supination-pronation subluxation manoeuvre. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_thumb_ucl.jpg" alt="Probe position — thumb UCL">
+          <div class="cap"><strong>Thumb MCP — UCL coronal</strong> Probe coronal along the ulnar side of the thumb MCP for UCL + adductor aponeurosis imaging (gamekeeper's / Stener). <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <div class="callout pearl">
+        <div class="callout-label">Companion Resource</div>
+        <p>A dedicated <a href="msk_wrist_hand_normal_scan_positions.html" style="color:#0EA5D6;text-decoration:none;border-bottom:1px solid #0EA5D6"><strong>Normal Scan Positions & Pathology Case Library</strong></a> page accompanies this tab — it matches each probe position to a normal sonogram, includes the anisotropy teaching clip, and hosts a 12-case pathology library (CTS post-release, de Quervain's, intersection syndrome, FCR, Guyon's ganglion, FPL tears, trigger thumb, mallet, boutonnière, dorsal hood sublux, MCP synovitis).</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MEDIAN NERVE & CTS (MAIN SECTION) -->
+    <div class="part-banner">Part II · Nerves — median &amp; ulnar</div>
+    <section id="sec-3" class="section">
+      <h2><span class="section-number">3</span> Median Nerve &amp; Carpal Tunnel Syndrome (CTS)</h2>
+<div class="callout update">
+<div class="callout-label">2024 update · Tiered CSA thresholds for CTS</div>
+<p>The 2024 Ratasvuori individual-patient-data meta-analysis plus AANEM 2018 consensus converge on a practical tiered cutoff set:</p>
+<ul style="margin-left:20px;color:var(--text-muted);line-height:1.9;">
+<li><strong>CSA at wrist &lt; 10&nbsp;mm²</strong> — normal.</li>
+<li><strong>CSA 10–13&nbsp;mm²</strong> — mild CTS (always add ΔCSA and wrist-to-forearm ratio).</li>
+<li><strong>CSA 13–15&nbsp;mm²</strong> — moderate; 80–85% sensitivity.</li>
+<li><strong>CSA ≥ 15&nbsp;mm²</strong> — severe; specificity &gt;95%.</li>
+<li><strong>ΔCSA (wrist minus forearm) ≥ 2&nbsp;mm²</strong> — 99% specificity for CTS (Klauser 2009).</li>
+<li><strong>Wrist-to-forearm ratio ≥ 1.4</strong> — useful in obesity / atypical habitus (Cartwright 2022).</li>
+</ul>
+<p>SWE of the median nerve (≥ ~60 kPa) is now accepted as adjunct where CSA is equivocal.</p>
+</div>
+
+      <p class="section-desc">Carpal tunnel syndrome is the most common peripheral nerve entrapment. Ultrasound provides accurate diagnosis, severity grading, and treatment monitoring.</p>
+
+      <h3>What is Carpal Tunnel Syndrome?</h3>
+      <p>CTS results from compression of the median nerve within the carpal tunnel, typically due to increased intraneural pressure, flexor tenosynovitis, or swelling of the nerve itself. Clinical features include paresthesias in the thumb, index, middle, and radial half of the ring finger, often worse at night.</p>
+
+      <h3>Ultrasound Findings in CTS</h3>
+      <div class="info-card">
+        <h4>Primary Diagnostic Criteria</h4>
+        <ul style="margin-left: 16px; margin-bottom: 12px;">
+          <li><strong>Enlarged median nerve CSA at tunnel inlet</strong> — most sensitive finding</li>
+          <li><strong>Flattened, compressed nerve</strong> — severity indicator</li>
+          <li><strong>Hypoechoic fascicles</strong> — intraneural edema</li>
+          <li><strong>Power Doppler intraneural vascularity</strong> — chronic compression</li>
+          <li><strong>Flexor retinaculum bowing</strong> — increased tunnel pressure (>4 mm considered abnormal)</li>
+          <li><strong>Enlarged CSA in forearm</strong> (proximal swelling from compression)</li>
+        </ul>
+      </div>
+
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/WJR-6-284-g001.jpg" alt="Carpal tunnel anatomy — transverse cross-section sketch">
+          <div class="cap"><strong>Carpal Tunnel — Transverse Anatomy</strong> Cross-sectional sketch showing the carpal tunnel at the inlet level with median nerve, flexor tendons, and transverse carpal ligament. <span class="cite">Source: Defined by Park et al., World J Radiol 2014. CC-BY-NC</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/WJR-6-284-g002.jpg" alt="Carpal tunnel — sagittal and measurement landmarks">
+          <div class="cap"><strong>Carpal Tunnel — Measurement Landmarks</strong> Key bony and soft-tissue landmarks for CSA measurement at the tunnel inlet (proximal scaphoid level). <span class="cite">Source: Park et al., World J Radiol 2014. CC-BY-NC</span></div>
+        </div>
+      </div>
+
+      <h3>Normal Median Nerve — Baseline Appearance</h3>
+      <p>Before calling CTS, anchor your eye on the normal median nerve. Each probe position below is paired with the sonogram it produces, so you see cause and effect together — the SAX image defines what you trace when you measure CSA; the LAX image is the continuity view you use to detect focal swelling and hypoechoic fascicles.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_ct_trans.jpg" alt="Probe position — carpal tunnel SAX">
+          <div class="cap"><strong>Probe position — CT SAX</strong> Probe transverse across the volar wrist at the proximal scaphoid / pisiform level. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_median_short.jpg" alt="Normal median nerve — SAX at the carpal tunnel inlet">
+          <div class="cap"><strong>SAX at tunnel inlet — normal</strong> Oval median nerve with the characteristic honeycomb fascicular pattern, sitting superficial to the flexor tendons. CSA &lt;10 mm². <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_ct_long.jpg" alt="Probe position — carpal tunnel LAX">
+          <div class="cap"><strong>Probe position — CT LAX</strong> Probe rotated 90° to trace the median nerve from distal forearm into and through the tunnel. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_median_long.jpg" alt="Normal median nerve — LAX at the carpal tunnel">
+          <div class="cap"><strong>LAX through the tunnel — normal</strong> Linear fibrillar course of the median nerve. No focal notching, no hypoechoic swelling at the inlet. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+      <div class="sono-img-full">
+        <video src="course_images/04_wrist_hand/wh_video_anisotropy_cts_sax.mp4" controls muted loop playsinline preload="metadata"></video>
+        <div class="cap"><strong>Teaching clip — anisotropy at the carpal tunnel (SAX)</strong> Tilt demo showing how the flexor tendons turn hypoechoic off-axis while the median nerve stays relatively isoechoic. The differential anisotropy between nerve and tendon is the single most useful sign for orientation at the tunnel. <span class="cite">Source: CCMSU teaching archive</span></div>
+      </div>
+
+      <h3>CSA Measurement Technique</h3>
+      <p>Accurate cross-sectional area (CSA) measurement is the gold standard for CTS diagnosis:</p>
+      <div class="info-card">
+        <p><strong>Measurement site:</strong> Transverse ultrasound image at the tunnel inlet level (proximal scaphoid), which is typically the most compressed segment.</p>
+        <p style="margin-top: 12px;"><strong>Tracing method:</strong> Carefully trace the inner border of the median nerve's epineurium (do NOT include surrounding fluid). Use either freehand ROI or ellipse tool, ensuring you capture the true cross-sectional area.</p>
+        <p style="margin-top: 12px;"><strong>Reference site (forearm CSA):</strong> Measure median nerve CSA 5–6 cm proximal to the wrist crease at the distal forearm. This provides a baseline for delta CSA calculation.</p>
+      </div>
+
+      <h3>CTS Severity Grading by CSA</h3>
+      <p>Severity grading uses median nerve CSA at the tunnel inlet. Published thresholds vary across studies — lower cutoffs (9–10 mm²) emphasize screening sensitivity, while higher cutoffs correlate better with electrodiagnostic severity and clinical symptoms. The following clinically practical grading system balances both approaches:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>CTS Severity</th>
+              <th>CSA (mm²)</th>
+              <th>NCS Correlation</th>
+              <th>Clinical Correlate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong style="color:var(--green);">Normal</strong></td>
+              <td>&lt;10 mm²</td>
+              <td>Normal latencies</td>
+              <td>Asymptomatic — no intervention needed</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--text-dim);">Borderline / Gray Zone</strong></td>
+              <td>10–12 mm²</td>
+              <td>May show subtle prolongation</td>
+              <td>Equivocal — correlate clinically; may be early or subclinical CTS. Consider ΔCSA/WFR for confirmation</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--amber);">Mild</strong></td>
+              <td>13–14 mm²</td>
+              <td>Prolonged sensory latency</td>
+              <td>Intermittent paresthesias, nocturnal symptoms; conservative management</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--red);">Moderate</strong></td>
+              <td>15–17 mm²</td>
+              <td>Prolonged motor + sensory latency</td>
+              <td>Frequent daytime symptoms, early grip weakness; consider injection/surgery</td>
+            </tr>
+            <tr>
+              <td><strong style="color:var(--purple);">Severe</strong></td>
+              <td>≥18 mm²</td>
+              <td>Absent/severely prolonged conduction</td>
+              <td>Constant symptoms, thenar atrophy, functional impairment; surgical consultation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-label">Grading Rationale</div>
+        <p><strong>Why these thresholds?</strong> Lower screening cutoffs (9–10 mm²) from El Miedany et al. and Buchberger et al. were designed to maximize sensitivity and catch early disease, but they generate a high rate of borderline/equivocal results. EMG-correlated studies show that clinically meaningful CTS — the kind that correlates with nerve conduction abnormalities and patient symptoms — typically begins at CSA values of 13 mm² and above (Buchberger 1992, El Miedany 2004). The 10–12 mm² "gray zone" reflects the reality that many patients in this range are subclinical or have findings that don't correlate with electrodiagnostic severity. This grading provides a practical framework: values under 10 are reliably normal, values 10–12 warrant clinical correlation, and values 13+ represent definitive disease with increasing severity.<span class="ref-tag" title="Buchberger 1992; El Miedany 2004; Cartwright 2012; Klauser 2009">★</span></p>
+      </div>
+
+      <div class="diagram-wrap">
+        <svg viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg">
+          <!-- Title -->
+          <text x="450" y="25" font-size="14" font-weight="bold" text-anchor="middle" fill="#E2E8F0">CTS Severity Grading: Median Nerve Cross-Sections</text>
+
+          <!-- Normal -->
+          <g>
+            <text x="55" y="75" font-size="11" font-weight="bold" text-anchor="middle" fill="#22C55E">NORMAL</text>
+            <circle cx="55" cy="130" r="16" fill="none" stroke="#22C55E" stroke-width="2.5"/>
+            <circle cx="55" cy="130" r="10" fill="#22C55E" opacity="0.2"/>
+            <text x="55" y="190" font-size="10" text-anchor="middle" fill="#E2E8F0">&lt;10 mm²</text>
+            <text x="55" y="208" font-size="9" text-anchor="middle" fill="#94A3B8">Asymptomatic</text>
+          </g>
+
+          <!-- Borderline -->
+          <g>
+            <text x="215" y="75" font-size="11" font-weight="bold" text-anchor="middle" fill="#64748B">BORDERLINE</text>
+            <ellipse cx="215" cy="130" rx="19" ry="15" fill="none" stroke="#64748B" stroke-width="2.5" stroke-dasharray="4,3"/>
+            <ellipse cx="215" cy="130" rx="13" ry="11" fill="#64748B" opacity="0.15"/>
+            <text x="215" y="190" font-size="10" text-anchor="middle" fill="#E2E8F0">10–12 mm²</text>
+            <text x="215" y="208" font-size="9" text-anchor="middle" fill="#94A3B8">Gray zone</text>
+          </g>
+
+          <!-- Mild -->
+          <g>
+            <text x="385" y="75" font-size="11" font-weight="bold" text-anchor="middle" fill="#EEB430">MILD</text>
+            <ellipse cx="385" cy="130" rx="22" ry="15" fill="none" stroke="#EEB430" stroke-width="2.5"/>
+            <ellipse cx="385" cy="130" rx="16" ry="11" fill="#EEB430" opacity="0.2"/>
+            <text x="385" y="190" font-size="10" text-anchor="middle" fill="#E2E8F0">13–14 mm²</text>
+            <text x="385" y="208" font-size="9" text-anchor="middle" fill="#94A3B8">Nocturnal symptoms</text>
+          </g>
+
+          <!-- Moderate -->
+          <g>
+            <text x="565" y="75" font-size="11" font-weight="bold" text-anchor="middle" fill="#EF4444">MODERATE</text>
+            <ellipse cx="565" cy="130" rx="26" ry="13" fill="none" stroke="#EF4444" stroke-width="2.5"/>
+            <ellipse cx="565" cy="130" rx="20" ry="9" fill="#EF4444" opacity="0.2"/>
+            <text x="565" y="190" font-size="10" text-anchor="middle" fill="#E2E8F0">15–17 mm²</text>
+            <text x="565" y="208" font-size="9" text-anchor="middle" fill="#94A3B8">Daytime symptoms</text>
+          </g>
+
+          <!-- Severe -->
+          <g>
+            <text x="745" y="75" font-size="11" font-weight="bold" text-anchor="middle" fill="#A78BFA">SEVERE</text>
+            <ellipse cx="745" cy="130" rx="30" ry="11" fill="none" stroke="#A78BFA" stroke-width="2.5"/>
+            <ellipse cx="745" cy="130" rx="24" ry="7" fill="#A78BFA" opacity="0.2"/>
+            <text x="745" y="190" font-size="10" text-anchor="middle" fill="#E2E8F0">≥18 mm²</text>
+            <text x="745" y="208" font-size="9" text-anchor="middle" fill="#94A3B8">Thenar atrophy</text>
+          </g>
+
+          <!-- Arrow progression -->
+          <line x1="90" y1="130" x2="180" y2="130" stroke="#64748B" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="250" y1="130" x2="350" y2="130" stroke="#64748B" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="420" y1="130" x2="525" y2="130" stroke="#64748B" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="605" y1="130" x2="700" y2="130" stroke="#64748B" stroke-width="1" stroke-dasharray="3,3"/>
+
+          <!-- Legend -->
+          <text x="55" y="270" font-size="10" fill="#94A3B8">Shaded area = intraneural content. Flattening and hypoechoicity increase with severity.</text>
+          <text x="55" y="290" font-size="10" fill="#64748B">Dashed border = borderline zone requiring clinical correlation and supplementary measures (ΔCSA, WFR).</text>
+        </svg>
+        <div class="diagram-caption">CTS severity classification based on median nerve CSA at tunnel inlet. The borderline zone (10–12 mm²) reflects the overlap between upper-normal variation and subclinical compression — these patients should be evaluated with ΔCSA, WFR, and clinical symptoms before grading.</div>
+      </div>
+
+      <div class="img-placeholder">
+        <div class="ph-number">4</div>
+        <div class="ph-label">Median nerve CSA measurement — caliper placement at tunnel inlet</div>
+        <div class="ph-desc">Ultrasound image pending</div>
+      </div>
+
+      <h3>Alternative Diagnostic Methods</h3>
+      <p>While the single-point CSA at the tunnel inlet is the most widely used and validated method, some labs use comparative techniques as supplementary tools:</p>
+      <div class="info-card">
+        <p><strong>Delta CSA (ΔCSA):</strong> The difference between the wrist CSA (at tunnel inlet) and a forearm reference CSA measured 5–6 cm proximal. A ΔCSA &gt;2 mm² has been reported with up to 99% accuracy to rule in CTS. This method can be helpful when baseline nerve size varies (e.g., larger patients, athletes) because it compares the nerve to itself rather than a fixed threshold.</p>
+        <p style="margin-top: 12px;"><strong>Wrist-to-Forearm Ratio (WFR):</strong> Wrist CSA divided by forearm CSA. A WFR &gt;1.4 is suggestive of CTS. Like ΔCSA, this normalizes for individual variation.</p>
+        <p style="margin-top: 12px;"><strong>In practice:</strong> The single-point CSA at the inlet remains the primary diagnostic measure. The ΔCSA and WFR are most useful as supplementary confirmation when the inlet CSA falls in the borderline zone (10–12 mm²) or when clinical and sonographic findings don't align. A patient with 11 mm² CSA and a ΔCSA >2 mm² is more likely to have true CTS than one with 11 mm² and a ΔCSA of 1 mm².</p>
+      </div>
+
+      <div class="callout pearl">
+        <div class="callout-label">Clinical Pearl</div>
+        <p><strong>Bifid median nerve:</strong> Present in approximately 18–20% of the population. The nerve splits into two distinct bundles within the carpal tunnel, sometimes accompanied by a persistent median artery (10–16% prevalence). When measuring CSA in a bifid nerve, measure each bundle separately and sum the areas. A persistent median artery may show flow on color Doppler and should not be mistaken for intraneural vascularity.</p>
+      </div>
+
+      
+
+      <h3>Interactive CTS Severity Calculator</h3>
+      <p>Use the calculator below to compute your CSA measurements and generate an automated severity grade with clinical interpretation.</p>
+
+      <div class="calculator-group">
+        <div class="calc-input-row">
+          <div class="calc-input-group">
+            <label class="calc-input-label">Wrist CSA (at tunnel inlet)</label>
+            <input type="number" id="wristCSA" class="calc-input-field" placeholder="e.g., 10.5" step="0.1">
+            <div class="calc-input-unit">mm²</div>
+          </div>
+          <div class="calc-input-group">
+            <label class="calc-input-label">Forearm CSA (reference)</label>
+            <input type="number" id="forearmCSA" class="calc-input-field" placeholder="e.g., 7.5" step="0.1">
+            <div class="calc-input-unit">mm²</div>
+          </div>
+        </div>
+        <button class="calc-button" onclick="calculateCTS()">Calculate Severity</button>
+        
+        <div id="ctsResults" style="display:none;">
+          <div class="calc-result">
+            <div class="calc-result-label">Δ CSA (Wrist − Forearm)</div>
+            <div class="calc-result-value" id="ctsResultDelta">—</div>
+            <div class="calc-result-detail" id="ctsResultDeltaDetail"></div>
+          </div>
+          
+          <div class="calc-result">
+            <div class="calc-result-label">Wrist-to-Forearm Ratio</div>
+            <div class="calc-result-value" id="ctsResultWFR">—</div>
+            <div class="calc-result-detail" id="ctsResultWFRDetail"></div>
+          </div>
+
+          <div class="calc-result">
+            <div class="calc-result-label">CTS Severity Grade</div>
+            <div class="calc-result-value" id="ctsResultGrade">—</div>
+          </div>
+
+          <div id="ctsResultInterpretation" class="calc-interpretation"></div>
+        </div>
+      </div>
+
+      <h3>Additional Severity Indicators</h3>
+      <div class="deep-dive">
+        <div class="deep-dive-header">
+          <span class="dd-icon">▸</span>
+          <span>Beyond CSA: Qualitative Findings</span>
+        </div>
+        <div class="deep-dive-body">
+          <p><strong>Flexor retinaculum bowing:</strong> Measure the perpendicular distance from a line connecting the scaphoid to pisiform tubercles to the most prominent point of the retinaculum. Bowing &gt;4 mm indicates elevated carpal tunnel pressure.</p>
+          <p style="margin-top: 12px;"><strong>Power Doppler vascularity:</strong> Intraneural blood flow on power Doppler suggests chronic compression with neovascularization and inflammation. This finding correlates with severity and symptom duration.</p>
+          <p style="margin-top: 12px;"><strong>Fascicular changes:</strong> Loss of normal hypoechoic/hyperechoic fascicular pattern suggests swelling and edema. Severe cases show diffuse hypoechogenicity.</p>
+        </div>
+      </div>
+
+      <h3>Differential Diagnosis</h3>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>Palmaris longus hypertrophy:</strong> Superficial muscle that can mimic carpal tunnel narrowing</li>
+        <li><strong>Persistent median artery:</strong> Present in 10–16% of patients; shows pulsatile arterial flow on color Doppler within or adjacent to the nerve</li>
+        <li><strong>Space-occupying lesion:</strong> Ganglion, lipoma, tenosynovitis with fluid — assess with gray scale and Doppler</li>
+        <li><strong>Pronator syndrome / anterior interosseous syndrome:</strong> Median nerve compression proximal to carpal tunnel — examine forearm and proximal sites</li>
+      </ul>
+
+      <h3>Case Example — CTS post-release follow-up (advanced case)</h3>
+      <p>A real-world post-operative case demonstrating the CSA technique plus the imaging appearance of symptomatic scar tissue after a carpal tunnel release. The calipers and sub-retinacular scar measurement are useful teaching references even for a first-pass reader.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_cts_scar_trans_meas.png" alt="CTS post-release — median nerve CSA with callipers">
+          <div class="cap"><strong>SAX at tunnel inlet — CSA callipered</strong> Left median nerve CSA 16 mm² (mild–moderate CTS); right 11 mm² (borderline). Classic measurement placement at the proximal scaphoid/pisiform level. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_cts_scar_long_scar_deposit.png" alt="CTS post-release — scar tissue over distal flexor retinaculum">
+          <div class="cap"><strong>LAX — hypoechoic scar tissue over distal flexor retinaculum</strong> 9×3×6 mm scar deposit with hourglass deformity of the median nerve — query refusion post-op. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+      <div class="callout tip">
+        <div class="callout-label">Technique takeaway</div>
+        <p>Even though this is a post-release case, the caliper placement is identical to the diagnostic technique used in untreated CTS — use the radial and ulnar nerve margins, trace the inner edge, and measure at the proximal scaphoid/pisiform landmark.</p>
+      </div>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Alert</div>
+        <p><strong>ARDMS/Sonography Canada standardized approach:</strong> Always report (1) wrist CSA at tunnel inlet, (2) forearm reference CSA, (3) presence/absence of retinaculum bowing and power Doppler flow, (4) correlation with clinical presentation. Severity grading should integrate both CSA measurement and clinical context.</p>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-label">Common Pitfall</div>
+        <p><strong>Measurement level matters.</strong> The most common student error is measuring the median nerve CSA at the wrong level. The diagnostic measurement must be taken at the tunnel inlet (level of the proximal scaphoid/pisiform), not mid-tunnel or at the outlet. Measuring too distally gives falsely smaller values because the nerve is compressed flat. Measuring too proximally gives the forearm reference (not the diagnostic value). Always confirm your anatomical landmarks before placing calipers.</p>
+      </div>
+
+      <div class="callout pearl">
+        <div class="callout-label">Clinical Pearl</div>
+        <p><strong>Note on CTS thresholds:</strong> Published cutoff values vary between studies and populations. Lower screening cutoffs (9–10 mm²) maximize sensitivity for catching early disease but produce many borderline results. Higher EMG-correlated cutoffs (12–13 mm²) better predict symptomatic disease. Our grading system uses <10 mm² as definitively normal, 10–12 mm² as a gray zone requiring correlation, and ≥13 mm² as definitive CTS — this approach balances screening sensitivity with clinical specificity. What matters most is applying a consistent methodology and always correlating with clinical presentation.</p>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 2</div>
+        <div class="kc-question">What ΔCSA threshold has 99% accuracy to rule in CTS?</div>
+        <div class="kc-options">
+          <button class="kc-option" onclick="checkKC(this, false)">ΔCSA >1 mm²</button>
+          <button class="kc-option" onclick="checkKC(this, true)">ΔCSA >2 mm²</button>
+          <button class="kc-option" onclick="checkKC(this, false)">ΔCSA >3 mm²</button>
+          <button class="kc-option" onclick="checkKC(this, false)">ΔCSA >4 mm²</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> Delta CSA (wrist minus forearm CSA) >2 mm² has 99% accuracy to rule in carpal tunnel syndrome, making it one of the most powerful diagnostic metrics independent of absolute thresholds.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ULNAR NERVE AT GUYON'S CANAL -->
+    <section id="sec-4" class="section">
+      <h2><span class="section-number">4</span> Ulnar Nerve at Guyon's Canal</h2>
+      <p class="section-desc">Ulnar neuropathy at the wrist is less common than carpal tunnel syndrome but clinically important, especially in athletes and workers with repetitive hand use.</p>
+
+      <h3>Anatomy of Guyon's Canal</h3>
+      <p>Guyon's canal is a distinct anatomical compartment lateral to the carpal tunnel, bounded by:</p>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>Medial:</strong> Pisiform and pisohamate ligament</li>
+        <li><strong>Lateral:</strong> Hook of hamate</li>
+        <li><strong>Floor:</strong> Pisohamate and pisometacarpal ligaments</li>
+        <li><strong>Roof:</strong> Palmaris brevis and palmar fascia</li>
+      </ul>
+      <p>The ulnar artery and nerve pass through this space. Normal ulnar nerve CSA at Guyon's is &lt;5 mm².</p>
+
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/diagnostics-15-00592-g001.jpg" alt="Guyon's canal anatomy — cross-sectional diagram">
+          <div class="cap"><strong>Guyon's Canal — Anatomical Boundaries</strong> Cross-sectional anatomy showing the pisiform, hook of hamate, ulnar nerve, and ulnar artery within Guyon's canal. <span class="cite">Source: Gaspar et al., Diagnostics 2025. CC-BY 4.0</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/diagnostics-15-00592-g005.jpg" alt="Guyon's canal zones — nerve compression classification">
+          <div class="cap"><strong>Guyon's Canal — Zone Classification</strong> The three zones of ulnar nerve compression at the wrist: Zone 1 (mixed), Zone 2 (deep motor), Zone 3 (superficial sensory). <span class="cite">Source: Gaspar et al., Diagnostics 2025. CC-BY 4.0</span></div>
+        </div>
+      </div>
+
+      <h3>Gross & Gelberman Zones</h3>
+      <p>Ulnar nerve compression at the wrist is classified into three zones based on the site of compression:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Zone</th>
+              <th>Location</th>
+              <th>Motor Deficit</th>
+              <th>Sensory Loss</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Zone 1</strong></td>
+              <td>Proximal to Guyon's canal bifurcation</td>
+              <td>Mixed motor + sensory</td>
+              <td>Dorsal + volar ulnar nerve distribution</td>
+            </tr>
+            <tr>
+              <td><strong>Zone 2</strong></td>
+              <td>Deep motor branch within canal</td>
+              <td>Deep motor branch (hypothenar + lumbricals) — weakness of intrinsic hand muscles</td>
+              <td>None (pure motor)</td>
+            </tr>
+            <tr>
+              <td><strong>Zone 3</strong></td>
+              <td>Superficial sensory branch</td>
+              <td>None</td>
+              <td>Volar ulnar hand + 5th digit</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Causes of Ulnar Neuropathy at Wrist</h3>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>Ganglion cyst</strong> (most common, ~50% of cases) — usually arises from pisohamate joint</li>
+        <li><strong>Hook of hamate fracture</strong> — sports injury (squash, tennis, baseball)</li>
+        <li><strong>Hypothenar hammer syndrome</strong> — repetitive trauma to ulnar artery (tool vibration, karate)</li>
+        <li><strong>Lipoma or other mass</strong></li>
+        <li><strong>Compression from anomalous muscles</strong> (accessory abductor digiti minimi)</li>
+      </ul>
+
+      <h3>Ultrasound Evaluation</h3>
+      <div class="info-card">
+        <p><strong>Transverse imaging:</strong> Position the probe at the level of the pisiform and hook of hamate. Measure ulnar nerve CSA. Normal &lt;5 mm². Enlarged nerve suggests compression.</p>
+        <p style="margin-top: 12px;"><strong>Longitudinal imaging:</strong> Trace the ulnar nerve as it approaches and exits Guyon's canal. Look for mass effect, nerve swelling, or color flow in the adjacent ulnar artery.</p>
+        <p style="margin-top: 12px;"><strong>Mass assessment:</strong> If a ganglion or lipoma is present, measure size and note its relationship to nerve and vessel. Doppler can help differentiate fluid (cystic, no flow) from arterial pathology (Doppler signal).</p>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-label">Tip</div>
+        <p><strong>Cyclist's palsy & handlebar syndrome:</strong> Compression of superficial sensory branch from chronic pressure on handlebars. Results in sensory loss (zone 3 distribution) without motor deficit. Look for nerve swelling and careful history of repetitive pressure.</p>
+      </div>
+
+      <h3>Hypothenar Hammer Syndrome</h3>
+      <p><strong>Mechanism:</strong> Repetitive blunt trauma to the hypothenar eminence (using the palm as a hammer, power tools, martial arts). This damages the ulnar artery as it crosses the hook of hamate, leading to thrombosis, aneurysm, or vasospasm.</p>
+      <div class="info-card">
+        <p><strong>US findings:</strong> Thickened or thrombosed ulnar artery at Guyon's canal level. May see aneurysmal dilation, absent color flow in the affected segment, or turbulent flow patterns. The ulnar nerve may be secondarily compressed by the enlarged vessel.</p>
+        <p style="margin-top: 12px;"><strong>Clinical correlation:</strong> Allen test (compress both radial and ulnar arteries, release ulnar only — delayed reperfusion of the palm suggests ulnar artery occlusion). Patients present with cold intolerance, numbness in ring/little fingers, and hypothenar pain.</p>
+      </div>
+
+      <h3>Sports-Related Ulnar Neuropathy</h3>
+      <p><strong>Common in:</strong> Cycling (handlebar pressure), racquet sports (grip strength), baseball (throwing mechanics with valgus stress), weightlifting (wrist position). Sonography can document nerve enlargement and help guide conservative management or injection therapy.</p>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Tip</div>
+        <p><strong>Zone 2 is the most commonly affected zone in Guyon's canal</strong> because the deep motor branch curves around the hook of hamate, making it vulnerable to ganglion cysts and fractures. Pure motor deficit (no sensory loss) = Zone 2 compression. If the patient has both motor and sensory loss, suspect Zone 1 (proximal, before the nerve bifurcates).</p>
+      </div>
+
+      <div class="callout pearl">
+        <div class="callout-label">Clinical Pearl</div>
+        <p><strong>Guyon's canal vs. cubital tunnel:</strong> Ulnar nerve compression can occur at the elbow (cubital tunnel) or the wrist (Guyon's canal). The key differentiator is the dorsal cutaneous branch — it branches off proximal to Guyon's canal. If dorsal hand sensation is intact (4th/5th fingers dorsum), the lesion is at the wrist. If dorsal sensation is also lost, the compression is at or proximal to the elbow.</p>
+      </div>
+
+      <h3>Case Example — Ganglion cyst in Guyon's canal</h3>
+      <p>Right wrist, flexors view at the level of the <strong>pisiform</strong>, directly over Guyon's canal. The probe-position photo below anchors the scan — probe transverse on the ulnar side of the volar wrist at the pisiform. A rounded hypoechoic lesion sits sandwiched between the ulnar artery and the ulnar nerve inside the canal — the nerve is the structure being compressed. Colour Doppler separates the artery (flow) from the cyst (avascular) and rules out a pseudoaneurysm mimic.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_trans.jpg" alt="Probe position — volar wrist SAX over Guyon's canal">
+          <div class="cap"><strong>Probe position — Volar wrist SAX (Guyon's)</strong> Probe transverse across the ulnar half of the volar wrist at the pisiform level. Same hand posture as the carpal-tunnel SAX — just slide ulnar to bring pisiform, ulnar artery, and ulnar nerve into the field. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_guyon_3.png" alt="Guyon's canal ganglion — SAX B-mode at pisiform level">
+          <div class="cap"><strong>SAX at pisiform — grey-scale</strong> Well-defined hypoechoic lesion with internal septations sitting in Guyon's canal at the pisiform level. Posterior acoustic enhancement confirms fluid content — consistent with a ganglion cyst. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_guyon_1.png" alt="Guyon's canal ganglion — SAX with colour Doppler showing ulnar artery + avascular cyst + displaced nerve">
+          <div class="cap"><strong>SAX + colour Doppler — artery / ganglion / nerve</strong> The <strong>ulnar artery</strong> lights up radial to the cyst; the <strong>ganglion</strong> is completely avascular in the middle; the <strong>ulnar nerve</strong> is flattened just ulnar (left) to the cyst — this is the structure clinically compressed. Doppler also excludes a pseudoaneurysm. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_guyon_2.png" alt="Guyon's canal ganglion — LAX with callipers">
+          <div class="cap"><strong>LAX along the canal — extent measured</strong> Longitudinal view shows the craniocaudal length of the cyst within Guyon's canal; callipers document cyst dimensions (0.17 cm / 0.44 cm / 0.2 cm at multiple levels). Useful for follow-up after aspiration or surgery. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_guyon_4.png" alt="Guyon's canal — compressed ulnar nerve with calliper">
+          <div class="cap"><strong>Compressed ulnar nerve — close-up</strong> High-resolution view of the ulnar nerve adjacent to the cyst with a calliper measuring the flattened nerve segment (D1 0.35 cm). Correlates with the patient's Zone 2 motor-predominant ulnar neuropathy. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: DORSAL EXTENSOR COMPARTMENTS -->
+    <div class="part-banner">Part III · Tendons — extensors &amp; flexors</div>
+    <section id="sec-5" class="section">
+      <h2><span class="section-number">5</span> Dorsal Extensor Compartments</h2>
+      <p class="section-desc">The six dorsal extensor compartments are frequent sites of tenosynovitis and mechanical disorders. Understanding their anatomy and pathology is essential for complete wrist evaluation.</p>
+
+      <h3>Six-Compartment Overview</h3>
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_svg_dorsal_compartments.svg" alt="Dorsal extensor compartments — axial cross-section at distal radius showing all 6 compartments">
+        <div class="cap"><strong>Dorsal Extensor Compartments — Axial Cross-Section</strong> All six extensor compartments at the distal radius/ulna level with Lister's tubercle landmark, extensor retinaculum, and septa. Each compartment is color-coded with tendon identification and clinical significance table. <span class="cite">© SonoAtlas / CCMSU — Original diagram</span></div>
+      </div>
+
+      <h3>Normal Sonographic Anatomy — Dorsal Compartments 1–6 (SAX Survey)</h3>
+      <p>Sequential short-axis images as the probe sweeps radial to ulnar across the dorsal wrist. The probe-position photo below anchors the hand/wrist posture used to generate the SAX survey — keep the wrist in neutral to slight flexion on a pillow and sweep radial→ulnar across Lister's tubercle. Anchor your eye on these normal appearances before calling tenosynovitis or tendinopathy in any compartment.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_dorsal_general.jpg" alt="Probe position — dorsal wrist SAX survey">
+          <div class="cap"><strong>Probe position — Dorsal SAX survey</strong> Wrist pronated, probe transverse on the dorsal distal radius across Lister's tubercle. Sweep radial→ulnar to hit all six compartments in sequence. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_dorsal_c1.jpg" alt="Normal compartment 1 — SAX (APL + EPB)">
+          <div class="cap"><strong>Compartment 1 — APL + EPB</strong> Two rounded tendons over the radial styloid. Look for the subcompartmental septum (~30% of patients) between APL and EPB. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_dorsal_c2.jpg" alt="Normal compartment 2 — SAX (ECRL + ECRB)">
+          <div class="cap"><strong>Compartment 2 — ECRL + ECRB</strong> Paired tendons just ulnar to C1, running along the dorsal radius. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_dorsal_c3_c4.jpg" alt="Normal compartments 3 and 4 — SAX at Lister's tubercle">
+          <div class="cap"><strong>Compartments 3 + 4 — at Lister's tubercle</strong> EPL (C3) angles around Lister's tubercle toward the thumb; EDC/EIP (C4) lie just ulnar. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_dorsal_c4_c5.jpg" alt="Normal compartments 4 and 5 — SAX">
+          <div class="cap"><strong>Compartments 4 + 5 — EDC/EIP and EDM</strong> Cluster of EDC tendons with EIP on the radial side; EDM (C5) sits more ulnar over the distal radio-ulnar joint. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_dorsal_c6.jpg" alt="Normal compartment 6 — SAX (ECU in groove)">
+          <div class="cap"><strong>Compartment 6 — ECU in its groove</strong> Single oval tendon seated in the dorsal groove of the ulnar head. Baseline for the supination subluxation manoeuvre. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <h3>Compartment 1: de Quervain's Tenosynovitis (APL + EPB)</h3>
+      <p><strong>Anatomy:</strong> Most lateral compartment over the radial styloid. Contains abductor pollicis longus (APL) and extensor pollicis brevis (EPB).</p>
+      <p><strong>Pathology:</strong> de Quervain's tenosynovitis is inflammation of the tendon sheath, often triggered by repetitive gripping or pinching. Common in new parents (baby lifting), racquet sports, gardening.</p>
+      <p><strong>US findings:</strong> Tenosynovial fluid surrounding tendons, tendon hypoechoicity or thickening, positive Finkelstein test (pain with resisted thumb IP flexion in adduction). Measure sheath thickness. Power Doppler may show synovial hyperemia in acute cases.</p>
+
+      <div class="callout pearl">
+        <div class="callout-label">Clinical Pearl</div>
+        <p><strong>Subcompartmentalization in de Quervain's:</strong> Up to 30% of patients have a septum dividing compartment 1 into separate tunnels for APL and EPB. This is clinically important because if only one subcompartment is inflamed, a single injection may miss the affected side. On ultrasound, look for a thin fibrous septum between the two tendons in transverse view at the radial styloid.</p>
+      </div>
+
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_dqt_trans.png" alt="de Quervain's tenosynovitis — transverse compartment 1">
+          <div class="cap"><strong>de Quervain's — SAX compartment 1</strong> Thickened hypoechoic C1 retinaculum over APL and EPB at the radial styloid, with peritendinous fluid. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_dqt_trans_doppler.png" alt="de Quervain's tenosynovitis — colour Doppler">
+          <div class="cap"><strong>With colour Doppler</strong> Peritendinous hyperaemia confirms active inflammation. Always check for a septum dividing APL from EPB (~30% of patients) before injection. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <h3>Compartment 2: ECRL & ECRB</h3>
+      <p>Extensor carpi radialis longus and brevis. Often spared in isolated de Quervain's. May be involved in dorsal wrist synovitis or rheumatologic conditions.</p>
+
+      <h3>Compartment 3: EPL (Lister's Tubercle Landmark)</h3>
+      <p><strong>Key landmark:</strong> Lister's tubercle is the most prominent bony ridge on the dorsal wrist, separating compartments 2 and 3. The extensor pollicis longus (EPL) runs in compartment 3.</p>
+      <p><strong>Pathology:</strong> EPL tendon rupture can occur after distal radius fracture (uncommon but classic). Rheumatoid arthritis may cause rupture due to erosion.</p>
+
+      <h3>Compartment 4: EDC & EIP (Intersection Syndrome)</h3>
+      <p><strong>Anatomy:</strong> Contains extensor digitorum communis (EDC, which supplies digits 2–5) and extensor indicis proprius (EIP, which inserts on index finger).</p>
+      <p><strong>Intersection syndrome:</strong> Inflammation at the site where compartment 2 (ECRL/ECRB) and compartment 4 (EDC/EIP) cross, approximately 4–6 cm proximal to the wrist crease. Presents with dorsal wrist pain and swelling. Often seen in rowers, tennis players, or after sudden increase in gripping activity.</p>
+      <p><strong>US findings:</strong> Hypoechoic tendon sheath fluid, tendon thickening, crepitus on dynamic scanning (tendon motion). Characteristically, the swelling is proximal to the main wrist area.</p>
+
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_intersect_trans.png" alt="Intersection syndrome — dorsal forearm SAX">
+          <div class="cap"><strong>SAX — 4–6 cm proximal to the wrist</strong> Hypoechoic peritendinous fluid at the crossover of C2 (ECRL/ECRB) and C4 (EDC/EIP) — the anatomical hallmark of intersection syndrome. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_intersect_trans_doppler.png" alt="Intersection syndrome — colour Doppler">
+          <div class="cap"><strong>With colour Doppler</strong> Active hyperaemia around the crossover site. Helps differentiate acute intersection syndrome from chronic tendinosis. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+      <div class="sono-img-full">
+        <video src="course_images/04_wrist_hand/wh_video_path_intersect.mp4" controls muted loop playsinline preload="metadata"></video>
+        <div class="cap"><strong>Dynamic sweep — C2/C4 crossover</strong> Real-time glide of the C2 (ECRL/ECRB) and C4 (EDC/EIP) tendons through the inflamed crossover. Peritendinous fluid and tendon thickening are easiest to appreciate dynamically. <span class="cite">Source: CCMSU teaching archive</span></div>
+      </div>
+
+      <h3>Compartment 5: EDM</h3>
+      <p>Extensor digiti minimi (fifth finger extensor). Less commonly involved in isolated pathology but assessed in comprehensive wrist examination.</p>
+
+      <h3>Compartment 6: ECU (Subluxation Risk)</h3>
+      <p><strong>Anatomy:</strong> Most ulnar (medial) compartment. Extensor carpi ulnaris (ECU) runs in a groove on the ulnar side of the distal radius.</p>
+      <p><strong>Subluxation/dislocation:</strong> ECU can sublux (slip) out of its groove with wrist supination and ulnar deviation (particularly during sports). This causes snapping, pain, and instability.</p>
+      <p><strong>Dynamic US:</strong> Perform wrist supination while imaging the ECU compartment in transverse view. Normal: tendon remains in groove. Subluxed: tendon shifts medially/volarly with supination. This dynamic finding is diagnostic and best performed during provocative maneuver.</p>
+      <p><strong>Sports context:</strong> ECU subluxation is seen in tennis players, golfers, and other racquet sports athletes.</p>
+
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_dorsal_c6.jpg" alt="Probe position — Compartment 6 ECU, dorsal-ulnar wrist">
+          <div class="cap"><strong>Probe position — C6 dynamic</strong> Probe transverse over the dorsal-ulnar wrist directly above the ECU groove. Hold the hand in neutral pronation, then ask the patient to supinate against resistance and watch the tendon in real time. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_dorsal_c6.jpg" alt="Normal ECU in groove — SAX">
+          <div class="cap"><strong>SAX — ECU seated in groove (baseline)</strong> Single oval tendon in the dorsal ulnar groove. This is the neutral-pronation starting point before the supination provocative maneuver. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-label">Common Pitfall</div>
+        <p><strong>ECU subluxation can occur in asymptomatic individuals.</strong> Studies show that ECU displacement of up to 50% can be a normal variant with ulnar deviation. Do not call pathology based on imaging alone — always correlate with the patient's symptoms and clinical presentation. True pathologic subluxation typically reproduces the patient's pain during the provocative maneuver.</p>
+      </div>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Tip</div>
+        <p><strong>Intersection syndrome location is key:</strong> It occurs 4–6 cm proximal to the wrist crease (not at the wrist itself). This is a common exam question — students often confuse it with de Quervain's because both involve the radial side. Remember: de Quervain's = at the radial styloid (compartment 1), intersection syndrome = proximal forearm (where compartments 2 and 4 cross).</p>
+      </div>
+
+      <h3>Extensor Apparatus — Detailed Anatomy</h3>
+      <p>The extensor apparatus is a complex system of tendons, bands, and ligaments that controls finger extension. Understanding its anatomy is essential for evaluating dorsal hand pathology, particularly sagittal band injuries and extensor tendon subluxation.</p>
+
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_svg_extensor_lateral.svg" alt="Extensor apparatus lateral view — ED tendon, central slip, lateral bands, retinacular ligaments">
+          <div class="cap"><strong>Extensor Apparatus — Lateral View</strong> Complete lateral anatomy from MC to DP: ED tendon trifurcation into central slip and lateral bands, terminal tendon insertion at DP, oblique (Landsmeer) and transverse retinacular ligaments, triangular ligament, and sagittal band at MCP. <span class="cite">© SonoAtlas / CCMSU</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_svg_dorsal_hood.svg" alt="Dorsal hood — extensor apparatus dorsal view showing sagittal bands and extensor mechanism">
+          <div class="cap"><strong>Dorsal Hood — Extensor Apparatus (Dorsal View)</strong> The dorsal hood complex: sagittal band wrapping the MCP, transverse and oblique bands, lateral bands from lumbrical/interossei, triangular ligament at DIP level, and the central slip inserting at the base of the middle phalanx. <span class="cite">© SonoAtlas / CCMSU</span></div>
+        </div>
+      </div>
+
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_svg_sagittal_band_tear.svg" alt="Sagittal band injury — normal, subluxation, and dislocation of extensor tendon">
+        <div class="cap"><strong>Sagittal Band Injury — MCP Flexion View</strong> Short-axis progression: (A) Normal — ED tendon centralized over MC head, (B) Subluxation — radial sagittal band tear with ED shifting ulnar, (C) Dislocation — complete tear with ED falling into ulnar gutter. Dynamic assessment with MCP flexion is essential as subluxation may reduce in extension. <span class="cite">© SonoAtlas / CCMSU — Original diagram</span></div>
+      </div>
+
+      <h3>Case Example — Dorsal hood / sagittal band subluxation (dynamic)</h3>
+      <p>The ultrasound counterpart to the diagram above. Static imaging in neutral looks normal; the diagnosis reveals itself only on dynamic MCP clench.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_dorsal_hood_neutral.png" alt="Dorsal hood — neutral position">
+          <div class="cap"><strong>Neutral — extensor centred</strong> ED tendon sits midline over the MC head. No static abnormality. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_dorsal_hood_sublux.png" alt="Dorsal hood — subluxation on flexion">
+          <div class="cap"><strong>Flexion — extensor slips off MC head</strong> Sagittal band disruption allows the ED tendon to migrate into the ulnar gutter. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+      <div class="sono-img-full">
+        <video src="course_images/04_wrist_hand/wh_video_path_dorsal_hood.mp4" controls muted loop playsinline preload="metadata"></video>
+        <div class="cap"><strong>Dynamic MCP flex/extend — subluxation reveal</strong> Real-time capture of the extensor tendon snapping off the MC head as the patient clenches the fist; returns centrally on extension. This dynamic sign is the diagnostic clincher — static imaging alone often looks normal. <span class="cite">Source: CCMSU teaching archive</span></div>
+      </div>
+
+      <h3>Case Example — Distal extensor tear (Mallet finger, D3)</h3>
+      <p>Avulsion of the terminal extensor tendon at the base of the distal phalanx. Two views from the same patient — neutral position and active flexion — demonstrate the extensor lag.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_mallet_ext_neutral.png" alt="Mallet finger — neutral position">
+          <div class="cap"><strong>Neutral — terminal extensor discontinuity</strong> Focal defect at the P3 base; retracted tendon stump visible. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_mallet_flex.png" alt="Mallet finger — flexion view">
+          <div class="cap"><strong>Active extension attempt</strong> DIP stays flexed despite the patient's attempt to extend — imaging correlate of the mallet deformity. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <h3>Case Example — Central slip / Boutonnière (D3 PIP)</h3>
+      <p>Central slip avulsion from the dorsal base of the middle phalanx. Caught early, splint therapy prevents the chronic boutonnière deformity. Pairs with the extensor apparatus diagrams above.</p>
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_path_boutonniere_still.png" alt="Boutonnière — LAX D3 PIP central slip disruption">
+        <div class="cap"><strong>LAX dorsal D3 PIP — central slip disruption</strong> Disruption of the central slip at the P2 base with callipers on the torn fibre tip (D1 0.14 cm / D2 0.07 cm). <span class="cite">Source: CCMSU teaching archive</span></div>
+      </div>
+      <div class="sono-img-full">
+        <video src="course_images/04_wrist_hand/wh_video_path_boutonniere.mp4" controls muted loop playsinline preload="metadata"></video>
+        <div class="cap"><strong>Dynamic PIP flex/extend — lateral band behaviour</strong> Real-time clip showing the lateral bands beginning to sublux volar with repetitive flexion — the mechanism behind the eventual boutonnière deformity. <span class="cite">Source: CCMSU teaching archive</span></div>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 3</div>
+        <div class="kc-question">Intersection syndrome involves which two compartments crossing?</div>
+        <div class="kc-options">
+          <button class="kc-option" onclick="checkKC(this, false)">Compartments 1 and 2</button>
+          <button class="kc-option" onclick="checkKC(this, true)">Compartments 2 and 4</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Compartments 3 and 4</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Compartments 5 and 6</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> Intersection syndrome occurs where the extensor carpi radialis tendons (compartment 2) cross over the EDC/EIP tendons (compartment 4), about 4–6 cm proximal to the wrist crease.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FLEXOR TENDONS & PULLEYS (TRIGGER FINGER) -->
+    <section id="sec-6" class="section">
+      <h2><span class="section-number">6</span> Flexor Tendons &amp; Pulleys (Trigger Finger)</h2>
+<div class="callout update">
+<div class="callout-label">Threshold · A1 pulley thickness</div>
+<p>An <strong>A1 pulley thickness ≥ 0.9&nbsp;mm</strong> on US (Kim 2014) correlates with symptomatic trigger finger; normal A1 pulley &lt; 0.5&nbsp;mm. Dynamic scanning during active flexion/extension reveals the &ldquo;triggering&rdquo; catch at the A1 pulley entrance — a sign that static imaging misses. US-guided A1-pulley steroid injection has higher first-pass resolution than landmark technique (Bodor 2009, reaffirmed by 2023 meta-analyses).</p>
+</div>
+
+      <p class="section-desc">Trigger finger (stenosing flexor tenosynovitis) is common and readily diagnosed with ultrasound. Understanding pulley anatomy is key to targeted treatment.</p>
+
+      <h3>Flexor Tendon Anatomy</h3>
+      <p>The flexor digitorum superficialis (FDS) and flexor digitorum profundus (FDP) work together to flex the fingers. They meet at the Camper's chiasm (anatomical junction where tendons cross) in the palm.</p>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>FDS:</strong> Originates from forearm, inserts on base of middle phalanx. Primary flexor of PIP joint.</li>
+        <li><strong>FDP:</strong> Originates from forearm, inserts on base of distal phalanx. Primary flexor of DIP joint.</li>
+      </ul>
+
+      <h3>Normal Sonographic Anatomy — Volar Finger</h3>
+      <p>Baseline images at the MCP, PIP, and DIP levels. The probe-position photo below anchors the volar finger scan — finger extended on the pad, probe LAX along the midline flexor surface, then rock SAX at each joint (MCP → PIP → DIP). Pair these stills with the dynamic flexion clips below before calling any flexor-tendon pathology.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_volar_finger.jpg" alt="Probe position — volar finger LAX/SAX survey">
+          <div class="cap"><strong>Probe position — Volar finger survey</strong> Finger extended on a pillow/pad, probe placed LAX along the volar midline. Slide from MCP to DIP; rock to SAX at each joint crease to document A1/A2/A4 pulley levels. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_finger_volar_mcp_long.jpg" alt="Normal volar finger — LAX at MCP">
+          <div class="cap"><strong>LAX at MCP — A1 pulley level</strong> Thin hyperechoic A1 pulley over FDS and FDP tendons. Normal A1 thickness &lt;0.5 mm. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_finger_volar_mcp_trans.jpg" alt="Normal volar finger — SAX at MCP">
+          <div class="cap"><strong>SAX at MCP</strong> Rounded FDS/FDP cross-section over the volar MC head; volar plate just deep. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_finger_volar_dip_long.jpg" alt="Normal volar finger — LAX at DIP">
+          <div class="cap"><strong>LAX at DIP</strong> FDP insertion into the distal phalanx — essential reference for jersey-finger avulsion cases. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+      <p style="margin:18px 0 8px;color:var(--text-muted);font-size:13px">Dynamic gliding clips — LAX and SAX at the A1/A2 pulleys (auto-play on scroll):</p>
+      <div class="sono-img-row" style="grid-template-columns:repeat(auto-fit,minmax(360px,1fr))">
+        <div class="sono-img-card">
+          <video src="course_images/04_wrist_hand/wh_video_finger_dynamic_long.mp4" controls muted loop playsinline preload="metadata"></video>
+          <div class="cap"><strong>Dynamic flexion — LAX</strong> Normal gliding of FDS/FDP under the A1 and A2 pulleys. No catching. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <video src="course_images/04_wrist_hand/wh_video_finger_dynamic_trans.mp4" controls muted loop playsinline preload="metadata"></video>
+          <div class="cap"><strong>Dynamic flexion — SAX</strong> Smooth axial rotation of the paired tendons through the A1 pulley. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_svg_pulley_system.svg" alt="Flexor tendon pulley system — lateral view showing A1-A5 annular and C1-C3 cruciate pulleys">
+        <div class="cap"><strong>Flexor Tendon Pulley System — Lateral View</strong> Complete pulley anatomy from metacarpal to distal phalanx: A1–A5 annular pulleys (blue), C1–C3 cruciate pulleys (green), FDP and FDS tendons, volar plates, and palmar aponeurosis. A1 pulley (red) is highlighted as the trigger finger site. <span class="cite">© SonoAtlas / CCMSU — Original diagram</span></div>
+      </div>
+
+      <h3>Pulley System (A1–A5 & Cruciate Pulleys)</h3>
+      <p>Annular (A) and cruciate (C) pulleys form a tunnel that guides flexor tendons and maintains mechanical advantage during flexion.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Pulley</th>
+              <th>Location</th>
+              <th>Thickness (Normal)</th>
+              <th>Clinical Significance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>A1</strong></td>
+              <td>At MCP joint level</td>
+              <td>~0.5 mm</td>
+              <td><strong>Most common site of trigger finger</strong> — thickening >1 mm diagnostic</td>
+            </tr>
+            <tr>
+              <td><strong>A2</strong></td>
+              <td>Proximal to PIP joint</td>
+              <td>~0.6 mm</td>
+              <td>Less often affected; rarely triggering at this level</td>
+            </tr>
+            <tr>
+              <td><strong>A3</strong></td>
+              <td>At PIP joint</td>
+              <td>—</td>
+              <td>Thin, often not visualized</td>
+            </tr>
+            <tr>
+              <td><strong>A4</strong></td>
+              <td>Proximal to DIP joint</td>
+              <td>—</td>
+              <td>Thin structure</td>
+            </tr>
+            <tr>
+              <td><strong>A5</strong></td>
+              <td>At DIP joint</td>
+              <td>—</td>
+              <td>Thin structure</td>
+            </tr>
+            <tr>
+              <td><strong>C1, C2</strong></td>
+              <td>Between A pulleys</td>
+              <td>—</td>
+              <td>Cruciate arrangement, flexible</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      
+
+      <h3>Trigger Finger (Stenosing Flexor Tenosynovitis)</h3>
+      <p><strong>Pathophysiology:</strong> The A1 pulley thickens (fibrous hyperplasia) and/or the tendon develops a nodule. During flexion, the thickened tendon struggles to pass through the narrowed A1 pulley, causing a mechanical "catching" or "snapping" sensation. Often the finger locks in flexion and requires manual extension.</p>
+
+      <h3>Ultrasound Findings in Trigger Finger</h3>
+      <div class="info-card">
+        <p><strong>A1 pulley thickening:</strong> Measure the A1 pulley thickness in transverse view at the MCP joint level. Normal ~0.5 mm. Trigger finger typically shows A1 thickness &gt;1 mm.</p>
+        <p style="margin-top: 12px;"><strong>Flexor tendon nodule:</strong> Hypoechoic or iso-echoic nodule on the FDS or FDP tendon at or just proximal to the A1 pulley. Size ranges from small (<3 mm) to large (>5 mm).</p>
+        <p style="margin-top: 12px;"><strong>Tenosynovitis:</strong> Fluid surrounding the flexor tendons, indicating inflammation. Power Doppler may show hyperemia in acute/active cases.</p>
+        <p style="margin-top: 12px;"><strong>Dynamic assessment:</strong> Perform active finger flexion and extension during scanning. Observe the tendon nodule "catching" as it passes the A1 pulley. In severe cases, the tendon may not move smoothly.</p>
+      </div>
+
+      <h3>Case Example — FCR tenosynovitis (wrist-level flexor)</h3>
+      <p>A distinct flexor-tendon case at the <strong>volar wrist</strong>, not the finger. Flexor carpi radialis runs in its own fibro-osseous tunnel at the distal radius / trapezium and can develop peritendinous fluid and hyperaemia in isolation — often with an adjacent CMC joint problem. Worth keeping in mind on any radial volar wrist pain presentation.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fcr_1.jpg" alt="FCR tenosynovitis — peritendinous fluid at the volar wrist">
+          <div class="cap"><strong>FCR tenosynovitis — grey-scale</strong> Peritendinous fluid tracks along the FCR tendon adjacent to the trapezium at the distal radial volar wrist. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fcr_2.jpg" alt="FCR tenosynovitis — colour Doppler">
+          <div class="cap"><strong>FCR tenosynovitis — with colour Doppler</strong> Peritendinous hyperaemia confirms active inflammation; correlate for an adjacent CMC/STT joint component. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+      <div class="sono-img-full">
+        <video src="course_images/04_wrist_hand/wh_video_path_fcr.mp4" controls muted loop playsinline preload="metadata"></video>
+        <div class="cap"><strong>Dynamic sweep — FCR tendon glide</strong> Real-time clip showing FCR glide within the peritendinous fluid collar — dynamic assessment differentiates tenosynovitis from intra-tendinous tendinosis. <span class="cite">Source: CCMSU teaching archive</span></div>
+      </div>
+
+      <h3>Case Example — Trigger thumb (FPL at A1 pulley)</h3>
+      <p>The textbook ultrasound pattern: thickened A1 pulley with a hypoechoic nodule on the flexor pollicis longus. Colour Doppler shows peritendinous hyperaemia, and the dynamic clip captures the mechanical catch.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fpl_trigger_long.png" alt="Trigger thumb — LAX A1 pulley with FPL nodule">
+          <div class="cap"><strong>LAX — A1 pulley thickening with FPL nodule</strong> Thickened A1 pulley with a hypoechoic iso-echoic nodule just proximal. Classic trigger-finger morphology. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fpl_trigger_long_doppler.png" alt="Trigger thumb — colour Doppler">
+          <div class="cap"><strong>LAX + colour Doppler</strong> Active peritendinous hyperaemia at the A1 pulley — an injection target. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+      <div class="sono-img-full">
+        <video src="course_images/04_wrist_hand/wh_video_path_fpl_trigger.mp4" controls muted loop playsinline preload="metadata"></video>
+        <div class="cap"><strong>Dynamic — the catch at A1</strong> The nodule hangs at the A1 entrance and snaps through as the patient flexes the thumb — the imaging equivalent of the palpable click. This is the clip to show patients to explain their symptom. <span class="cite">Source: CCMSU teaching archive</span></div>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-label">Tip</div>
+        <p><strong>US-guided A1 pulley injection:</strong> Ultrasound enables precise placement of corticosteroid into the tendon sheath at the A1 pulley level. This guided approach improves efficacy and reduces complications. Success rate for US-guided injection is 70–80% at 1 month with potential need for repeat injection.</p>
+      </div>
+
+      <h3>Case Example — FPL partial tear (thumb)</h3>
+      <p>Partial tear of the flexor pollicis longus with secondary tenosynovitis. Good example of how a partial tear looks on US — fibre discontinuity plus inflammatory fluid — and why dynamic glide asymmetry matters.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fpl_partial_sag.png" alt="FPL partial tear — sagittal">
+          <div class="cap"><strong>Sagittal — fibre discontinuity</strong> Focal hypoechoic gap within the FPL tendon, consistent with partial tear. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fpl_partial_tenosynovitis.png" alt="FPL partial tear — with tenosynovitis">
+          <div class="cap"><strong>Peritendinous fluid</strong> Surrounding tenosynovial fluid confirms active inflammation accompanying the partial tear. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <h3>Case Example — FPL tear over surgical hardware</h3>
+      <p>An instructive case of tendon discontinuity where post-fracture hardware has abraded the flexor pollicis longus. Locate the proximal and distal stumps to help the surgeon plan reconstruction.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fpl_hardware_proximal.png" alt="FPL tear with hardware — proximal stump">
+          <div class="cap"><strong>Proximal stump</strong> Retracted tendon end visible over the hardware. Measure retraction distance to help staging. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_fpl_hardware_distal.png" alt="FPL tear with hardware — distal stump at thenar level">
+          <div class="cap"><strong>Distal stump at thenar level</strong> Distal remnant at the thenar eminence — document both stumps in the same patient. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <h3>Differential Diagnoses</h3>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>Flexor tendon synovitis:</strong> Diffuse tenosynovial fluid without A1 thickening — often rheumatologic or post-traumatic</li>
+        <li><strong>Flexor tendon rupture:</strong> Discontinuity or retraction of tendon, history of trauma or chronic disease</li>
+        <li><strong>Intrinsic hand muscle tightness:</strong> No tendon/pulley pathology; mechanical dysfunction from dorsal interossei or lumbricals</li>
+        <li><strong>Dupuytren's contracture:</strong> Thickening of the palmar fascia (not the tendon sheath). Appears as hypoechoic nodules or cords in the palmar fascia overlying the flexor tendons, typically at the 4th and 5th digits. Can cause fixed flexion contracture. On ultrasound, look for a superficial hypoechoic thickening separate from the deeper flexor tendon complex.</li>
+      </ul>
+
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_svg_dupuytren.svg" alt="Dupuytren's disease — palmar fibromatosis progression from normal to nodule to cord contracture">
+        <div class="cap"><strong>Dupuytren's Disease — Palmar Fibromatosis</strong> Three-panel progression: (A) Normal palmar fascia with pretendinous bands, (B) Early disease with hypoechoic nodule at ring/little finger, (C) Late disease with thickened cord, multiple nodules, and MCP flexion contracture. Ultrasound differentiates superficial palmar fascia pathology from deeper flexor tendon involvement. <span class="cite">© SonoAtlas / CCMSU — Original diagram</span></div>
+      </div>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Tip</div>
+        <p><strong>Trigger finger vs. Dupuytren's:</strong> Both cause finger flexion problems, but they are completely different pathologies. Trigger finger = A1 pulley thickening with tendon catching (deep structure, dynamic finding). Dupuytren's = palmar fascia thickening with fixed flexion (superficial structure, static finding). Exam questions often test this differentiation. On ultrasound, trigger finger is at the MCP joint level (deep), while Dupuytren's is in the superficial palmar fascia (overlying the tendons).</p>
+      </div>
+    </section>
+
+    <!-- SECTION 7: FINGER COLLATERAL LIGAMENTS & GAMEKEEPER'S THUMB -->
+    <div class="part-banner">Part IV · Ligaments, cysts &amp; joint pathology</div>
+    <section id="sec-7" class="section">
+      <h2><span class="section-number">7</span> Finger Collateral Ligaments &amp; Gamekeeper's Thumb</h2>
+<div class="callout pearl">
+<div class="callout-label">Pearl · Stener lesion on US</div>
+<p>The <strong>Stener lesion</strong> is complete rupture of the thumb MCP UCL with displacement of the torn ligament stump <em>superficial</em> to the adductor pollicis aponeurosis — preventing healing and mandating surgery. On US: look for a retracted, balled-up hypoechoic mass proximal to the aponeurosis (the &ldquo;yo-yo-on-a-string&rdquo; sign) with absent ligament continuity at the base of the proximal phalanx. Hergan &amp; Mittler (<em>Radiology</em> 1995) and Abe (<em>Hand Surg</em> 2000) are the classic diagnostic references — still cited on RMSKS / CCI blueprints.</p>
+</div>
+
+      <p class="section-desc">Collateral ligament injuries are frequent in ball sports and contact activities. Accurate diagnosis guides conservative vs. surgical management.</p>
+
+      <h3>Finger Collateral Ligament Anatomy</h3>
+      <p>Each finger has two collateral ligaments (medial and lateral) at both the MCP and PIP joints. They stabilize the joints in anteroposterior and mediolateral directions.</p>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>MCP collaterals:</strong> Originate from metacarpal head, insert on proximal phalanx base. Thicker and stronger.</li>
+        <li><strong>PIP collaterals:</strong> Originate from proximal phalanx condyle, insert on middle phalanx base.</li>
+        <li><strong>Volar plate:</strong> Thick fibrocartilaginous reinforcement on the volar (palmar) aspect of MCP and PIP joints. Prevents hyperextension.</li>
+      </ul>
+
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_svg_mcp_axial.svg" alt="MCP joint axial cross-section — collateral ligaments, sagittal bands, volar plate, A1 pulley">
+        <div class="cap"><strong>MCP Joint — Axial Cross-Section</strong> Short-axis anatomy showing the metacarpal head with proper and accessory collateral ligaments (radial and ulnar), sagittal bands, dorsal plate, volar (palmar) plate, A1 pulley, flexor tendons (FDP/FDS), deep transverse metacarpal ligament, and digital neurovascular bundles. <span class="cite">© SonoAtlas / CCMSU — Original diagram</span></div>
+      </div>
+
+      <h3>Thumb UCL Injury: Gamekeeper's Thumb & Skier's Thumb</h3>
+      <p><strong>Anatomy:</strong> The ulnar collateral ligament (UCL) of the thumb's MCP joint is critical for grip strength and precision pinch.</p>
+      <div class="info-card">
+        <p><strong>Gamekeeper's thumb (chronic):</strong> Repetitive UCL injury from pinching in gamekeeping (holding/killing game animals). Leads to chronic laxity and functional impairment.</p>
+        <p style="margin-top: 12px;"><strong>Skier's thumb (acute):</strong> Acute UCL injury from fall on outstretched thumb (FOOSH) with forced thumb abduction. Common in skiing, snowboarding, contact sports.</p>
+      </div>
+
+      <div class="sono-img-full">
+        <img src="course_images/04_wrist_hand/wh_svg_thumb_ucl.svg" alt="Thumb UCL — Normal, Partial Tear, and Stener Lesion">
+        <div class="cap"><strong>Thumb UCL — Gamekeeper's / Skier's Thumb</strong> Three-panel coronal view: (A) Normal UCL with intact proper ligament, accessory UCL, and adductor aponeurosis, (B) Partial tear with thickened hypoechoic UCL, (C) Stener lesion — complete UCL rupture with retracted stump (yo-yo sign) displaced over interposed adductor aponeurosis, requiring surgical repair. <span class="cite">© SonoAtlas / CCMSU — Original diagram</span></div>
+      </div>
+
+      <h3>Stener Lesion: A Critical Finding</h3>
+      <p>When the UCL is completely torn, the proximal ligament end may flip over the adductor aponeurosis (a fascia layer) and become interposed between bone and adductor insertion. This displaced UCL is called a <strong>Stener lesion</strong> and <strong>cannot heal on its own</strong> — it requires surgical repair.</p>
+      <!-- Stener lesion anatomy is shown in the UCL diagram above -->
+
+      <h3>Ultrasound Evaluation of Thumb UCL</h3>
+      <div class="info-card">
+        <p><strong>Transverse view:</strong> Image at the MCP joint level, with probe perpendicular to the thumb metacarpal. Identify the ulnar (medial) collateral ligament as a thin hypoechoic band.</p>
+        <p style="margin-top: 12px;"><strong>Longitudinal view:</strong> Place probe along the medial aspect of the thumb to visualize the UCL from origin to insertion. Normal: thin, continuous, echogenic fibers. Injury: disrupted fibers, fluid collection, hematoma.</p>
+        <p style="margin-top: 12px;"><strong>Dynamic stress testing:</strong> Perform gentle valgus (abduction) stress on the thumb while scanning the UCL. Laxity or pain reproduction supports acute injury. Be cautious not to cause further injury.</p>
+        <p style="margin-top: 12px;"><strong>Stener lesion diagnosis:</strong> Look for the proximal UCL insertion that is displaced volarly (toward palm) relative to the adductor aponeurosis layer. A thin hyperechoic band (aponeurosis) interposes between bone and the retracted ligament.</p>
+      </div>
+
+      <h3>Normal Thumb UCL — Sonographic Baseline</h3>
+      <p>A confident normal-UCL read is the prerequisite for calling a Stener lesion. The probe-position photo shows the coronal approach along the ulnar side of the thumb MCP — pair it with the baseline sonogram so the hand posture and the image on the screen live together.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_probe_thumb_ucl.jpg" alt="Probe position — thumb UCL coronal">
+          <div class="cap"><strong>Probe position — Thumb UCL coronal</strong> Thumb abducted into the "hitch-hiker" position, probe placed coronal along the ulnar side of the MCP joint. Small footprint (hockey-stick or high-frequency linear) sits over the UCL from MC head to P1 base. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_norm_thumb_ucl_lig.jpg" alt="Normal thumb UCL — ulnar MCP coronal">
+          <div class="cap"><strong>Normal thumb UCL — coronal</strong> Taut, compact fibrillar ligament from the ulnar MC head to the base of the proximal phalanx. Compare with the contralateral thumb whenever a tear is suspected. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <div class="img-placeholder">
+        <div class="ph-number">7</div>
+        <div class="ph-label">Stener lesion — retracted UCL stump over adductor aponeurosis</div>
+        <div class="ph-desc">Abnormal UCL / Stener case image pending.</div>
+      </div>
+
+      <h3>Finger Collateral Injuries in Sports</h3>
+      <p><strong>Common mechanisms:</strong> Ball-handling sports (basketball, football, rugby), baseball (receiver's glove hand), volleyball (finger jamming).</p>
+      <p><strong>Outcomes:</strong> Grade I (mild sprain) often heals conservatively. Grade II (partial tear) may be conservative or require immobilization. Grade III (complete tear) with Stener lesion typically requires surgery within 2–3 weeks before scar tissue prevents reduction.</p>
+
+      <h3>Volar Plate Injuries</h3>
+      <p>The volar plate is a fibrocartilaginous structure on the palmar aspect of the PIP and MCP joints that prevents hyperextension. Injury is common in ball sports (jammed finger). On ultrasound, an acute volar plate injury shows thickening (normal ~2.2 mm, acute injury >3.3 mm), hypoechoic swelling, and sometimes small avulsion fragments at the base of the middle phalanx. Assess in sagittal view with the finger in slight flexion.</p>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Tip</div>
+        <p><strong>Stener lesion = surgical emergency.</strong> This is one of the most commonly tested topics on MSK ultrasound exams. The key teaching point: a Stener lesion cannot heal on its own because the adductor aponeurosis blocks the torn ligament from reaching its insertion. On ultrasound, look for the "tadpole sign" — a rounded, retracted UCL stump sitting superficial to the adductor aponeurosis. If you see this, the patient needs surgical referral within 2–3 weeks.</p>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 4</div>
+        <div class="kc-question">What is a Stener lesion?</div>
+        <div class="kc-options">
+          <button class="kc-option" onclick="checkKC(this, false)">A strain of the UCL without complete tear</button>
+          <button class="kc-option" onclick="checkKC(this, true)">A displaced UCL that flips over the adductor aponeurosis and cannot heal</button>
+          <button class="kc-option" onclick="checkKC(this, false)">An avulsion fracture of the thumb metacarpal</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Calcification of the collateral ligament</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> A Stener lesion is a completely torn thumb UCL where the proximal ligament end becomes interposed over (under) the adductor aponeurosis. This displacement prevents healing and mandates surgical repair.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: GANGLION CYSTS & MASSES -->
+    <section id="sec-8" class="section">
+      <h2><span class="section-number">8</span> Ganglion Cysts &amp; Masses</h2>
+      <p class="section-desc">Ganglion cysts are the most common soft tissue mass of the wrist and hand. Ultrasound characterization guides conservative vs. interventional management.</p>
+
+      <h3>Ganglion Cyst Characteristics</h3>
+      <p>Ganglions are benign, synovial-lined cysts that typically arise from joint capsules or tendon sheaths. They contain gelatinous fluid rich in mucopolysaccharides.</p>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>Dorsal wrist ganglions (60–70%):</strong> Arise from the scapholunate joint capsule, presenting as a mass on the dorsal wrist</li>
+        <li><strong>Volar wrist ganglions (20–25%):</strong> Arise from the radiocarpal joint or flexor carpi radialis (FCR) sheath. Close proximity to radial artery requires careful assessment</li>
+        <li><strong>Finger ganglions:</strong> Can arise from PIP joint (dorsal or volar) or flexor tendon sheath</li>
+      </ul>
+
+      <h3>Ultrasound Appearance</h3>
+      <div class="info-card">
+        <p><strong>Classic findings:</strong> Anechoic (fluid-filled) mass with thin wall, posterior acoustic enhancement. May have internal septa or debris (variable echogenicity).</p>
+        <p style="margin-top: 12px;"><strong>Doppler:</strong> No internal vascularity (no color flow, no power Doppler in cyst interior). Peripheral vessels may be displaced around the mass.</p>
+        <p style="margin-top: 12px;"><strong>Volar wrist tip:</strong> If a volar ganglion is present, carefully assess its relationship to the radial artery (color Doppler). Compression or encasement of the artery is rare but possible.</p>
+      </div>
+
+      
+
+      <h3>Other Masses: Differential Diagnosis</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Mass Type</th>
+              <th>US Appearance</th>
+              <th>Key Features</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Ganglion (most common)</strong></td>
+              <td>Anechoic, thin wall, posterior enhancement</td>
+              <td>No vascularity, arises from joint/sheath</td>
+            </tr>
+            <tr>
+              <td><strong>Giant cell tumor of tendon sheath (GCTTS/pigmented villonodular synovitis)</strong></td>
+              <td>Heterogeneous, echogenic/mixed signal, may have hemosiderin (dark)</td>
+              <td>Often in finger/hand, can erode bone</td>
+            </tr>
+            <tr>
+              <td><strong>Glomus tumor</strong></td>
+              <td>Small, hypoechoic, subungual location (nail bed)</td>
+              <td>Highly vascular on Doppler</td>
+            </tr>
+            <tr>
+              <td><strong>Epidermal inclusion cyst</strong></td>
+              <td>Anechoic or hypoechoic, well-defined, may show layering</td>
+              <td>History of trauma or puncture</td>
+            </tr>
+            <tr>
+              <td><strong>Lipoma</strong></td>
+              <td>Hyperechoic or isoechoic, compressible, no enhancement</td>
+              <td>Painless, slow growth</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Management Guidance</h3>
+      <p><strong>Conservative:</strong> Many ganglions are asymptomatic and observed. Aspiration (simple needle puncture) may provide temporary relief but has high recurrence. US-guided aspiration with steroid injection improves outcomes vs. aspiration alone.</p>
+      <p><strong>Surgical:</strong> Indicated if the mass is painful, functionally limiting, causing neurovascular compromise, or recurrent. En bloc excision with capsulodesis (removal of cyst with repair of origin site) reduces recurrence vs. simple excision.</p>
+
+      <div class="callout warn">
+        <div class="callout-label">Important</div>
+        <p><strong>Volar ganglion danger zone:</strong> Approximately 60–70% of volar wrist ganglions arise near the radial artery. Before any aspiration or intervention, always map the radial artery with color Doppler. Accidental puncture of the radial artery is a significant complication. On ultrasound, confirm that the needle path avoids the artery and document the relationship between cyst and vessel.</p>
+      </div>
+
+      <div class="callout pearl">
+        <div class="callout-label">Clinical Pearl</div>
+        <p><strong>Occult ganglion cysts:</strong> Some ganglions are not palpable on clinical examination but are visible on ultrasound (occult ganglions). These often present with unexplained wrist pain. Ultrasound has near 100% sensitivity for detecting ganglion cysts, making it the first-line imaging choice for any wrist mass — superior to MRI for this specific indication.</p>
+      </div>
+
+      <h3>Foreign Bodies</h3>
+      <p>Ultrasound is highly sensitive (79–100%) for detecting foreign bodies in the hand and wrist, often outperforming plain radiography for non-radiopaque materials. Different materials produce characteristic artifacts: glass produces a comet-tail artifact with bright reflection, wood produces an acoustic shadow with a hypoechoic halo (from surrounding inflammation), and metal produces strong reverberation artifacts. When evaluating hand/wrist trauma with a puncture history, always scan the wound entry site systematically in two planes.</p>
+    </section>
+
+    <!-- SECTION 9: WRIST JOINT ASSESSMENT -->
+    <section id="sec-9" class="section">
+      <h2><span class="section-number">9</span> Wrist Joint Assessment</h2>
+      <p class="section-desc">Evaluation of wrist joint spaces, ligaments, and cartilage is essential in rheumatology and osteoarthritis. Ultrasound offers superior sensitivity for synovitis and early erosions.</p>
+
+      <h3>Radiocarpal Joint</h3>
+      <p>The radiocarpal (wrist) joint is the articulation between the distal radius and the scaphoid, lunate, and triquetrum. It is the primary joint space to assess for effusion, synovitis, and erosions.</p>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>Dorsal recess:</strong> Image in transverse view over the dorsal wrist (between compartments 2 and 3, at Lister's tubercle). This is the largest joint recess and most sensitive for detecting effusion.</li>
+        <li><strong>Normal:</strong> Thin echogenic synovial membrane, minimal fluid (<2 mm)</li>
+        <li><strong>Effusion:</strong> Anechoic fluid in the joint space, elevating the synovial membrane away from bone</li>
+        <li><strong>Synovitis:</strong> Thickened, hypoechoic synovium, often with power Doppler hyperemia</li>
+      </ul>
+
+      <h3>Scapholunate Ligament</h3>
+      <p>The dorsal scapholunate (SL) ligament is an important stabilizer of the wrist. Complete SL ligament tears can lead to SL instability and progressive wrist arthropathy.</p>
+      <div class="info-card">
+        <p><strong>Ultrasound anatomy:</strong> The dorsal component of the SL ligament is the only part reliably visualized on ultrasound. Image in longitudinal view over the dorsal wrist, at the level between the scaphoid and lunate bones.</p>
+        <p style="margin-top: 12px;"><strong>Normal:</strong> Thin, echogenic fibrous band connecting the two bones.</p>
+        <p style="margin-top: 12px;"><strong>Tear:</strong> Disruption or discontinuity of the ligament, often with hypoechoic edema or fluid between the bone fragments.</p>
+        <p style="margin-top: 12px;"><strong>Dynamic stress:</strong> Perform dorsal wrist flexion or radial/ulnar deviation to assess ligament stability. Increased gap between scaphoid and lunate on ultrasound during stress suggests instability.</p>
+      </div>
+
+      <h3>TFCC (Triangular Fibrocartilage Complex)</h3>
+      <p>The TFCC is located at the ulnar side of the wrist, between the ulna and triquetrum. It is complex and only partially visualized on ultrasound (MRI is superior). However, high-frequency ultrasound can detect large TFCC tears and central perforations.</p>
+
+      <h3>Distal Radioulnar Joint (DRUJ)</h3>
+      <p>The DRUJ is the joint between the distal radius and ulna. Assess for synovitis, subluxation (dynamic), and osteoarthritis changes.</p>
+
+      <h3>Rheumatologic Assessment</h3>
+      <div class="callout exam">
+        <div class="callout-label">OMERACT-EULAR Scoring</div>
+        <p><strong>Synovitis grading (at MCP or wrist):</strong></p>
+        <ul style="margin-left: 16px; margin-top: 8px;">
+          <li>Grade 0 (Normal): No synovial hypertrophy or fluid</li>
+          <li>Grade 1 (Mild): Minimal hypertrophy and/or small joint effusion</li>
+          <li>Grade 2 (Moderate): Moderate hypertrophy ± effusion, does not reach volar recess</li>
+          <li>Grade 3 (Severe): Severe hypertrophy and/or effusion extending into volar recess</li>
+        </ul>
+        <p style="margin-top: 12px;"><strong>Power Doppler scoring:</strong> 0–3, assessing the degree of intrasynovial blood flow. Higher scores correlate with active inflammation and disease activity.</p>
+        <p style="margin-top: 12px;"><strong>Erosion detection:</strong> Ultrasound can detect cortical breaks in bone (erosions) earlier than radiographs. Important for early RA diagnosis and monitoring.</p>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 5</div>
+        <div class="kc-question">Which wrist recess is most sensitive for detecting joint effusion on ultrasound?</div>
+        <div class="kc-options">
+          <button class="kc-option" onclick="checkKC(this, true)">Dorsal recess (over Lister's tubercle)</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Volar recess</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Radial recess</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Ulnar recess</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> The dorsal recess of the radiocarpal joint is the largest joint space and most sensitive for detecting synovial effusion or synovitis on ultrasound.
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: RHEUMATOID HAND & WRIST -->
+    <div class="part-banner">Part V · Inflammatory &amp; rheumatologic hand</div>
+    <section id="sec-10" class="section">
+      <h2><span class="section-number">10</span> Rheumatoid Hand &amp; Wrist</h2>
+      <p class="section-desc">Ultrasound is essential in rheumatology for early RA detection, disease activity monitoring, and treatment response assessment. The hands and wrist are prime targets for US evaluation.</p>
+
+      <h3>RA: Why Hands & Wrist Matter</h3>
+      <p>Rheumatoid arthritis typically affects the MCP and wrist (radiocarpal) joints first and most severely. The PIP joints are less often involved. Early detection and aggressive treatment prevent irreversible joint damage.</p>
+
+      <h3>Key Ultrasound Findings in RA</h3>
+      <div class="info-card">
+        <p><strong>1. Synovitis:</strong> Hypoechoic thickening of the synovial membrane with effusion. Grade 0–3 per OMERACT-EULAR. More sensitive than clinical examination and X-ray for early disease.</p>
+        <p style="margin-top: 12px;"><strong>2. Power Doppler activity:</strong> Intrasynovial blood flow correlates with inflammation and disease activity. Used to guide treatment decisions: if PD activity persists despite DMARD therapy, escalate treatment.</p>
+        <p style="margin-top: 12px;"><strong>3. Erosions:</strong> Cortical breaks in bone at joint margins (especially MCP heads and bases). US detects erosions earlier than radiographs and can guide prognostication and tight-control strategies.</p>
+        <p style="margin-top: 12px;"><strong>4. Flexor/extensor tenosynovitis:</strong> Fluid surrounding tendons in the carpal tunnel or dorsal compartments. May lead to tendon rupture if untreated. Common in moderate–severe RA.</p>
+      </div>
+
+      <h3>Case Example — MCP D3 synovitis with power Doppler hyperaemia</h3>
+      <p>A real-world early-RA pattern: dorsal MCP pouch synovitis with power-Doppler activity. Good anchor case for OMERACT grading practice.</p>
+      <div class="sono-img-row">
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_mcp_hyperemia_2.png" alt="MCP D3 synovitis — LAX greyscale">
+          <div class="cap"><strong>Dorsal MCP D3 — LAX (greyscale)</strong> Hypoechoic synovial thickening bulging the dorsal recess at the MCP joint capsule. Baseline view before colour is applied. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+        <div class="sono-img-card">
+          <img src="course_images/04_wrist_hand/wh_path_mcp_hyperemia_doppler.png" alt="MCP D3 synovitis with power Doppler — LAX">
+          <div class="cap"><strong>Dorsal MCP D3 — LAX with power Doppler</strong> Active intrasynovial hyperaemia (Grade 2–3 OMERACT) overlying the same joint. Colour signal confirms active synovitis rather than inactive pannus. <span class="cite">Source: CCMSU teaching archive</span></div>
+        </div>
+      </div>
+
+      <h3>Multi-Joint Assessment Protocol</h3>
+      <p>EULAR and ACR guidelines recommend ultrasound screening of multiple joints to assess disease extent and activity. A standard hand/wrist protocol includes:</p>
+      <ul style="margin-left: 16px; margin-bottom: 16px;">
+        <li><strong>MCPs:</strong> Bilateral 2–5 (transverse and longitudinal views) for synovitis, power Doppler, erosions</li>
+        <li><strong>PIPs:</strong> At least 2nd and 3rd bilaterally (less commonly affected but part of comprehensive assessment)</li>
+        <li><strong>Wrist:</strong> Dorsal radiocarpal recess, scapholunate region, DRUJ for synovitis and erosions</li>
+        <li><strong>Flexor/extensor compartments:</strong> Screen for tenosynovitis, especially if patient reports swelling or crepitus</li>
+      </ul>
+
+      <h3>SonaCalc Integration: EULAR-OMERACT Synovitis Tool</h3>
+      <p>Many institutions use standardized ultrasound scoring tools (EULAR Ultrasound Taskforce, OMERACT consensus) for:
+        <ul style="margin-left: 16px;">
+          <li>Baseline disease activity assessment (synovitis grade 0–3, PD grade 0–3 per joint)</li>
+          <li>Follow-up visits to monitor response to therapy</li>
+          <li>De-escalation decisions (if synovitis/PD resolve, reduce DMARD dose)</li>
+          <li>Prognostic stratification (presence of erosions predicts worse outcome)</li>
+        </ul>
+      </p>
+
+      <h3>RA vs. OA vs. Crystal Arthropathy on Ultrasound</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Rheumatoid Arthritis</th>
+              <th>Osteoarthritis</th>
+              <th>Gout / Crystal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Joint distribution</strong></td>
+              <td>MCP, wrist (symmetric)</td>
+              <td>DIP, 1st CMC, PIP</td>
+              <td>1st MTP, wrist, MCP</td>
+            </tr>
+            <tr>
+              <td><strong>Synovitis</strong></td>
+              <td>Hypoechoic thickening, PD+</td>
+              <td>Minimal; effusion predominates</td>
+              <td>Heterogeneous echoes, PD+</td>
+            </tr>
+            <tr>
+              <td><strong>Erosions</strong></td>
+              <td>Marginal (at joint edges)</td>
+              <td>Central (subchondral)</td>
+              <td>Juxta-articular, punched-out</td>
+            </tr>
+            <tr>
+              <td><strong>Characteristic sign</strong></td>
+              <td>Pannus (hypoechoic with PD)</td>
+              <td>Osteophytes (hyperechoic)</td>
+              <td>"Double contour sign" (hyperechoic line on cartilage surface)</td>
+            </tr>
+            <tr>
+              <td><strong>Power Doppler</strong></td>
+              <td>High activity in active disease</td>
+              <td>Usually low/absent</td>
+              <td>High in acute flares</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Monitoring Disease Activity</h3>
+      <p><strong>Baseline:</strong> Document synovitis grade, power Doppler activity, and erosion status at treatment initiation.</p>
+      <p><strong>Follow-up (3–6 months):</strong> Repeat ultrasound of the same joints. A decrease in synovitis grade and PD activity indicates treatment efficacy. Persistence of high-grade synovitis/PD despite DMARDs suggests need for therapy intensification.</p>
+      <p><strong>Long-term (annually):</strong> Assess for new erosions, which would change prognosis and inform treatment strategy.</p>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Tip</div>
+        <p><strong>US detects erosions earlier than X-ray.</strong> Studies show ultrasound can identify bone erosions in up to 42% of early RA patients where X-rays appear normal (only 19% detection rate). This is a commonly tested fact. The 2nd and 5th MCP heads are the most common sites for early erosions — always check these bilaterally.</p>
+      </div>
+
+      <div class="callout pearl">
+        <div class="callout-label">Clinical Pearl</div>
+        <p><strong>Power Doppler settings matter.</strong> When scoring PD activity per OMERACT, use standardized machine settings: PRF (pulse repetition frequency) should be set low enough to detect slow flow (typically 500–750 Hz) but high enough to avoid motion artifact. The gain should be set just below the point where noise appears in bone. Inconsistent PD settings between exams make disease monitoring unreliable.</p>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 6</div>
+        <div class="kc-question">In early rheumatoid arthritis, which joint areas are most commonly affected?</div>
+        <div class="kc-options">
+          <button class="kc-option" onclick="checkKC(this, true)">MCP and wrist (radiocarpal)</button>
+          <button class="kc-option" onclick="checkKC(this, false)">PIP and DIP joints</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Only the distal interphalangeal joints</button>
+          <button class="kc-option" onclick="checkKC(this, false)">Thumb CMC joint exclusively</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> RA typically affects the MCP joints and wrist (radiocarpal joint) first and most severely in early disease, making these key areas for ultrasound screening and monitoring.
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 11: MEASUREMENT REFERENCE TABLE -->
+    <div class="part-banner">Part VI · Measurement, documentation &amp; review</div>
+    <section id="sec-11" class="section">
+      <h2><span class="section-number">11</span> Wrist &amp; Hand Measurement Reference Table</h2>
+      <p class="section-desc">A comprehensive reference for normal measurements and diagnostic thresholds used in wrist and hand ultrasound. Use these values as benchmarks for your findings.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Structure</th>
+              <th>Measurement Site</th>
+              <th>Normal Range / Reference</th>
+              <th>Abnormal / Diagnostic Threshold</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="5" style="background: var(--surface); font-weight: 700; color: var(--accent);">MEDIAN NERVE (Carpal Tunnel)</td>
+            </tr>
+            <tr>
+              <td>Median Nerve CSA (inlet)</td>
+              <td>Tunnel inlet (proximal scaphoid level)</td>
+              <td>&lt;10 mm²</td>
+              <td>Borderline 10–12, Mild 13–14, Moderate 15–17, Severe ≥18 mm²</td>
+              <td>Most important measurement for CTS severity</td>
+            </tr>
+            <tr>
+              <td>Median Nerve CSA (forearm)</td>
+              <td>5–6 cm proximal to wrist crease</td>
+              <td>6.46 mm² (reference)</td>
+              <td>—</td>
+              <td>Baseline for ΔCSA and WFR calculation</td>
+            </tr>
+            <tr>
+              <td>Delta CSA (ΔCSA)</td>
+              <td>Wrist CSA minus Forearm CSA</td>
+              <td>&lt;2 mm²</td>
+              <td>&gt;2 mm² (99% accuracy for CTS)</td>
+              <td>Powerful diagnostic tool; independent of absolute threshold</td>
+            </tr>
+            <tr>
+              <td>Wrist-to-Forearm Ratio (WFR)</td>
+              <td>Wrist CSA / Forearm CSA</td>
+              <td>&lt;1.4</td>
+              <td>&gt;1.4</td>
+              <td>Alternative to ΔCSA; accounts for individual variation</td>
+            </tr>
+            <tr>
+              <td>Flexor Retinaculum Bowing</td>
+              <td>Perpendicular distance from scaphoid-pisiform line to retinaculum apex</td>
+              <td>&lt;4 mm</td>
+              <td>&gt;4 mm</td>
+              <td>Indicates elevated carpal tunnel pressure</td>
+            </tr>
+            <tr>
+              <td colspan="5" style="background: var(--surface); font-weight: 700; color: var(--teal);">ULNAR NERVE (Guyon's Canal)</td>
+            </tr>
+            <tr>
+              <td>Ulnar Nerve CSA (Guyon's)</td>
+              <td>At level of pisiform / hook of hamate</td>
+              <td>&lt;5 mm²</td>
+              <td>&gt;5 mm² (suggests compression)</td>
+              <td>Screen for entrapment at Guyon's</td>
+            </tr>
+            <tr>
+              <td colspan="5" style="background: var(--surface); font-weight: 700; color: var(--purple);">FLEXOR TENDONS & PULLEYS</td>
+            </tr>
+            <tr>
+              <td>A1 Pulley Thickness</td>
+              <td>At MCP joint level</td>
+              <td>~0.5 mm</td>
+              <td>&gt;1 mm</td>
+              <td>Diagnostic for trigger finger; direct imaging in transverse view</td>
+            </tr>
+            <tr>
+              <td>Flexor Tendon Nodule</td>
+              <td>At or proximal to A1 pulley</td>
+              <td>Not present</td>
+              <td>Any hypoechoic or isoechoic nodule</td>
+              <td>Indicates trigger finger pathology; measure size</td>
+            </tr>
+            <tr>
+              <td>Flexor Tenosynovial Thickness</td>
+              <td>Around FDS/FDP in carpal tunnel or digits</td>
+              <td>&lt;2 mm</td>
+              <td>&gt;2 mm (synovitis/tenosynovitis)</td>
+              <td>Present in rheumatoid arthritis, post-traumatic</td>
+            </tr>
+            <tr>
+              <td colspan="5" style="background: var(--surface); font-weight: 700; color: var(--amber);">EXTENSOR TENDONS</td>
+            </tr>
+            <tr>
+              <td>Extensor Tendon Thickness (compartment-specific)</td>
+              <td>Varies by compartment and digit</td>
+              <td>2–4 mm (approximate)</td>
+              <td>&gt;5 mm (severe thickening)</td>
+              <td>Context-dependent; compare to contralateral side</td>
+            </tr>
+            <tr>
+              <td>Extensor Compartment Fluid</td>
+              <td>Within extensor retinaculum (any compartment)</td>
+              <td>None or minimal</td>
+              <td>Anechoic fluid around tendons</td>
+              <td>Indicates tenosynovitis; assess tendons for thickness, tendon appearance</td>
+            </tr>
+            <tr>
+              <td colspan="5" style="background: var(--surface); font-weight: 700; color: var(--green);">WRIST JOINT</td>
+            </tr>
+            <tr>
+              <td>Radiocarpal Joint Effusion (dorsal recess)</td>
+              <td>Dorsal wrist at Lister's tubercle</td>
+              <td>&lt;2 mm fluid depth</td>
+              <td>&gt;2 mm (significant effusion)</td>
+              <td>Most sensitive recess for detecting effusion</td>
+            </tr>
+            <tr>
+              <td>Synovial Hypertrophy (wrist)</td>
+              <td>Radiocarpal joint, dorsal or volar recess</td>
+              <td>Thin, echogenic membrane</td>
+              <td>Grade 1–3 hypoechoic thickening (OMERACT)</td>
+              <td>Score 0–3 per OMERACT-EULAR for RA monitoring</td>
+            </tr>
+            <tr>
+              <td>Power Doppler Activity (wrist)</td>
+              <td>Intrasynovial region, doppler scale 1:1</td>
+              <td>No or minimal dots (0)</td>
+              <td>Grade 1–3 flow signal (OMERACT)</td>
+              <td>Correlates with disease activity in RA</td>
+            </tr>
+            <tr>
+              <td colspan="5" style="background: var(--surface); font-weight: 700; color: var(--red);">COLLATERAL LIGAMENTS</td>
+            </tr>
+            <tr>
+              <td>Thumb UCL (MCP)</td>
+              <td>Medial aspect of thumb MCP joint</td>
+              <td>Intact, continuous, echogenic band</td>
+              <td>Disrupted fibers, gap, Stener lesion (flipped)</td>
+              <td>Assess with static + dynamic valgus stress</td>
+            </tr>
+            <tr>
+              <td>Finger Collateral Ligaments (MCP/PIP)</td>
+              <td>Medial/lateral aspect of finger joints</td>
+              <td>Thin, continuous bands</td>
+              <td>Disruption, hemorrhage, swelling</td>
+              <td>Grade I–III strains; compare bilateral</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-label">Tip</div>
+        <p><strong>Always compare to the contralateral (opposite) wrist/hand</strong> when possible. This provides the best reference for normality, accounting for individual anatomical variation and patient size.</p>
+      </div>
+
+      <h3>Ultrasound vs. MRI: When to Use Which</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Pathology</th>
+              <th>US Advantage</th>
+              <th>MRI Advantage</th>
+              <th>Best Choice</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>CTS (median nerve)</strong></td>
+              <td>Dynamic, CSA measurement, real-time, cost-effective</td>
+              <td>Full tunnel visualization, space-occupying lesions</td>
+              <td>US first-line</td>
+            </tr>
+            <tr>
+              <td><strong>Trigger finger</strong></td>
+              <td>Dynamic catching visualization, A1 pulley measurement</td>
+              <td>Not typically needed</td>
+              <td>US first-line</td>
+            </tr>
+            <tr>
+              <td><strong>De Quervain's</strong></td>
+              <td>Compartment visualization, subcompartment septation</td>
+              <td>Not typically needed</td>
+              <td>US first-line</td>
+            </tr>
+            <tr>
+              <td><strong>TFCC tears</strong></td>
+              <td>Limited visualization; can detect large tears</td>
+              <td>Superior for complete TFCC assessment</td>
+              <td>MRI preferred</td>
+            </tr>
+            <tr>
+              <td><strong>SL ligament</strong></td>
+              <td>Dorsal component only; dynamic stress helpful</td>
+              <td>Full ligament, volar and palmar components</td>
+              <td>MRI preferred</td>
+            </tr>
+            <tr>
+              <td><strong>Ganglion cyst</strong></td>
+              <td>Near 100% sensitivity, real-time guidance for aspiration</td>
+              <td>Better for deep/occult lesions near bone</td>
+              <td>US first-line</td>
+            </tr>
+            <tr>
+              <td><strong>RA synovitis</strong></td>
+              <td>Power Doppler for activity, real-time scoring, bilateral exam</td>
+              <td>Better for deep joints, bone marrow edema</td>
+              <td>US first-line for monitoring</td>
+            </tr>
+            <tr>
+              <td><strong>Bone erosions</strong></td>
+              <td>Earlier detection than X-ray (42% vs 19%)</td>
+              <td>MRI detects bone marrow edema (pre-erosion)</td>
+              <td>Both complementary</td>
+            </tr>
+            <tr>
+              <td><strong>Foreign bodies</strong></td>
+              <td>79–100% sensitivity, real-time guided removal</td>
+              <td>Better for deep or complex cases</td>
+              <td>US first-line</td>
+            </tr>
+            <tr>
+              <td><strong>ECU subluxation</strong></td>
+              <td>Dynamic real-time assessment during provocation</td>
+              <td>Static only — cannot show dynamic subluxation</td>
+              <td>US only option</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="deep-dive">
+        <div class="deep-dive-header">
+          <span class="dd-icon">▸</span>
+          <span>High-Yield Exam Facts: Wrist & Hand</span>
+        </div>
+        <div class="deep-dive-body">
+          <ol style="margin-left: 16px; margin-bottom: 16px;">
+            <li style="margin-bottom: 8px;"><strong>Bifid median nerve</strong> is present in ~18–20% of the population. Sum both bundles for total CSA.</li>
+            <li style="margin-bottom: 8px;"><strong>CTS grading:</strong> Normal &lt;10 mm², Borderline 10–12 mm², Mild 13–14 mm², Moderate 15–17 mm², Severe ≥18 mm² at tunnel inlet. The 10–12 mm² gray zone requires clinical correlation and supplementary measures (ΔCSA, WFR).</li>
+            <li style="margin-bottom: 8px;"><strong>Carpal tunnel contents:</strong> 9 tendons (4 FDS + 4 FDP + 1 FPL) + 1 nerve (median) = 10 structures.</li>
+            <li style="margin-bottom: 8px;"><strong>De Quervain's</strong> involves compartment 1 (APL + EPB). Up to 30% have a septum creating subcompartments.</li>
+            <li style="margin-bottom: 8px;"><strong>Intersection syndrome</strong> occurs 4–6 cm proximal to the wrist (not at the wrist).</li>
+            <li style="margin-bottom: 8px;"><strong>A1 pulley thickening >1 mm</strong> is diagnostic for trigger finger (normal ~0.5 mm).</li>
+            <li style="margin-bottom: 8px;"><strong>Stener lesion</strong> = UCL flipped over adductor aponeurosis → cannot heal → needs surgery.</li>
+            <li style="margin-bottom: 8px;"><strong>Most common wrist mass:</strong> Ganglion cyst (60–70% are dorsal, arising from scapholunate joint).</li>
+            <li style="margin-bottom: 8px;"><strong>US detects erosions earlier than X-ray</strong> in RA (42% vs 19% detection rate).</li>
+            <li style="margin-bottom: 8px;"><strong>ECU subluxation</strong> is assessed dynamically with wrist supination — US is the only imaging modality that can demonstrate this in real time.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 12: DOCUMENTATION & EXAM CHECKLIST -->
+    <section id="sec-12" class="section">
+      <h2><span class="section-number">12</span> Documentation — Wrist &amp; Hand Exam Checklist</h2>
+      <p class="section-desc">A comprehensive checklist ensuring complete, reproducible wrist and hand ultrasound exams aligned with AIUM and ESSR guidelines.</p>
+
+      <h3>Pre-Exam Setup</h3>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Probe selection:</strong> Linear array ≥12 MHz</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Patient positioning:</strong> Seated, wrist supported on towel roll</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Standoff pad:</strong> Consider for superficial structures</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Bilateral comparison:</strong> Plan to image both wrists if indicated</div>
+      </div>
+
+      <h3>Volar Wrist & Carpal Tunnel</h3>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Median nerve transverse:</strong> Forearm reference (5–6 cm proximal to wrist), tunnel inlet, distal tunnel. Measure CSA at each level.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Median nerve longitudinal:</strong> Trace from forearm into and through carpal tunnel. Document fascicular pattern, swelling, hypoechoicity.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Flexor retinaculum:</strong> Measure bowing in transverse view. Note if >4 mm.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Power Doppler (median nerve):</strong> Assess for intraneural vascularity indicating chronic compression.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Flexor tendons:</strong> Visualize all flexor tendons in carpal tunnel. Note any synovitis, tendon thickening, nodules.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Guyon's canal:</strong> Assess ulnar nerve CSA and adjacent structures (artery, masses).</div>
+      </div>
+
+      <h3>Dorsal Wrist & Extensor Compartments</h3>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Six-compartment survey:</strong> Systematically evaluate compartments 1–6 for fluid, tendon thickening, subluxation.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Compartment 1 (APL+EPB):</strong> Screen for de Quervain's tenosynovitis. Transverse and longitudinal views.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Lister's tubercle:</strong> Identify as landmark; note compartment 3 (EPL) position relative to tubercle.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Compartment 4 (EDC+EIP):</strong> Assess for intersection syndrome (proximal to wrist). Note any swelling, crepitus.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Compartment 6 (ECU) dynamic:</strong> Perform wrist supination maneuver to assess for subluxation. Obtain dynamic video clip if subluxation present.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Joint spaces:</strong> Evaluate radiocarpal dorsal recess for effusion, synovitis, erosions. Assess scapholunate region.</div>
+      </div>
+
+      <h3>Finger Examination (Per Digit)</h3>
+      <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">For each digit (index through little finger), perform the following:</p>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>A1 pulley:</strong> Transverse view at MCP level. Measure thickness. Note if >1 mm (trigger finger).</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Flexor tendons (FDS/FDP):</strong> Longitudinal view. Assess for tendon nodule, synovitis, dynamic motion.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Trigger finger dynamic:</strong> If A1 thickening or nodule present, perform active finger flexion-extension. Document catching.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Collateral ligaments (MCL/LCL):</strong> At MCP and PIP levels. Note disruption, swelling, hematoma.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Thumb UCL (if abnormality suspected):</strong> Transverse and longitudinal views. Perform valgus stress testing. Note Stener lesion if present.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Extensor tendons:</strong> At dorsal aspect of digits. Measure thickness, note swelling, disruption.</div>
+      </div>
+
+      <h3>Special Assessments (As Indicated)</h3>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Power Doppler survey:</strong> If rheumatology case: MCPs, wrist, flexor/extensor compartments. Grade 0–3 per OMERACT.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Erosion screening:</strong> MCP heads, MCP bases, wrist for cortical breaks. Note location and severity.</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Mass evaluation:</strong> If ganglion or other mass identified: measure size, document borders, assess vascularity with Doppler, note relationship to adjacent structures (nerve, vessel).</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Dynamic maneuvers:</strong> Trigger finger flexion-extension, ECU subluxation (supination), SL gap stress, valgus thumb stress testing as indicated.</div>
+      </div>
+
+      <h3>Image & Video Documentation</h3>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Carpal tunnel (transverse):</strong> 3 levels (forearm, inlet, distal) with CSA measurement</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Carpal tunnel (longitudinal):</strong> Full length of median nerve</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Extensor compartments:</strong> Transverse or longitudinal as needed for documentation</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Trigger finger (if present):</strong> A1 pulley (transverse), tendon nodule (longitudinal), and dynamic clip of flexion-extension</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>ECU subluxation (if present):</strong> Dynamic video during wrist supination showing tendon displacement</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Mass/ganglion:</strong> Multiple planes, Doppler assessment, measurement in cm</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Abnormality documentation:</strong> CTS severity (CSA, retinaculum bowing), synovitis grade/PD score, erosion location, ligament disruption</div>
+      </div>
+
+      <h3>Report Components</h3>
+      <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">Ensure final report includes:</p>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Median nerve CSA at tunnel inlet and forearm reference</strong> — include ΔCSA and WFR calculation</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>CTS severity grade</strong> — Normal / Mild / Moderate / Severe based on CSA thresholds</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Retinaculum bowing measurement</strong> (if >4 mm, document)</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Qualitative findings</strong> — synovitis, PD vascularity, fascicular abnormalities</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Extensor & flexor pathology</strong> — compartment-specific tenosynovitis, tendon thickening, nodules</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Joint assessment</strong> — effusion volume, synovitis grade, erosions, scapholunate status</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Ligament injuries</strong> — UCL/collateral integrity, Stener lesion status (if applicable)</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Masses or other pathology</strong> — size, location, vascularity, relationship to structures</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-box">☐</div>
+        <div class="check-label"><strong>Clinical correlation & recommendations</strong> — injection guidance, follow-up, specialist referral</div>
+      </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz-section" class="section" style="border-bottom: none;">
+      <h2><span class="section-number">Q</span> Practice Quiz: Wrist, Hand &amp; Carpal Tunnel</h2>
+      <p class="section-desc">Test your knowledge with 15 questions covering CTS grading, anatomy, pathology, measurements, and clinical decision-making.</p>
+
+      <div id="quizContainer" style="margin-bottom: 40px;"></div>
+      <button id="submitQuizBtn" class="calc-button" onclick="submitQuiz()" style="width: 100%; padding: 14px; font-size: 15px;">Submit Quiz & See Score</button>
+      <div id="quizScore" style="display:none; margin-top: 24px;"></div>
+    </section>
+
+    <!-- REFERENCES SECTION -->
+    <section id="references" class="section">
+<h2><span class="section-number">R</span> References &amp; Evidence Base</h2>
+<p class="section-desc">Curated references for wrist &amp; hand US — weighted toward ESSR wrist guidelines, AANEM / AIUM / BMUS practice parameters, CTS meta-analyses, and 2023–25 updates on advanced modes. Items marked ★ are high-yield for RMSKS / Sonography Canada / CCI exams.</p>
+
+<div class="ref-block">
+<h3>Technique &amp; practice parameters</h3>
+<ol>
+<li><span class="cite-key">ESSR 2018/22</span> <strong>ESSR Musculoskeletal US Technical Guidelines — Wrist and Hand</strong>. European Society of Musculoskeletal Radiology; reaffirmed 2022. ★</li>
+<li><span class="cite-key">AIUM 2022</span> AIUM Practice Parameter for MSK US, 2022 revision.</li>
+<li><span class="cite-key">AANEM 2018</span> American Association of Neuromuscular and Electrodiagnostic Medicine. <em>Role of US in CTS diagnosis</em> — practice guideline. 2018. ★</li>
+<li><span class="cite-key">EFSUMB 2023</span> EFSUMB MSK Position Paper (update).</li>
+<li><span class="cite-key">BMUS 2023</span> BMUS Professional Practice Guidelines — MSK US.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Carpal tunnel syndrome — median nerve</h3>
+<p class="ref-sub">CSA thresholds, delta-CSA, wrist-forearm ratio, 2024 meta-analyses</p>
+<ol>
+<li><span class="cite-key">Buchberger 1992</span> Buchberger W, et al. <em>CTS: diagnosis with high-resolution sonography</em>. AJR 1992;159:827–32. — seminal CSA grading paper. ★</li>
+<li><span class="cite-key">Cartwright 2012</span> Cartwright MS, et al. <em>Sonographic reference values for the normal median nerve in adults</em>. J Neuroimaging 2012;22:e1–e6. — AANEM reference CSA data. ★</li>
+<li><span class="cite-key">Klauser 2009</span> Klauser AS, et al. <em>CTS: value of additional CSA measurements (ΔCSA) of the median nerve</em>. Radiology 2009;250(1):171–77. — ΔCSA ≥2 mm² high accuracy. ★</li>
+<li><span class="cite-key">Fowler 2015</span> Fowler JR, et al. <em>Preoperative US for CTS — meta-analysis</em>. J Hand Surg 2015. ★</li>
+<li><span class="cite-key">Ratasvuori 2024</span> Ratasvuori M, et al. <em>Diagnostic cutoff CSA ≈10 mm² confirmed by 2024 individual-patient-data meta-analysis</em>. Neurol Sci 2024.</li>
+<li><span class="cite-key">Cartwright 2022</span> Cartwright MS, et al. <em>Wrist-to-forearm ratio ≥1.4 for CTS in obese patients</em>. Muscle Nerve 2022.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Ulnar nerve &amp; Guyon's canal</h3>
+<ol>
+<li><span class="cite-key">Kutlay 2009</span> Kutlay M, et al. US of ulnar nerve at Guyon's canal. Neurosurg Focus 2009.</li>
+<li><span class="cite-key">Chiou 2015</span> Chiou HJ, et al. <em>Ulnar neuropathy at the wrist — sonographic findings</em>. Ultrasonography 2015.</li>
+<li><span class="cite-key">Bianchi 2020</span> Bianchi S, et al. <em>US of entrapment neuropathies of the wrist &amp; hand</em>. J Ultrasound 2020.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Extensor compartments &amp; de Quervain&rsquo;s</h3>
+<ol>
+<li><span class="cite-key">Volpe 2010</span> Volpe A, et al. <em>Ultrasound differentiation of stenosing tenosynovitis of the first dorsal compartment from other wrist conditions</em>. Rheumatology (Oxford) 2010.</li>
+<li><span class="cite-key">Moraes 2017</span> Moraes VY, et al. <em>De Quervain's tenosynovitis — systematic review</em>. Hand (NY) 2017. ★</li>
+<li><span class="cite-key">Aygün 2022</span> Aygün U, et al. <em>US-guided injection of the first dorsal compartment vs landmark technique</em>. J Hand Surg 2022.</li>
+<li><span class="cite-key">Glajchen 1996</span> Glajchen N, Schweitzer M. <em>MRI / US in de Quervain disease</em>. Skeletal Radiol 1996.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Flexor tendons, pulleys &amp; trigger finger</h3>
+<ol>
+<li><span class="cite-key">Guerini 2008</span> Guerini H, et al. <em>Sonographic findings in trigger finger</em>. Am J Roentgenol 2008.</li>
+<li><span class="cite-key">Kim 2014</span> Kim HR, et al. <em>US A1 pulley thickness ≥0.9 mm for trigger finger</em>. J Ultrasound Med 2014.</li>
+<li><span class="cite-key">Bodor 2009</span> Bodor M, Flossman T. <em>US-guided trigger-finger injection</em>. Muscle Nerve 2009.</li>
+<li><span class="cite-key">Klauser 2002</span> Klauser A, et al. Sonographic evaluation of the A1 pulley. Eur Radiol 2002.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Thumb UCL — Stener lesion</h3>
+<ol>
+<li><span class="cite-key">Hergan 1995</span> Hergan K, Mittler C. <em>Sonography of the MCP UCL — thumb</em>. Radiology 1995. ★</li>
+<li><span class="cite-key">Abe 2000</span> Abe M, et al. <em>Stener lesion in thumb UCL injury</em>. Hand Surg 2000. ★</li>
+<li><span class="cite-key">Melville 2015</span> Melville D, et al. <em>Ultrasound evaluation of thumb MCP UCL injury</em>. RadioGraphics 2015.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Ganglion cysts &amp; soft-tissue masses</h3>
+<ol>
+<li><span class="cite-key">Thornton 2006</span> Thornton R, et al. US evaluation of wrist ganglion cysts. AJR 2006.</li>
+<li><span class="cite-key">Teh 2019</span> Teh J, et al. <em>Imaging of soft-tissue tumours of the hand</em>. Br J Radiol 2019.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Rheumatoid hand &amp; OMERACT / EULAR</h3>
+<ol>
+<li><span class="cite-key">OMERACT 2019</span> Bruyn GA, et al. OMERACT US pathology definitions. Semin Arthritis Rheum 2019. ★</li>
+<li><span class="cite-key">D&apos;Agostino 2016</span> D&rsquo;Agostino MA, et al. OMERACT US RA combined score. Ann Rheum Dis 2016.</li>
+<li><span class="cite-key">Keen 2009</span> Keen HI, et al. <em>US vs clinical assessment in RA</em>. J Clin Rheumatol 2009.</li>
+<li><span class="cite-key">EULAR 2021</span> Torp-Pedersen S, et al. EULAR standardised Doppler procedure. Ann Rheum Dis 2021.</li>
+<li><span class="cite-key">EULAR-Juv 2017</span> Colebatch-Bourn AN, et al. EULAR-PReS imaging in juvenile idiopathic arthritis. 2017.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Advanced modes — 2023–25 updates</h3>
+<p class="ref-sub">SWE, SMI, and CEUS entries now appearing on RMSKS / RhMSUS blueprints</p>
+<ol>
+<li><span class="cite-key">Prado-Costa 2024</span> Prado-Costa R, et al. <em>US elastography — peripheral nerves</em>. Front Neurol 2024. — median-nerve SWE ≥ ~60 kPa supports CTS.</li>
+<li><span class="cite-key">Kantarci 2014</span> Kantarci F, et al. Median nerve stiffness in CTS — SWE pilot. Radiology 2014.</li>
+<li><span class="cite-key">Lee 2023</span> Lee SU, et al. Superb Microvascular Imaging in MSK — sensitivity for tendinopathy neovascularity. Ultrasonography 2023.</li>
+<li><span class="cite-key">WFUMB 2021</span> WFUMB Guidelines 5 — MSK elastography. Ultrasound Med Biol 2021.</li>
+</ol>
+</div>
+
+<div class="ref-block">
+<h3>Interventional wrist &amp; hand US</h3>
+<ol>
+<li><span class="cite-key">Finnoff 2019</span> Finnoff JT, et al. AMSSM interventional MSK US position statement. Clin J Sport Med 2015, reaffirmed 2019.</li>
+<li><span class="cite-key">Ustun 2013</span> Ustun N, et al. US-guided vs landmark corticosteroid injection for CTS. Am J Phys Med Rehabil 2013.</li>
+<li><span class="cite-key">Smith 2015</span> Smith J, et al. <em>US-guided hydrodissection of the median nerve for CTS</em>. Mayo Clin Proc 2015.</li>
+</ol>
+</div>
+
+    </section>
+
+    <!-- BOTTOM NAVIGATION -->
+    <div class="bottom-nav">
+      <a href="msk_elbow_tab3.html" class="bottom-nav-btn">
+        <span class="arrow">‹</span>
+        <span class="label">Previous</span>
+        <span class="title">Elbow</span>
+      </a>
+      <a href="#" class="bottom-nav-btn index-btn" style="margin: 0 auto;">
+        <span class="arrow">⌂</span>
+        <span class="label">ScanMastery Home</span>
+      </a>
+      <a href="msk_hip_pelvis_tab5.html" class="bottom-nav-btn" style="margin-left: auto;">
+        <span class="label">Next</span>
+        <span class="title">Hip & Pelvis</span>
+        <span class="arrow">›</span>
+      </a>
+    </div>
+
+    <div class="copyright-bar">
+      © 2026 SonoAtlas — ScanMastery MSK Course by Jag Dhanju, DMS | All Rights Reserved
+    </div>
+  </main>
+
+  <button class="mobile-toc-toggle" onclick="toggleMobileTOC()">☰</button>
+  <div class="mobile-toc-overlay" id="mobileTOC">
+    <button class="mobile-toc-close" onclick="toggleMobileTOC()">✕</button>
+    <div class="toc-section-title">Wrist &amp; Hand</div>
+    <div class="toc-title" style="padding-left: 0;">Contents</div>
+    <ul class="toc-list" style="padding-left: 0;">
+      <li><a href="#sec-1" data-section="1" onclick="toggleMobileTOC()"><span class="toc-number">1</span> Wrist &amp; Hand Anatomy</a></li>
+      <li><a href="#sec-2" data-section="2" onclick="toggleMobileTOC()"><span class="toc-number">2</span> Scanning Protocol</a></li>
+      <li><a href="#sec-3" data-section="3" onclick="toggleMobileTOC()"><span class="toc-number">3</span> Median Nerve &amp; CTS</a></li>
+      <li><a href="#sec-4" data-section="4" onclick="toggleMobileTOC()"><span class="toc-number">4</span> Ulnar Nerve</a></li>
+      <li><a href="#sec-5" data-section="5" onclick="toggleMobileTOC()"><span class="toc-number">5</span> Dorsal Compartments</a></li>
+      <li><a href="#sec-6" data-section="6" onclick="toggleMobileTOC()"><span class="toc-number">6</span> Flexor Tendons</a></li>
+      <li><a href="#sec-7" data-section="7" onclick="toggleMobileTOC()"><span class="toc-number">7</span> Collateral Ligaments</a></li>
+      <li><a href="#sec-8" data-section="8" onclick="toggleMobileTOC()"><span class="toc-number">8</span> Ganglion Cysts</a></li>
+      <li><a href="#sec-9" data-section="9" onclick="toggleMobileTOC()"><span class="toc-number">9</span> Wrist Joints</a></li>
+      <li><a href="#sec-10" data-section="10" onclick="toggleMobileTOC()"><span class="toc-number">10</span> Rheumatoid Hand</a></li>
+      <li><a href="#sec-11" data-section="11" onclick="toggleMobileTOC()"><span class="toc-number">11</span> Measurement Table</a></li>
+      <li><a href="#sec-12" data-section="12" onclick="toggleMobileTOC()"><span class="toc-number">12</span> Exam Checklist</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Lightbox Overlay -->
+<div class="sono-lightbox" id="sonoLightbox">
+  <button class="lb-close" onclick="closeLightbox()">&times;</button>
+  <img src="" alt="Lightbox image">
+  <div class="lb-cap"></div>
+</div>
+
+<script>
+/* ===== ROLE HIGHLIGHTER — never hides content, only adds amber accent ===== */
+/* ===== LIGHTBOX ===== */
+function openLightbox(src, cap) {
+  var lb = document.getElementById('sonoLightbox');
+  lb.querySelector('img').src = src;
+  lb.querySelector('.lb-cap').textContent = cap || '';
+  lb.classList.add('open');
+}
+function closeLightbox() {
+  document.getElementById('sonoLightbox').classList.remove('open');
+}
+document.getElementById('sonoLightbox').addEventListener('click', function(e) {
+  if (e.target === this) closeLightbox();
+});
+
+/* ===== CTS CALCULATOR ===== */
+function calculateCTS(){var wrist=parseFloat(document.getElementById('wristCSA').value);var forearm=parseFloat(document.getElementById('forearmCSA').value);if(isNaN(wrist)||isNaN(forearm)||wrist<=0||forearm<=0){alert('Please enter valid measurements');return}var delta=wrist-forearm;var wfr=(wrist/forearm).toFixed(2);var grade='',detail='',interp='',interpClass='';if(wrist<10){grade='NORMAL';detail='No evidence of CTS';interpClass='normal';interp='<strong>Interpretation:</strong> Median nerve CSA is within normal limits (<10 mm\u00B2). \u0394CSA is '+(delta>0?delta.toFixed(2):'0')+' mm\u00B2. No ultrasound evidence of carpal tunnel syndrome.'}else if(wrist<=12){grade='BORDERLINE';detail='Gray zone (CSA 10\u201312 mm\u00B2) \u2014 correlate clinically';interpClass='mild';interp='<strong>Interpretation:</strong> Median nerve CSA falls in the <strong>BORDERLINE / GRAY ZONE</strong> (10\u201312 mm\u00B2). \u0394CSA of '+delta.toFixed(2)+' mm\u00B2. WFR of '+wfr+'. This range may represent early/subclinical CTS or upper-normal variation. '+(delta>2?'\u0394CSA >2 mm\u00B2 supports CTS diagnosis. ':'')+(parseFloat(wfr)>1.4?'WFR >1.4 supports CTS diagnosis. ':'')+'Correlate with clinical symptoms and consider NCS if clinically indicated.'}else if(wrist<=14){grade='MILD CTS';detail='Consistent with mild CTS (CSA 13\u201314 mm\u00B2)';interpClass='mild';interp='<strong>Interpretation:</strong> Median nerve CSA suggests <strong>MILD CTS</strong> (13\u201314 mm\u00B2). \u0394CSA of '+delta.toFixed(2)+' mm\u00B2. WFR of '+wfr+'. Intermittent or nocturnal paresthesias are typical. Conservative management (splinting, ergonomic modification) is usually first-line.'}else if(wrist<=17){grade='MODERATE CTS';detail='Consistent with moderate CTS (CSA 15\u201317 mm\u00B2)';interpClass='moderate';interp='<strong>Interpretation:</strong> Median nerve CSA suggests <strong>MODERATE CTS</strong> (15\u201317 mm\u00B2). \u0394CSA of '+delta.toFixed(2)+' mm\u00B2. WFR of '+wfr+'. Patient is likely symptomatic with daytime paresthesias and early grip weakness. Consider corticosteroid injection or surgical consultation.'}else{grade='SEVERE CTS';detail='Consistent with severe CTS (CSA \u226518 mm\u00B2)';interpClass='severe';interp='<strong>Interpretation:</strong> Median nerve CSA suggests <strong>SEVERE CTS</strong> (\u226518 mm\u00B2). \u0394CSA of '+delta.toFixed(2)+' mm\u00B2 is markedly elevated. WFR of '+wfr+' indicates significant compression. Patient likely has constant symptoms, thenar atrophy, and functional impairment. EMG/NCS confirmation and surgical consultation recommended.'}
+document.getElementById('ctsResultDelta').textContent=delta.toFixed(2)+' mm\u00B2';document.getElementById('ctsResultDeltaDetail').textContent=delta>2?'\u2192 Supports CTS diagnosis (>2 mm\u00B2)':'\u2192 Below diagnostic threshold';document.getElementById('ctsResultWFR').textContent=wfr;document.getElementById('ctsResultWFRDetail').textContent=parseFloat(wfr)>1.4?'\u2192 Suggestive of CTS':'\u2192 Normal';document.getElementById('ctsResultGrade').textContent=grade;var interpDiv=document.getElementById('ctsResultInterpretation');interpDiv.textContent='';interpDiv.innerHTML=interp;interpDiv.className='calc-interpretation show '+interpClass;document.getElementById('ctsResults').style.display='block'}
+
+/* ===== QUIZ SYSTEM ===== */
+var quizData=[{q:'What is the upper limit of normal for median nerve CSA at the carpal tunnel inlet?',opts:['<10 mm\u00B2','<12 mm\u00B2','<14 mm\u00B2','<8 mm\u00B2'],ans:0},{q:'Which threshold for \u0394CSA has 99% accuracy to rule in CTS?',opts:['\u0394CSA >1 mm\u00B2','\u0394CSA >2 mm\u00B2','\u0394CSA >3 mm\u00B2','\u0394CSA >4 mm\u00B2'],ans:1},{q:"Normal ulnar nerve CSA at Guyon's canal should be:",opts:['<3 mm\u00B2','<5 mm\u00B2','<8 mm\u00B2','<10 mm\u00B2'],ans:1},{q:'A1 pulley thickening >___ mm is diagnostic for trigger finger:',opts:['0.5 mm','0.8 mm','1 mm','1.5 mm'],ans:2},{q:'How many flexor tendons pass through the carpal tunnel?',opts:['6','8','9','11'],ans:2},{q:'Which compartment contains the APL and EPB tendons?',opts:['Comp. 1','Comp. 2','Comp. 3','Comp. 4'],ans:0},{q:'Flexor retinaculum bowing >4 mm indicates:',opts:['Normal variant','Elevated carpal tunnel pressure','Tenosynovitis only','Tendon rupture'],ans:1},{q:'A Stener lesion is:',opts:['A strain of the UCL','A displaced UCL over adductor aponeurosis','An avulsion fracture','Calcification of collateral ligament'],ans:1},{q:'Which wrist joint recess is most sensitive for detecting effusion?',opts:['Volar recess','Dorsal recess','Radial recess','Ulnar recess'],ans:1},{q:'Intersection syndrome occurs between which two compartments?',opts:['Comp. 1 and 2','Comp. 2 and 4','Comp. 3 and 4','Comp. 5 and 6'],ans:1},{q:'Power Doppler vascularity in the median nerve suggests:',opts:['Normal nerve','Acute compression','Chronic compression with neovascularization','Tendon rupture'],ans:2},{q:'In rheumatoid arthritis, which joints are typically affected FIRST?',opts:['DIP joints','PIP joints only','MCP and wrist joints','Thumb CMC only'],ans:2},{q:'Flexor retinaculum bowing is measured as:',opts:['Distance from metacarpal to retinaculum','Perpendicular distance from scaphoid-pisiform line to retinaculum apex','Thickness of retinaculum','Width of carpal tunnel'],ans:1},{q:'ECU subluxation is best demonstrated with:',opts:['Patient neutral wrist position','Wrist pronation','Wrist supination (dynamic)','Wrist extension only'],ans:2},{q:'A median nerve CSA of 11 mm\u00B2 at the tunnel inlet falls into which category?',opts:['Normal','Borderline / Gray Zone','Mild CTS','Moderate CTS'],ans:1}];
+
+function buildQuiz(){var container=document.getElementById('quizContainer');container.innerHTML='';quizData.forEach(function(item,i){var qDiv=document.createElement('div');qDiv.className='knowledge-check';qDiv.style.marginBottom='20px';var optsHTML=item.opts.map(function(opt,j){return '<button class="kc-option" data-qi="'+i+'" data-oi="'+j+'">'+opt+'</button>'}).join('');qDiv.innerHTML='<div class="kc-label">Question '+(i+1)+' of '+quizData.length+'</div><div class="kc-question">'+item.q+'</div><div class="kc-options">'+optsHTML+'</div>';container.appendChild(qDiv)})}
+
+function submitQuiz(){var score=0;var quizKCs=document.querySelectorAll('#quizContainer .knowledge-check');quizKCs.forEach(function(kc){var correct=kc.querySelector('.kc-option.correct');if(correct)score++});var total=quizData.length;var pct=Math.round(score/total*100);var scoreDiv=document.getElementById('quizScore');scoreDiv.innerHTML='<div class="info-card" style="text-align:center;"><p style="font-size:18px;font-weight:700;color:var(--accent);">Quiz Complete!</p><p style="font-size:24px;font-weight:700;color:var(--white);margin:12px 0;">'+score+' / '+total+' Correct ('+pct+'%)</p><p style="color:var(--text-muted);">'+(pct>=80?'Excellent grasp of wrist ultrasound!':pct>=60?'Good understanding; review weak areas':pct>=40?'Solid foundation; more review recommended':'Review key concepts and retake')+'</p></div>';scoreDiv.style.display='block';window.scrollTo({top:scoreDiv.offsetTop-100,behavior:'smooth'})}
+
+/* ===== MOBILE TOC ===== */
+function toggleMobileTOC(){document.getElementById('mobileTOC').classList.toggle('open')}
+
+/* ===== Knowledge-Check handler (inline onclick="checkKC(this, true|false)") ===== */
+function checkKC(button, isCorrect){
+  var container = button.closest('.knowledge-check');
+  if(!container) return;
+  var options = container.querySelectorAll('.kc-option');
+  options.forEach(function(opt){
+    opt.classList.add('dimmed');
+    opt.disabled = true;
+  });
+  button.classList.remove('dimmed');
+  button.classList.add(isCorrect ? 'correct' : 'incorrect');
+  var explanation = container.querySelector('.kc-explanation');
+  if(explanation) explanation.classList.add('show');
+}
+
+/* ===== DOMContentLoaded — wire everything ===== */
+document.addEventListener('DOMContentLoaded', function() {
+  var roleButtons = document.querySelectorAll('.role-btn');
+  var allRoleContent = document.querySelectorAll('[data-role-content]');
+  var tocLinks = document.querySelectorAll('.toc-list a');
+
+  /* Lightbox: wire sono-img-card images */
+  document.querySelectorAll('.sono-img-card img, .sono-img-full img').forEach(function(img){
+    img.style.cursor='zoom-in';
+    img.addEventListener('click',function(){
+      var cap = '';
+      var card = this.closest('.sono-img-card') || this.closest('.sono-img-full');
+      if(card){
+        var strong = card.querySelector('.cap strong');
+        if(strong) cap = strong.textContent;
+      }
+      openLightbox(this.src, cap);
+    });
+  });
+
+  /* Auto-play videos when scrolled into view (IntersectionObserver, muted+loop) */
+  if ('IntersectionObserver' in window) {
+    var allVids = document.querySelectorAll('.sono-img-card video, .sono-img-full video');
+    var markPlaying = function(vid, playing) {
+      var wrap = vid.closest('.sono-img-card') || vid.closest('.sono-img-full');
+      if (wrap) wrap.classList.toggle('is-playing', playing);
+    };
+    var vidObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        var v = entry.target;
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
+          v.muted = true; v.loop = true;
+          var p = v.play();
+          if (p && p.then) { p.then(function(){ markPlaying(v, true); }).catch(function(){}); }
+        } else {
+          v.pause();
+          markPlaying(v, false);
+        }
+      });
+    }, { threshold: [0, 0.5, 1] });
+    for (var m = 0; m < allVids.length; m++) {
+      allVids[m].loop = true;
+      allVids[m].muted = true;
+      vidObserver.observe(allVids[m]);
+    }
+  }
+
+  /* Role bar wiring handled by setRole() above (single source of truth, highlight-only) */
+
+  /* Knowledge checks (in-section) */
+  document.querySelectorAll('.section .knowledge-check .kc-option[onclick]').forEach(function(opt){
+    /* Legacy inline onclick handlers still work — no changes needed */
+  });
+
+  /* Quiz option clicks (delegated) */
+  document.getElementById('quizContainer').addEventListener('click', function(e){
+    var btn = e.target.closest('.kc-option');
+    if(!btn) return;
+    var qIdx = parseInt(btn.getAttribute('data-qi'));
+    var optIdx = parseInt(btn.getAttribute('data-oi'));
+    var kc = btn.closest('.knowledge-check');
+    var opts = kc.querySelectorAll('.kc-option');
+    var isCorrect = optIdx === quizData[qIdx].ans;
+    opts.forEach(function(o){ o.style.pointerEvents='none'; });
+    btn.classList.add(isCorrect ? 'correct' : 'incorrect');
+    if(!isCorrect){ opts[quizData[qIdx].ans].classList.add('correct'); }
+  });
+
+  /* TOC navigation + active tracking */
+  tocLinks.forEach(function(link){
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      tocLinks.forEach(function(l){l.classList.remove('active')});
+      this.classList.add('active');
+      var targetId = this.getAttribute('href').substring(1);
+      var target = document.getElementById(targetId);
+      if(target) target.scrollIntoView({ behavior: 'smooth' });
+      updateProgress();
+    });
+  });
+
+  /* Scroll-driven progress bar + TOC highlight */
+  window.addEventListener('scroll', updateProgress);
+
+  function updateProgress() {
+    var sections = document.querySelectorAll('.section');
+    var maxScroll = window.innerHeight / 2;
+    var currentSection = null;
+    sections.forEach(function(section){
+      var rect = section.getBoundingClientRect();
+      if (rect.top < maxScroll && rect.bottom > 0) {
+        currentSection = section.id;
+      }
+    });
+    if (currentSection) {
+      tocLinks.forEach(function(link){
+        link.classList.toggle('active', link.getAttribute('href') === '#' + currentSection);
+      });
+    }
+    var scrollPercent = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+    var progressFill = document.querySelector('.toc-progress-fill');
+    if (progressFill) progressFill.style.width = Math.min(scrollPercent, 100) + '%';
+  }
+
+  /* Accordions */
+  document.querySelectorAll('.accordion-header').forEach(function(header){
+    header.addEventListener('click', function() {
+      this.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* Deep-dives */
+  document.querySelectorAll('.deep-dive-header').forEach(function(header){
+    header.addEventListener('click', function() {
+      this.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* Checklists */
+  document.querySelectorAll('.checklist-item').forEach(function(item){
+    item.addEventListener('click', function() {
+      this.classList.toggle('checked');
+    });
+  });
+
+  /* Init */
+  buildQuiz();
+  updateProgress();
+});
+</script>
+
+<!-- Copyright Protection -->
+<script>
+document.addEventListener('contextmenu',function(e){e.preventDefault()});
+document.addEventListener('copy',function(e){e.preventDefault()});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&['c','u','s','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+</script>
+
+
+<script>
+/* ============================================================
+   Sidebar scrollspy — highlights the active TOC link as the user
+   scrolls. Also keeps the active link visible inside the scrollable
+   sidebar and smooth-scrolls on click. Mirrors knee tab scrollspy.
+   ============================================================ */
+document.addEventListener('DOMContentLoaded', function(){
+  var tocLinks = Array.prototype.slice.call(
+    document.querySelectorAll('.sidebar .toc-list a[href^="#"]')
+  );
+  if(!tocLinks.length) return;
+
+  var linkById = {};
+  var sectionIds = [];
+  tocLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    if(document.getElementById(id)){
+      linkById[id] = a;
+      sectionIds.push(id);
+    }
+  });
+
+  var sidebar = document.querySelector('.sidebar');
+
+  function setActive(id){
+    tocLinks.forEach(function(a){ a.classList.remove('active'); });
+    var active = linkById[id];
+    if(!active) return;
+    active.classList.add('active');
+    if(sidebar){
+      var sb = sidebar.getBoundingClientRect();
+      var a = active.getBoundingClientRect();
+      if(a.top < sb.top + 20 || a.bottom > sb.bottom - 20){
+        active.scrollIntoView({block:'nearest', behavior:'smooth'});
+      }
+    }
+  }
+
+  var lastActive = sectionIds[0];
+  var io = new IntersectionObserver(function(entries){
+    var visible = entries
+      .filter(function(e){ return e.isIntersecting; })
+      .map(function(e){ return e.target.id; });
+    if(visible.length){
+      var best = null, bestTop = Infinity;
+      visible.forEach(function(id){
+        var r = document.getElementById(id).getBoundingClientRect();
+        if(r.top < bestTop){ bestTop = r.top; best = id; }
+      });
+      if(best && best !== lastActive){
+        lastActive = best;
+        setActive(best);
+      }
+    }
+  }, {
+    rootMargin: '-28% 0px -62% 0px',
+    threshold: 0
+  });
+
+  sectionIds.forEach(function(id){
+    io.observe(document.getElementById(id));
+  });
+
+  setActive(sectionIds[0]);
+
+  tocLinks.forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+      history.pushState(null, '', '#' + id);
+      setActive(id);
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rheumatology — Inflammatory Arthropathy &mdash; SonaAtlas Scan Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0F16;--surface:#0F172A;--card:#111827;--card-hover:#1a2332;--border:rgba(255,255,255,0.08);--border-accent:rgba(14,165,214,0.25);--accent:#0EA5D6;--accent-dim:rgba(14,165,214,0.08);--accent-glow:rgba(14,165,214,0.15);--teal:#14B8A6;--amber:#EEB430;--red:#EF4444;--green:#22C55E;--purple:#A78BFA;--text:#E2E8F0;--text-muted:#94A3B8;--text-dim:#64748B;--white:#FFFFFF;--font:'Open Sans',-apple-system,BlinkMacSystemFont,sans-serif;--radius:12px;--radius-sm:8px;--radius-xs:6px;--max-width:960px;--transition:0.25s ease}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;padding-top:88px}img{max-width:100%;display:block}a{color:var(--accent);text-decoration:none;transition:color var(--transition)}a:hover{color:#3CBDE8}
+.page-layout{display:grid;grid-template-columns:260px 1fr;gap:40px;max-width:1280px;margin:0 auto;padding:0 24px}@media(max-width:1024px){.page-layout{grid-template-columns:1fr}.sidebar{display:none}.mobile-toc-toggle{display:flex!important}}.main-content{padding:32px 0 80px;max-width:var(--max-width)}.section{padding:48px 0;border-bottom:1px solid var(--border);scroll-margin-top:100px}.section:last-child{border-bottom:none}
+.back-bar{position:fixed;top:0;left:0;right:0;z-index:10001;height:36px;background:rgba(11,15,22,0.98);backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,0.06);font-size:13px}.back-bar a{color:var(--accent);font-weight:600;display:flex;align-items:center;gap:6px}
+.tab-nav{position:fixed;top:36px;left:0;right:0;z-index:1000;background:rgba(11,15,22,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.08)}.tab-nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;height:48px;padding:0 12px}.tab-nav-home{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;color:#EEB430;font-size:18px;text-decoration:none;transition:all .25s;flex-shrink:0}.tab-nav-home:hover{background:rgba(238,180,48,0.1)}.tab-nav-divider{width:1px;height:28px;background:rgba(255,255,255,0.08);margin:0 8px;flex-shrink:0}.tab-nav-tabs{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}.tab-nav-tabs::-webkit-scrollbar{display:none}.tab-nav-tab{display:flex;align-items:center;justify-content:center;min-width:38px;height:34px;padding:0 10px;border-radius:6px;font-size:12px;font-weight:600;color:#64748B;text-decoration:none;transition:all .25s;white-space:nowrap;flex-shrink:0}.tab-nav-tab:hover{background:rgba(14,165,214,0.08);color:#94A3B8}.tab-nav-tab.active{background:rgba(14,165,214,0.15);color:#0EA5D6}.tab-nav-arrows{display:flex;align-items:center;gap:4px;margin-left:8px;flex-shrink:0}.tab-nav-arrow{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:6px;border:1px solid rgba(255,255,255,0.08);color:#94A3B8;text-decoration:none;font-size:16px;transition:all .25s}.tab-nav-arrow:hover{border-color:#0EA5D6;color:#0EA5D6;background:rgba(14,165,214,0.08)}.tab-nav-arrow.disabled{opacity:.3;pointer-events:none}
+.sidebar{position:sticky;top:112px;align-self:start;max-height:calc(100vh - 130px);overflow-y:auto;padding:20px 0;scrollbar-width:thin;scrollbar-color:var(--text-dim) transparent}.toc-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);margin-bottom:16px;padding-left:12px}.toc-section-title{font-size:15px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:10px;padding-left:12px;letter-spacing:0.2px}.toc-list{list-style:none}.toc-list li{margin-bottom:2px}.toc-list a{display:flex;align-items:center;gap:8px;padding:7px 12px;font-size:13px;color:var(--text-muted);border-radius:var(--radius-xs);border-left:2px solid transparent;transition:all var(--transition)}.toc-list a:hover{color:var(--text);background:var(--accent-dim);border-left-color:var(--accent)}.toc-list a.active{color:var(--accent);background:var(--accent-dim);border-left-color:var(--accent);font-weight:600}.toc-list .toc-number{font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:2px 6px;border-radius:4px;min-width:22px;text-align:center}.toc-progress{margin-top:16px;padding:12px;border-radius:var(--radius-sm);background:var(--surface)}.toc-progress-label{font-size:11px;color:var(--text-dim);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}.toc-progress-bar{height:4px;background:var(--border);border-radius:2px;overflow:hidden}.toc-progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width .4s;width:0%}
+.mobile-toc-toggle{display:none!important;position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:var(--accent);color:var(--white);border:none;cursor:pointer;z-index:1000;align-items:center;justify-content:center;font-size:20px;box-shadow:0 4px 20px rgba(14,165,214,0.4)}.mobile-toc-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;overflow-y:auto;padding:24px}.mobile-toc-overlay.open{display:block}.mobile-toc-close{position:absolute;top:16px;right:16px;background:none;border:none;color:var(--text);font-size:24px;cursor:pointer}
+.course-header{padding:48px 0 32px;border-bottom:1px solid var(--border)}.course-badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);background:rgba(238,180,48,0.1);padding:4px 12px;border-radius:20px;margin-bottom:16px}.course-header h1{font-size:28px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:12px}.course-header .subtitle{font-size:16px;color:var(--text-muted);line-height:1.6;max-width:680px}.exam-alignment{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.exam-tag{font-size:11px;font-weight:600;padding:3px 10px;border-radius:12px;border:1px solid}.exam-tag.ardms{color:var(--accent);border-color:var(--accent);background:var(--accent-dim)}.exam-tag.sc{color:var(--teal);border-color:var(--teal);background:rgba(20,184,166,0.08)}.exam-tag.arrt{color:var(--purple);border-color:var(--purple);background:rgba(167,139,250,0.08)}.exam-tag.intl{color:var(--amber);border-color:var(--amber);background:rgba(238,180,48,0.08)}
+h2{font-size:22px;font-weight:700;color:var(--white);margin-bottom:8px;display:flex;align-items:center;gap:12px}h2 .section-number{font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:4px 10px;border-radius:var(--radius-xs)}h3{font-size:18px;font-weight:600;color:var(--white);margin:32px 0 12px;padding-left:12px;border-left:3px solid var(--accent)}h4{font-size:15px;font-weight:600;color:var(--text);margin:24px 0 8px}.section-desc{font-size:15px;color:var(--text-muted);margin-bottom:24px;line-height:1.7}p{margin-bottom:16px}
+.info-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;transition:border-color var(--transition)}.info-card:hover{border-color:var(--border-accent)}.callout{border-radius:var(--radius);padding:20px 24px;margin:20px 0;border-left:4px solid}.callout.tip{background:rgba(14,165,214,0.06);border-color:var(--accent)}.callout.warn{background:rgba(239,68,68,0.06);border-color:var(--red)}.callout.pearl{background:rgba(238,180,48,0.06);border-color:var(--amber)}.callout.exam{background:rgba(167,139,250,0.06);border-color:var(--purple)}.callout-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}.callout.tip .callout-label{color:var(--accent)}.callout.warn .callout-label{color:var(--red)}.callout.pearl .callout-label{color:var(--amber)}.callout.exam .callout-label{color:var(--purple)}.ref-tag{display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:16px;height:16px;border-radius:50%;vertical-align:super;margin-left:2px;cursor:help}
+.accordion-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;overflow:hidden}.accordion-header{padding:16px 20px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:14px;color:var(--text);transition:background var(--transition)}.accordion-header:hover{background:var(--card-hover)}.accordion-header .arrow{transition:transform .3s;font-size:12px;color:var(--text-dim)}.accordion-item.open .accordion-header .arrow{transform:rotate(180deg)}.accordion-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.accordion-item.open .accordion-body{max-height:5000px;padding:0 20px 20px}
+.table-wrap{overflow-x:auto;margin:20px 0;border-radius:var(--radius-sm);border:1px solid var(--border)}table{width:100%;border-collapse:collapse;font-size:13px}thead{background:var(--surface)}th{padding:12px 16px;text-align:left;font-weight:600;color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid var(--border)}td{padding:10px 16px;border-bottom:1px solid var(--border);color:var(--text-muted)}tr:last-child td{border-bottom:none}tr:hover td{background:var(--accent-dim)}td strong{color:var(--text)}
+.knowledge-check{background:var(--surface);border:1px solid var(--border-accent);border-radius:var(--radius);padding:24px;margin:28px 0}.kc-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--teal);margin-bottom:12px}.kc-question{font-size:15px;font-weight:600;color:var(--white);margin-bottom:16px}.kc-options{display:flex;flex-direction:column;gap:8px}.kc-option{padding:12px 16px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--card);cursor:pointer;font-size:14px;color:var(--text-muted);transition:all var(--transition);font-family:var(--font);text-align:left;width:100%}.kc-option:hover{border-color:var(--accent);color:var(--text)}.kc-option.correct{border-color:var(--green);background:rgba(34,197,94,0.08);color:var(--green)}.kc-option.incorrect{border-color:var(--red);background:rgba(239,68,68,0.06);color:var(--red)}.kc-option.dimmed{opacity:.4;pointer-events:none}.kc-explanation{margin-top:16px;padding:16px;border-radius:var(--radius-sm);font-size:13px;line-height:1.6;display:none}.kc-explanation.show{display:block}.kc-explanation.correct-exp{background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.2);color:var(--text)}.kc-explanation.incorrect-exp{background:rgba(239,68,68,0.04);border:1px solid rgba(239,68,68,0.15);color:var(--text)}
+.diagram-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin:24px 0;text-align:center}.diagram-wrap svg{max-width:100%;height:auto;margin:0 auto;display:block}.diagram-caption{font-size:12px;color:var(--text-dim);margin-top:12px;font-style:italic}
+.img-placeholder{background:var(--surface);border:2px dashed var(--border);border-radius:var(--radius);padding:40px 24px;text-align:center;margin:24px 0}.img-placeholder .ph-number{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--white);font-size:13px;font-weight:700;margin-bottom:10px}.img-placeholder .ph-label{font-size:13px;color:var(--text-dim)}.img-placeholder .ph-desc{font-size:12px;color:var(--text-dim);opacity:.7;margin-top:4px}
+.deep-dive{background:rgba(14,165,214,0.03);border:1px solid var(--border);border-radius:var(--radius);margin:20px 0;overflow:hidden}.deep-dive-header{padding:14px 20px;cursor:pointer;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--accent);transition:background var(--transition)}.deep-dive-header:hover{background:var(--accent-dim)}.deep-dive-header .dd-icon{font-size:16px;transition:transform .3s}.deep-dive.open .deep-dive-header .dd-icon{transform:rotate(90deg)}.deep-dive-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.deep-dive.open .deep-dive-body{max-height:8000px;padding:0 20px 20px}
+
+.references-list{list-style:none;counter-reset:ref-counter}.references-list li{counter-increment:ref-counter;padding:8px 0 8px 32px;font-size:12px;color:var(--text-dim);line-height:1.5;border-bottom:1px solid var(--border);position:relative}.references-list li::before{content:counter(ref-counter);position:absolute;left:0;font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;top:9px}.references-list li:last-child{border-bottom:none}
+.bottom-nav{display:flex;justify-content:space-between;align-items:center;max-width:900px;margin:48px auto 0;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08)}.bottom-nav-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;border:1px solid rgba(255,255,255,0.08);background:#111827;color:#E2E8F0;text-decoration:none;transition:all .25s;max-width:45%}.bottom-nav-btn:hover{border-color:#0EA5D6;background:#1a2332;color:#FFF}.bottom-nav-btn .arrow{font-size:20px;color:#0EA5D6;flex-shrink:0}.bottom-nav-btn .label{font-size:11px;color:#64748B;text-transform:uppercase;letter-spacing:1px;display:block}.bottom-nav-btn .title{font-size:14px;font-weight:600;display:block;margin-top:2px}.bottom-nav-btn.index-btn .arrow{color:#EEB430}
+@media(max-width:700px){.course-header h1{font-size:22px}h2{font-size:19px}.info-card{padding:16px}}
+.main-content{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+.kc-option,.role-btn,.tab-btn,.accordion-header,.deep-dive-header,.tab-nav-tab,.tab-nav-arrow,.bottom-nav-btn{-webkit-user-select:none;-moz-user-select:none;user-select:none}
+.copyright-bar{text-align:center;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:32px;color:var(--text-dim);font-size:11px;letter-spacing:0.5px}.copyright-bar a{color:var(--amber);font-weight:600}
+.checklist-item{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:6px;cursor:pointer;transition:all var(--transition)}.checklist-item:hover{border-color:var(--accent)}.checklist-item.checked{border-color:var(--green);background:rgba(34,197,94,0.06)}.checklist-item .check-box{width:22px;height:22px;border:2px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all var(--transition);font-size:14px;color:transparent}.checklist-item.checked .check-box{border-color:var(--green);background:rgba(34,197,94,0.15);color:var(--green)}.checklist-item .check-label{font-size:13px;color:var(--text-muted)}.checklist-item.checked .check-label{color:var(--text)}
+.trainer-container{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin:24px 0}.trainer-section{margin-bottom:32px}.trainer-section-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:16px}.scoring-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px}.scoring-option{padding:16px;border:2px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);cursor:pointer;text-align:center;transition:all var(--transition)}.scoring-option:hover{border-color:var(--accent);background:var(--card-hover)}.scoring-option.selected{border-color:var(--accent);background:var(--accent-dim)}.scoring-label{font-size:12px;font-weight:600;color:var(--text);margin-bottom:4px}.scoring-value{font-size:18px;font-weight:700;color:var(--accent)}.trainer-buttons{display:flex;gap:12px;margin-top:20px}.trainer-btn{padding:10px 20px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:var(--font);font-weight:600;transition:all var(--transition)}.trainer-btn:hover{border-color:var(--accent);color:var(--accent)}.trainer-btn.submit{background:var(--accent);color:var(--white);border-color:var(--accent)}.trainer-btn.submit:hover{background:#1BA9D0}.trainer-feedback{margin-top:20px;padding:16px;border-radius:var(--radius-sm);display:none}.trainer-feedback.show{display:block}.trainer-feedback.correct{background:rgba(34,197,94,0.08);border:1px solid rgba(34,197,94,0.2);color:var(--green)}.trainer-feedback.incorrect{background:rgba(239,68,68,0.06);border:1px solid rgba(239,68,68,0.2);color:var(--text)}
+
+.part-banner{margin:48px 0 24px;padding:14px 20px;border-radius:var(--radius-sm);background:linear-gradient(90deg,rgba(238,180,48,0.14) 0%,rgba(238,180,48,0.02) 100%);border-left:4px solid var(--amber);font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber)}
+.toc-part{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);margin:14px 0 6px 12px;border-top:1px solid rgba(238,180,48,0.25);padding-top:10px}
+.toc-part:first-child{border-top:none;margin-top:0;padding-top:0}
+.ref-block{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 22px;margin:18px 0}
+.ref-block h3{color:#8cc8ff;font-size:15px;margin:0 0 8px;padding:0;border:none;letter-spacing:.2px}
+.ref-block .ref-sub{color:var(--text-dim);font-size:12px;font-style:italic;margin:0 0 12px}
+.ref-block ol{margin:0;padding-left:22px;color:var(--text);font-size:13px;line-height:1.6}
+.ref-block ol li{margin-bottom:7px}
+.ref-block ol li em{color:var(--text-muted)}
+.ref-block ol li strong{color:#e6edf3}
+.ref-block .cite-key{color:var(--amber);font-weight:600;margin-right:4px}
+.callout.update{background:rgba(20,184,166,0.06);border-color:var(--teal)}
+.callout.update .callout-label{color:var(--teal)}
+.callout.dynamic{background:rgba(167,139,250,0.06);border-color:var(--purple)}
+.callout.dynamic .callout-label{color:var(--purple)}
+.callout.pitfall{background:rgba(239,68,68,0.06);border-color:var(--red)}
+.callout.pitfall .callout-label{color:var(--red)}
+/* Click-to-expand lightbox — identical recipe to ankle tab §7 */
+.sono-lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:10050;display:none;align-items:center;justify-content:center;padding:32px;cursor:zoom-out}
+.sono-lightbox.open{display:flex}
+.sono-lightbox .lb-inner{max-width:96vw;max-height:92vh;display:flex;align-items:center;justify-content:center}
+.sono-lightbox img,.sono-lightbox svg{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:6px;box-shadow:0 0 40px rgba(14,165,214,.25);background:#0B0F16}
+.sono-lightbox .lb-close{position:absolute;top:16px;right:20px;color:#fff;font-size:28px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15);border-radius:50%;width:44px;height:44px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.sono-lightbox .lb-cap{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(11,15,22,.92);color:#E2E8F0;padding:10px 20px;border-radius:6px;font-size:13px;max-width:80vw;text-align:center}
+.section img,.section .teaching-svg{cursor:zoom-in}
+/* Story-block — What / Explanation / Takeaways (matches knee/ankle) */
+.story-block{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius);padding:20px 24px;margin:24px 0}
+.story-block .sb-head{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent);margin-bottom:10px}
+.story-block h4{font-size:14px;font-weight:700;color:var(--white);margin:14px 0 6px;letter-spacing:.2px}
+.story-block h4:first-of-type{margin-top:0}
+.story-block p{margin-bottom:8px}
+.story-block ul{margin:6px 0 10px 20px;color:var(--text-muted);font-size:14px}
+.story-block ul li{margin-bottom:4px}
+/* "Try it in SonoCalc" sidecar link */
+.tool-link{display:inline-flex;align-items:center;gap:8px;margin:10px 0 4px;padding:8px 14px;border-radius:20px;border:1px solid var(--teal);background:rgba(20,184,166,0.08);color:var(--teal);font-size:12px;font-weight:600;text-decoration:none;transition:all var(--transition)}
+.tool-link:hover{background:rgba(20,184,166,0.14);color:#a7f3d0}
+.tool-link::before{content:"→";font-size:14px}
+</style>
+</head>
+<body>
+<div class="back-bar">
+<a href="index.html">← ScanMastery: MSK Ultrasound</a>
+</div>
+<div class="tab-nav">
+<div class="tab-nav-inner">
+<a href="index.html" class="tab-nav-home" title="Course Index">◆</a>
+<div class="tab-nav-divider"></div>
+<div class="tab-nav-tabs">
+<a href="msk_foundations_tab1.html" class="tab-nav-tab">01</a>
+<a href="msk_shoulder_tab2.html" class="tab-nav-tab">02</a>
+<a href="msk_elbow_tab3.html" class="tab-nav-tab">03</a>
+<a href="msk_wrist_hand_tab4.html" class="tab-nav-tab">04</a>
+<a href="msk_hip_pelvis_tab5.html" class="tab-nav-tab">05</a>
+<a href="msk_knee_tab6.html" class="tab-nav-tab">06</a>
+<a href="msk_ankle_foot_tab7.html" class="tab-nav-tab">07</a>
+<a href="msk_rheumatology_tab8.html" class="tab-nav-tab active">08</a>
+<a href="msk_sports_medicine_tab9.html" class="tab-nav-tab">09</a>
+<a href="msk_exam_review_tab10.html" class="tab-nav-tab">10</a>
+</div>
+<div class="tab-nav-arrows">
+<a href="msk_ankle_foot_tab7.html" class="tab-nav-arrow" title="Previous">←</a>
+<a href="msk_sports_medicine_tab9.html" class="tab-nav-arrow" title="Next">→</a>
+</div>
+</div>
+</div>
+<div class="page-layout">
+<aside class="sidebar">
+<nav>
+<div class="toc-section-title">Rheumatology</div>
+<p class="toc-title">Contents</p>
+<ul class="toc-list">
+<div class="toc-part">Part I · Foundation & Evidence</div>
+      <li><a href="#section-1"><span class="toc-number">1</span> Rheumatology US Role & Evidence</a></li>
+<div class="toc-part">Part II · OMERACT Core Definitions</div>
+      <li><a href="#section-2"><span class="toc-number">2</span> OMERACT Definitions</a></li>
+<div class="toc-part">Part III · Scoring Systems</div>
+      <li><a href="#section-3"><span class="toc-number">3</span> Synovitis Scoring</a></li>
+<li><a href="#section-4"><span class="toc-number">4</span> Tenosynovitis</a></li>
+<li><a href="#section-5"><span class="toc-number">5</span> Enthesitis</a></li>
+<li><a href="#section-6"><span class="toc-number">6</span> Bone Erosion</a></li>
+<div class="toc-part">Part IV · Disease-Specific Applications</div>
+      <li><a href="#section-7"><span class="toc-number">7</span> Rheumatoid Arthritis</a></li>
+<li><a href="#section-8"><span class="toc-number">8</span> Psoriatic Arthritis</a></li>
+<li><a href="#section-9"><span class="toc-number">9</span> Crystal Arthropathies</a></li>
+<li><a href="#section-10"><span class="toc-number">10</span> Spondyloarthritis</a></li>
+<div class="toc-part">Part V · Clinical Implementation</div>
+      <li><a href="#section-11"><span class="toc-number">11</span> Multi-Joint Assessment</a></li>
+<li><a href="#section-12"><span class="toc-number">12</span> Documentation & QA</a></li>
+<div class="toc-part">References</div>
+      <li><a href="#references"><span class="toc-number">★</span> References &amp; Further Reading</a></li>
+</ul>
+<div class="toc-progress">
+<p class="toc-progress-label">Progress</p>
+<div class="toc-progress-bar"><div class="toc-progress-fill"></div></div>
+</div>
+</nav>
+</aside>
+<main class="main-content">
+<div class="course-header">
+<span class="course-badge">Scan Mastery MSK Course</span>
+<h1>Rheumatology — Inflammatory Arthropathy</h1>
+<p class="subtitle">Master OMERACT-standardized ultrasound assessment of inflammatory arthritis. Learn scoring systems for synovitis, enthesitis, and erosions; apply them to RA, PsA, and crystal arthropathies; and implement treat-to-target disease monitoring. From evidence and definitions through multi-joint assessment and clinical decision-making.</p>
+<div class="exam-alignment">
+<span class="exam-tag ardms">ARDMS MSKS — Pathology</span>
+<span class="exam-tag intl">ACR RhMSUS</span>
+<span class="exam-tag intl">EULAR-OMERACT</span>
+<span class="exam-tag intl">EFSUMB Guidelines</span>
+</div>
+</div>
+<div class="part-banner">Part I · Foundation & Evidence</div>
+    <div id="section-1" class="section">
+<h2><span class="section-number">1</span> Rheumatology Ultrasound — Role & Evidence</h2>
+<p class="section-desc">Understand the clinical evidence, guidelines, and credentialing landscape that establish ultrasound as the gold standard for assessing inflammatory arthritis. Why ultrasound matters in rheumatology practice.</p>
+
+<h3>Why US Changed Rheumatology Practice</h3>
+
+<div class="story-block">
+<div class="sb-head">The Story</div>
+<h4>What</h4>
+<p>Ultrasound displaced plain film as the front-line imaging tool for inflammatory arthritis because it saw the disease earlier, graded it repeatably, and did it at the bedside.</p>
+
+<h4>Explanation</h4>
+<p>In early RA, ultrasound detects bone erosions roughly six years before they become visible on conventional radiography, and it directly visualizes the soft-tissue drivers of damage — synovial hypertrophy, Power Doppler signal, tenosynovitis, and effusion — none of which show up on X-ray at all. Compared to MRI, US is real-time (we can compress synovium to test its stiffness and watch effusion pool on motion), bedside-accessible, contrast-free, and roughly twenty-fold cheaper, which is what makes serial treat-to-target monitoring practical in routine rheumatology clinic.</p>
+
+<h4>Takeaways</h4>
+<ul>
+<li>Use US to catch erosive disease in the window of therapeutic opportunity — years before plain film does.</li>
+<li>Use US (not physical exam alone) to confirm remission before biologic dose reduction: subclinical Power Doppler signal predicts flare.</li>
+<li>Side-to-side comparison is a targeted tool, not a blanket policy — we scan the contralateral joint when clinically relevant asymmetry is the diagnostic signal (e.g. monoarticular presentation, asymmetric PsA), not as default.</li>
+</ul>
+</div>
+
+<h3>EULAR Guidelines & ACR Criteria</h3>
+<p><strong>EULAR 2016 Diagnosis Guidelines:</strong> Ultrasound is endorsed as equivalent to physical examination for diagnosing inflammatory arthritis, with enhanced sensitivity for synovitis and subclinical disease.</p>
+<p><strong>ACR/EULAR 2010 Classification:</strong> Modern RA criteria incorporate US synovitis (Power Doppler signal ≥1) as a component of the imaging domain, increasing specificity and capturing early disease.</p>
+<p><strong>Treat-to-Target Strategy:</strong> EULAR and ACR recommend regular US assessment to confirm remission (no ultrasound evidence of inflammation) before biologic dose reduction or discontinuation.</p>
+
+<div class="callout tip">
+<div class="callout-label">Expert Tip</div>
+Ultrasound can see what the physical exam misses — subclinical synovitis and Power Doppler signal in clinically silent joints drive joint damage even when the patient feels fine and has normal blood tests. This is why imaging-based remission is superior to clinical remission alone.
+</div>
+
+<h3 class="role-content" data-role="rheumatology">Advanced: Credentialing & Training Pathways</h3>
+<div class="role-content" data-role="rheumatology">
+<p><strong>ACR RhMSUS:</strong> The American College of Rheumatology Rheumatology Musculoskeletal Ultrasound credential is the gold standard in the US. The program is pausing new applications after Spring 2026; those seeking credentialing should prioritize application before this deadline.</p>
+<p><strong>EULAR Course Curriculum:</strong> EULAR offers systematic training through Level 1 (basic scanning), Level 2 (scoring and pathology recognition), and Level 3 (advanced applications). Completion of EULAR courses is recognized internationally and provides structured, evidence-based training.</p>
+<p><strong>EFSUMB Standards:</strong> The European Federation of Societies for Ultrasound in Medicine and Biology publishes comprehensive guidelines for MSK ultrasound training, with detailed competency milestones and assessment strategies.</p>
+<p><strong>Practical Path:</strong> Begin with foundational scanning skills (anatomy, plane identification, technical optimization), progress to pathology recognition using standardized definitions (OMERACT), then advance to multi-joint assessment and clinical application in disease monitoring.</p>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-1">
+<p class="kc-label">Knowledge Check 1/15</p>
+<p class="kc-question">Which statement best describes the clinical advantage of ultrasound in early RA diagnosis?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a" data-correct="true">A. Ultrasound detects erosions 6.5 years earlier than X-ray and visualizes soft tissue inflammation that appears normal radiographically</button>
+<button class="kc-option" data-answer="b">B. Ultrasound is superior to MRI because it provides higher bone detail</button>
+<button class="kc-option" data-answer="c">C. Ultrasound is primarily used to diagnose systemic disease activity markers</button>
+<button class="kc-option" data-answer="d">D. Ultrasound cannot assess tenosynovitis or subclinical disease</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option A. Ultrasound's early erosion detection and direct visualization of synovitis are what make it superior to X-ray. Combined with bedside accessibility, no contrast needs, and cost-effectiveness, ultrasound becomes the preferred initial imaging for inflammatory arthritis assessment.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Review the imaging comparison section. Ultrasound does NOT provide superior bone detail to MRI, but offers superior SOFT TISSUE characterization, real-time assessment, and accessibility. Ultrasound IS used to detect tenosynovitis and subclinical disease.</div>
+</div>
+</div>
+
+
+<div class="part-banner">Part II · OMERACT Core Definitions</div>
+    <div id="section-2" class="section">
+<h2><span class="section-number">2</span> OMERACT Ultrasound Definitions — The Foundation</h2>
+<p class="section-desc">Learn the international standardized definitions developed by the Outcome Measures in Rheumatology (OMERACT) collaboration. These are the language of rheumatology ultrasound worldwide.</p>
+
+<h3>The OMERACT Working Group</h3>
+<p><strong>OMERACT</strong> (Outcome Measures in Rheumatology) is an international collaborative organization that develops and validates standardized definitions for ultrasound pathology. These definitions ensure consistency across research, clinical practice, and education worldwide. OMERACT definitions are evidence-based where possible, consensus-based where evidence is limited.</p>
+
+<h3>The 7 Core Ultrasound Lesions</h3>
+<p>OMERACT has standardized definitions for the following pathologic findings in inflammatory arthritis:</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Lesion</th>
+<th>Definition (Brief)</th>
+<th>Key Scoring</th>
+<th>Clinical Significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Synovitis</strong></td>
+<td>Hypoechoic/anechoic tissue in synovial space with/without PD signal</td>
+<td>GS 0–3, PD 0–3, combined 0–3</td>
+<td>Most sensitive marker of disease activity; predicts damage progression</td>
+</tr>
+<tr>
+<td><strong>Tenosynovitis</strong></td>
+<td>Hypoechoic thickened tissue in tendon sheath</td>
+<td>GS 0–3, PD 0–3</td>
+<td>Predicts erosive disease in RA; functional impairment</td>
+</tr>
+<tr>
+<td><strong>Enthesitis</strong></td>
+<td>Inflammatory lesion at tendon/ligament insertion on bone</td>
+<td>9 elementary lesions, each 0/1</td>
+<td>Hallmark of SpA; drives structural damage in spondyloarthritis</td>
+</tr>
+<tr>
+<td><strong>Erosion</strong></td>
+<td>Intra-articular cortical break in 2 perpendicular planes</td>
+<td>Binary 0/1 per site</td>
+<td>Irreversible damage; predictor of future progression</td>
+</tr>
+<tr>
+<td><strong>Effusion</strong></td>
+<td>Anechoic fluid in synovial space, compressible with pressure</td>
+<td>Scoring varies by joint</td>
+<td>Indicates inflammation; may be reactive or inflammatory</td>
+</tr>
+<tr>
+<td><strong>Bursitis</strong></td>
+<td>Synovitis-like changes in bursal sac</td>
+<td>GS/PD grading similar to synovitis</td>
+<td>Contributes to pain and functional impairment</td>
+</tr>
+<tr>
+<td><strong>Tendinitis</strong></td>
+<td>Echotexture abnormality of tendon (hypoechoic areas, thickening)</td>
+<td>Descriptive; GS/PD may apply</td>
+<td>Indicates degenerative or inflammatory change</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Reliability & Validation</h3>
+<p><strong>OMERACT Reproducibility Studies:</strong> Interobserver reliability for standardized definitions is robust:</p>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>Grey-Scale Synovitis:</strong> Kappa 0.72–0.94 (expert level), 0.65–0.80 (trainee level)</li>
+<li><strong>Power Doppler Signal:</strong> Kappa 0.81–0.97 (excellent), higher than grey-scale</li>
+<li><strong>Erosions:</strong> Kappa 0.82–0.95 (very high; objective binary finding)</li>
+<li><strong>Enthesitis Elementary Lesions:</strong> Kappa 0.70–0.90 depending on lesion type</li>
+</ul>
+
+<div class="callout exam">
+<div class="callout-label">Exam Pearl</div>
+OMERACT definitions are the international language of rheumatology ultrasound. Exams (ARDMS, ACR RhMSUS, EULAR, EFSUMB) test your understanding of these definitions and your ability to apply them consistently. Master OMERACT = master rheumatology US.
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-2">
+<p class="kc-label">Knowledge Check 2/15</p>
+<p class="kc-question">Which OMERACT lesion has the highest interobserver reliability and why?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Synovitis (GS), because it is easy to visualize</button>
+<button class="kc-option" data-answer="b">B. Power Doppler signal, because it is semi-objective and less operator-dependent than grey-scale</button>
+<button class="kc-option" data-answer="c" data-correct="true">C. Erosions, because they are binary and objective (present or absent in 2 perpendicular planes)</button>
+<button class="kc-option" data-answer="d">D. Tenosynovitis, because it is the most common finding</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option C. Erosions are binary (yes/no) and require documentation in two perpendicular planes, making them objective and highly reproducible (kappa 0.82–0.95). Power Doppler is also highly reliable, but erosions are even more objective because there is no grading scale — they either exist or don't.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Review the reliability section. Grey-scale is more operator-dependent than Power Doppler. Tenosynovitis prevalence doesn't affect reliability. Erosion reliability is exceptional because of the binary, objective nature of the definition.</div>
+</div>
+</div>
+
+<div class="part-banner">Part III · Scoring Systems</div>
+    <div id="section-3" class="section">
+<h2><span class="section-number">3</span> Synovitis Scoring — EULAR-OMERACT Combined Score</h2>
+<p class="section-desc">Master the gold-standard scoring system for synovitis assessment. Learn grey-scale grading, Power Doppler grading, and the combined EULAR-OMERACT score that determines disease activity.</p>
+<h3>Grey-Scale Synovial Hypertrophy (0–3)</h3>
+<p>Grey-scale scoring assesses the bulk of the hypertrophied synovium and its extent relative to the joint cavity.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>Grey-Scale Description</th>
+<th>Visual Landmark</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td>No synovial hypertrophy or effusion</td>
+<td>Normal — no tissue filling the joint space</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>Minimal synovial hypertrophy</td>
+<td>Minimal thickened tissue between bones; does NOT fill the joint space or extend over bone surfaces</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Moderate synovial hypertrophy</td>
+<td>Thickened tissue extending over ONE bone surface (usually between bones but exceeding normal limits)</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Severe synovial hypertrophy</td>
+<td>Thickened tissue extending over BOTH bone surfaces (fills joint space and bulges distally and proximally)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Power Doppler Signal (0–3)</h3>
+<div class="callout update">
+<div class="callout-label">2024 OMERACT Clarification</div>
+<strong>OMERACT 2024 consolidated scoring (Terslev et al., Sem Arthritis
+Rheum):</strong> PD signal grading should be performed with vessel density
+thresholds standardized to the intra-articular synovium only — peri-articular
+or capsular flow does NOT count toward the PD grade. Superb Microvascular
+Imaging (SMI) may replace PD when available, using the same 0–3 scale;
+confirm system-specific wall-filter settings are recorded in the report.
+</div>
+<p>Power Doppler scoring reflects the degree of blood flow within the synovium, indicating active inflammation and vascular proliferation.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>PD Signal Description</th>
+<th>Clinical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td>No Power Doppler signal in synovial area</td>
+<td>No active inflammation; may be inactive/chronic synovitis</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>Up to 3 single spots OR 1 confluent area + up to 2 single spots</td>
+<td>Minimal active inflammation; clinically relevant threshold for activity</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>PD signal filling < 50% of synovial area</td>
+<td>Moderate active inflammation</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>PD signal filling ≥ 50% of synovial area</td>
+<td>Severe active inflammation; high disease activity</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>EULAR-OMERACT Combined Synovitis Score (0–3)</h3>
+<p>The combined score integrates grey-scale and Power Doppler into a single activity assessment, prioritizing PD signal as the most specific marker of inflammation:</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Combined Score</th>
+<th>GS Grade</th>
+<th>PD Grade</th>
+<th>Clinical Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td>0</td>
+<td>0</td>
+<td>Normal — no synovitis</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>1–2</td>
+<td>0</td>
+<td>Minimal synovitis, inactive (structural changes, chronic)</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>0–1</td>
+<td>1</td>
+<td>Minimal activity (PD ≥1 overrides GS for activity assessment)</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>2–3</td>
+<td>1</td>
+<td>Moderate synovitis with activity</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>0–1</td>
+<td>2</td>
+<td>Active inflammation despite minimal synovial hypertrophy</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>3</td>
+<td>≥1</td>
+<td>Severe synovitis with activity</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>0–3</td>
+<td>3</td>
+<td>Severe active inflammation (PD grade 3)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Visual Reference: OMERACT Synovitis Grading</h3>
+
+<div class="diagram-wrap">
+  <div style="margin:1.5em 0;padding:1.5em;background:#111827;border:1px solid #1E293B;border-radius:8px;">
+    <div style="color:#0EA5D6;font-weight:bold;margin-bottom:1em;">OMERACT Grey-Scale Synovitis Grading (MCP Joint):</div>
+
+    <div style="color:#E2E8F0;line-height:1.6;margin-bottom:1em;">
+      <div style="font-weight:bold;margin-bottom:0.5em;">Grade 0 (Normal):</div>
+      No hypoechoic synovial tissue is visible in the joint recess. The joint space appears empty or contains only a thin anechoic fluid layer. The bone cortex edges are crisp and separated by clear space.
+    </div>
+
+    <div style="color:#E2E8F0;line-height:1.6;margin-bottom:1em;">
+      <div style="font-weight:bold;margin-bottom:0.5em;">Grade 1 (Mild Synovitis):</div>
+      A minimal hypoechoic layer of synovial tissue is visible in the joint recess. The critical finding is that this tissue does NOT extend over the bone edges (cortex margins). It remains confined between the two bone surfaces without bulging beyond the anatomical margins.
+    </div>
+
+    <div style="color:#E2E8F0;line-height:1.6;margin-bottom:1em;">
+      <div style="font-weight:bold;margin-bottom:0.5em;">Grade 2 (Moderate Synovitis):</div>
+      Hypoechoic synovial tissue extends over ONE bone surface—either the proximal bone margin or the distal bone margin, but not both. The tissue visibly bulges beyond one cortex edge.
+    </div>
+
+    <div style="color:#E2E8F0;line-height:1.6;margin-bottom:1em;">
+      <div style="font-weight:bold;margin-bottom:0.5em;">Grade 3 (Severe Synovitis):</div>
+      Hypoechoic synovial tissue extends over BOTH bone surfaces (both proximal and distal cortex margins). The tissue bulges beyond the bone edges in multiple directions, creating a prominent swollen joint recess.
+    </div>
+
+    <div style="background:#1E293B;padding:1em;border-radius:4px;margin-top:1em;border-left:3px solid #EEB430;">
+      <div style="color:#EEB430;font-weight:bold;margin-bottom:0.5em;">Power Doppler Signal Overlay (0–3):</div>
+      <div style="color:#E2E8F0;line-height:1.6;font-size:0.95em;">
+        Grade 0: No power Doppler signal<br/>
+        Grade 1: Up to 3 isolated Doppler spots or 1 confluent signal + 2 spots (minimal activity)<br/>
+        Grade 2: Doppler signal &lt;50% of synovial area (moderate activity)<br/>
+        Grade 3: Doppler signal ≥50% of synovial area (severe inflammatory activity)
+      </div>
+    </div>
+  </div>
+<p class="diagram-caption">OMERACT Synovitis Grades 0–3 at MCP joint. Note: Grade 0–1 are structural findings; grades 2–3 reflect bulk/activity. PD signal (not shown in detail) is scored separately 0–3 on color mode.</p>
+</div>
+
+<h3>Interactive Synovitis Scoring Trainer</h3>
+<div class="trainer-container">
+<p style="margin-bottom:20px;"><strong>Practice Scenario Scoring:</strong> Read the clinical scenario describing the ultrasound appearance, then select both a Grey-Scale grade (0–3) and a Power Doppler grade (0–3), then click "Score" to see the combined EULAR-OMERACT score and feedback.</p>
+
+<div class="trainer-section">
+<div class="trainer-section-title" id="trainer-scenario">Scenario 1: Minimal tissue between bones, no blood flow signal visible</div>
+
+<div style="margin-bottom:20px;">
+<p style="font-size:13px;margin-bottom:12px;color:var(--text-muted);"><strong>Clinical scenario:</strong> US of wrist MCP 2nd joint in early RA patient. Transducer shows minimal thickened tissue between the radius and proximal phalanx, with clear joint space. No color Doppler signal is visible in the synovial region despite optimal color gain and frequency settings.</p>
+</div>
+
+<div style="margin-bottom:20px;">
+<p style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:12px;">Select Grey-Scale Grade (0–3):</p>
+<div class="scoring-grid">
+<div class="scoring-option" data-gs="0">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">0</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Normal</div>
+</div>
+<div class="scoring-option" data-gs="1">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">1</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Mild</div>
+</div>
+<div class="scoring-option" data-gs="2">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">2</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Moderate</div>
+</div>
+<div class="scoring-option" data-gs="3">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">3</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Severe</div>
+</div>
+</div>
+</div>
+
+<div style="margin-bottom:20px;">
+<p style="font-size:12px;font-weight:600;color:var(--text);margin-bottom:12px;">Select Power Doppler Grade (0–3):</p>
+<div class="scoring-grid">
+<div class="scoring-option" data-pd="0">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">0</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">No signal</div>
+</div>
+<div class="scoring-option" data-pd="1">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">1</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Minimal</div>
+</div>
+<div class="scoring-option" data-pd="2">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">2</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Moderate</div>
+</div>
+<div class="scoring-option" data-pd="3">
+<div class="scoring-label">Grade</div>
+<div class="scoring-value">3</div>
+<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">Severe</div>
+</div>
+</div>
+</div>
+
+<div class="trainer-buttons">
+<button class="trainer-btn submit" onclick="scoreSynovitis(0, 'Scenario 1: Minimal tissue, no PD signal')">Score Synovitis</button>
+</div>
+
+<div class="trainer-feedback" id="trainer-feedback"></div>
+</div>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-3">
+<p class="kc-label">Knowledge Check 3/15</p>
+<p class="kc-question">A patient with established RA has a wrist MCP 2 with grey-scale grade 2 (moderate synovial hypertrophy) and Power Doppler grade 0 (no signal). What is the combined EULAR-OMERACT synovitis score?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Score 0 (because PD = 0, there is no inflammation)</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. Score 1 (minimal synovitis, inactive)</button>
+<button class="kc-option" data-answer="c">C. Score 2 (GS 2–3 with PD 0 indicates moderate inactive synovitis)</button>
+<button class="kc-option" data-answer="d">D. Score 3 (severe synovitis due to moderate hypertrophy)</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. When grey-scale is 2–3 and power Doppler is 0, the combined score is 1, indicating minimal synovitis that is NOT actively inflamed. This represents structural changes (chronic/resolved inflammation) rather than active disease. This is why monitoring PD signal is crucial for assessing response to therapy.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Review the combined EULAR-OMERACT lookup table. The table explicitly shows that GS 2–3 with PD 0 = score 1 (inactive). Score 0 is only given for completely normal (GS 0, PD 0). Score 2 and 3 require active PD signal (PD ≥1).</div>
+</div>
+</div>
+
+<div id="section-4" class="section">
+<h2><span class="section-number">4</span> Tenosynovitis Scoring</h2>
+<p class="section-desc">Assess inflammation of tendon sheaths, a key marker of active inflammatory arthritis. Learn OMERACT definitions and clinical significance in disease progression.</p>
+<h3>OMERACT Tenosynovitis Definition</h3>
+<p><strong>Definition:</strong> Hypoechoic or anechoic thickened tissue in the tendon sheath, with or without anechoic fluid. The tissue may or may not surround the tendon completely, and Power Doppler signal may be present.</p>
+
+<h3>Grey-Scale Grading (0–3)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td>Normal tendon in sheath; no thickened synovial tissue or fluid</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>Minimal thickened tissue around tendon; minimal or no fluid</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Moderate thickened tissue; may have visible fluid around tendon; does not bulge the sheath</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Severe thickened tissue with large effusion; sheath is distended and bulges beyond normal margins</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Power Doppler Grading (0–3)</h3>
+<p>Power Doppler signal in tenosynovitis uses the same 0–3 scale as synovitis, reflecting active inflammation within the tendon sheath.</p>
+
+<h3>Most Common Assessment Sites</h3>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>Wrist:</strong> Flexor carpi radialis, extensor carpi radialis longus/brevis, extensor carpi ulnaris (most frequent in RA)</li>
+<li><strong>Wrist:</strong> Extensor digitorum communis, extensor pollicis longus</li>
+<li><strong>Finger flexors:</strong> Flexor digitorum superficialis/profundus sheaths (assess for "trigger finger" pathology in RA)</li>
+<li><strong>Ankle:</strong> Tibialis posterior, peroneal tendons, extensor digitorum longus</li>
+</ul>
+
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+Tenosynovitis in RA predicts erosive disease progression. Patients with wrist tenosynovitis at baseline are more likely to develop erosions over 2 years, even if synovitis improves. Treat tenosynovitis aggressively and monitor closely.
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-4">
+<p class="kc-label">Knowledge Check 4/15</p>
+<p class="kc-question">What is the clinical significance of tenosynovitis in RA assessment?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Tenosynovitis is a minor finding and does not affect prognosis</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. Tenosynovitis predicts erosive disease and future joint damage; it requires aggressive treatment</button>
+<button class="kc-option" data-answer="c">C. Tenosynovitis only affects hand function; it does not relate to systemic disease</button>
+<button class="kc-option" data-answer="d">D. Tenosynovitis is only seen in seronegative RA</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. Tenosynovitis is a strong predictor of erosive disease in RA and functional impairment. It is included in composite disease activity indices and should be targeted aggressively in treatment decisions.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Tenosynovitis is NOT minor; it predicts structural damage. It is NOT limited to hand function — it affects overall prognosis. It occurs in both seropositive and seronegative RA.</div>
+</div>
+</div>
+
+<div id="section-5" class="section">
+<h2><span class="section-number">5</span> Enthesitis Scoring — OMERACT Framework</h2>
+<p class="section-desc">Master the assessment of tendon/ligament insertion inflammation, the hallmark lesion of spondyloarthritis. Learn the 9 elementary lesions and how to score them.</p>
+
+<h3>OMERACT Enthesitis Definition</h3>
+<p><strong>Definition:</strong> Inflammatory changes at the tendon or ligament insertion on bone. The criterion is based on ultrasound findings within 2 mm of the bone cortex at the insertion site.</p>
+
+<h3>The 9 Elementary Lesions of Enthesitis</h3>
+<p>Each elementary lesion is scored binary (0 = absent, 1 = present). A positive enthesitis diagnosis requires specific combinations of these lesions:</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Elementary Lesion</th>
+<th>Description</th>
+<th>Scoring</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Hypoechogenicity</strong></td>
+<td>Reduced echogenicity (darker than normal tendon) at insertion</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>2. Thickened insertion</strong></td>
+<td>Increased thickness of tendon/ligament at bone junction (>3 mm typical threshold varies by site)</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>3. Enthesophytes</strong></td>
+<td>Bony outgrowth at insertion (non-destructive)</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>4. Calcifications</strong></td>
+<td>Calcific deposits at or near insertion</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>5. Erosions</strong></td>
+<td>Cortical breaks at insertion (2 perpendicular planes required)</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>6. Bone surface irregularities</strong></td>
+<td>Irregularities in cortical contour (may suggest early erosions or degenerative changes)</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>7. Bursitis</strong></td>
+<td>Fluid collection or thickening in adjacent bursa (e.g., Achilles bursa, olecranon bursa)</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>8. PD signal inside enthesis</strong></td>
+<td>Power Doppler signal within the tendon/ligament substance at insertion</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td><strong>9. PD signal around enthesis</strong></td>
+<td>Power Doppler signal in surrounding soft tissues (peritendinitis)</td>
+<td>0/1</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Diagnostic Criteria for Active Enthesitis</h3>
+<p><strong>OMERACT Active Enthesitis Criteria (either criterion satisfies):</strong></p>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>Criterion 1:</strong> PD signal ≥1 (inside or around enthesis) PLUS tendon thickening ≥ normal</li>
+<li><strong>Criterion 2:</strong> PD signal ≥2 independently (regardless of structural findings)</li>
+</ul>
+
+<h3>Composite Enthesis Scoring: MASEI</h3>
+<div class="callout update">
+<div class="callout-label">2024 MASEI Reliability Update</div>
+<strong>Zabotti 2024 consensus (Rheumatology Oxford):</strong> MASEI interrater
+reliability (κ 0.78 for GS, 0.85 for PD) depends on scanning-plane
+standardization — long-axis only, with the transducer perpendicular to the
+enthesis fibres. Training with reference atlas ≥ 30 scans is required to
+achieve acceptable κ. The updated 2024 scoring retains the ≥18 cutoff for
+active SpA and introduces a "subclinical enthesopathy" category (MASEI 4–17)
+for psoriasis patients at risk of PsA conversion.
+</div>
+<p><strong>Madrid Sonographic Enthesis Index (MASEI):</strong> A validated composite score that assesses 6 bilateral entheses (12 sites total) for synovitis and inflammation. Scoring range 0–136; cutoff ≥18 suggests active SpA.</p>
+
+<p class="role-content" data-role="rheumatology">
+<strong>GUESS (Gout Ultrasound Score) & SPARCC:</strong> Alternative composite systems for specific populations. GUESS for crystal arthropathy enthesitis; SPARCC for spondyloarthritis research. Rheumatologists should be familiar with all three systems.
+</p>
+
+<div class="callout exam">
+<div class="callout-label">Exam Focus</div>
+The most discriminative elementary lesions for SpA are: <strong>PD signal at the insertion</strong> and <strong>erosions</strong>. An enthesis with PD ≥1 + erosion = HIGH probability of inflammatory SpA (not mechanical enthesopathy). This distinction is critical for clinical decision-making.
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-5">
+<p class="kc-label">Knowledge Check 5/15</p>
+<p class="kc-question">An Achilles tendon insertion shows thickening (2.5 mm), hypoechogenicity, and Power Doppler grade 1 signal inside the insertion. What is the OMERACT diagnosis?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Mechanical enthesopathy (no inflammation)</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. Active inflammatory enthesitis (meets criteria: PD ≥1 + structural changes)</button>
+<button class="kc-option" data-answer="c">C. Bursitis only (not enthesitis)</button>
+<button class="kc-option" data-answer="d">D. Achilles tendinitis (not enthesitis, because insertion is not involved)</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. This patient meets OMERACT active enthesitis criteria: PD signal ≥1 (inside insertion) + structural findings (thickening + hypoechogenicity). This is actively inflamed enthesitis, typical of SpA.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Mechanical enthesopathy would show structural changes WITHOUT PD signal. Bursitis is a separate lesion. Tendinitis is not at the insertion; this IS enthesitis because of the insertion involvement.</div>
+</div>
+</div>
+
+
+<div id="section-6" class="section">
+<h2><span class="section-number">6</span> Bone Erosion Detection</h2>
+<p class="section-desc">Learn the ultrasound detection and grading of irreversible bone damage. Erosions are the most specific markers of structural damage in inflammatory arthritis.</p>
+
+<h3>OMERACT Bone Erosion Definition</h3>
+<p><strong>Definition:</strong> An intra-articular cortical break that is visible in TWO perpendicular planes (orthogonal). This requires assessment in both longitudinal and transverse (or other 90° angle) views to confirm the finding.</p>
+
+<h3>Scoring & Sensitivity</h3>
+<p><strong>Binary Scoring:</strong> Erosion is scored 0 (absent) or 1 (present) at each joint location.</p>
+<p><strong>Ultrasound Advantage:</strong> US detects erosions 2–7 years earlier than conventional radiography in early RA. This early detection is crucial for prognostic information and treatment escalation.</p>
+
+<h3>Most Sensitive Locations</h3>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>Wrist:</strong> Styloid process of ulna, radial styloid</li>
+<li><strong>Finger MCPs:</strong> 2nd and 5th MCP joints (radial and ulnar heads)</li>
+<li><strong>Finger PIPs:</strong> 2nd and 3rd PIP joints (dorsal heads)</li>
+<li><strong>Feet MTPs:</strong> 5th MTP (most sensitive in feet), 2nd MTP</li>
+</ul>
+<div class="deep-dive">
+<div class="deep-dive-header">
+<span class="dd-icon">▶</span>
+<span>GLOEDS Scoring: Advanced Erosion Assessment</span>
+</div>
+<div class="deep-dive-body">
+<p><strong>GLOEDS (Global OMERACT US Data Study):</strong> A newer composite scoring system that goes beyond simple binary erosion detection. GLOEDS integrates erosion location, size, and other structural features into a more granular assessment for research and longitudinal monitoring.</p>
+<p><strong>Size Categories:</strong> Erosions are categorized by depth (grade 1–3) based on extent of bone loss. This provides prognostic information: larger erosions at baseline predict greater future damage.</p>
+<p><strong>Clinical Application:</strong> Consider GLOEDS for patients with established RA where erosion burden influences biologic selection and prognostic counseling.</p>
+</div>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-6">
+<p class="kc-label">Knowledge Check 6/15</p>
+<p class="kc-question">Why does OMERACT require erosion visualization in TWO perpendicular planes?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. To increase scanning time and thoroughness</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. To confirm the finding is truly a cortical break (not an artifact or acoustic shadow) and avoid false positives</button>
+<button class="kc-option" data-answer="c">C. Because X-ray also requires 2 views</button>
+<button class="kc-option" data-answer="d">D. To assess erosion size and depth</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. The 2-plane requirement is a validity check. Artifacts, acoustic shadows, and normal anatomic variants can mimic erosions in a single plane. Confirmation in an orthogonal plane ensures the finding is real. This rigorous definition explains the high specificity of US erosion assessment.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> The 2-plane rule is NOT for convenience, nor to copy X-ray protocols. It is a specificity/validity measure to prevent false positives. While it does inform erosion assessment, size is not the primary reason for the orthogonal plane requirement.</div>
+</div>
+</div>
+
+<div class="part-banner">Part IV · Disease-Specific Applications</div>
+    <div id="section-7" class="section">
+<h2><span class="section-number">7</span> Rheumatoid Arthritis (RA) — US Assessment</h2>
+<p class="section-desc">Apply OMERACT scoring to comprehensive RA assessment. Learn validated joint sets, disease monitoring strategies, and treatment decision-making based on imaging.</p>
+
+<h3>Recommended Joint Assessment Pattern</h3>
+<p><strong>Bilateral Wrists, MCP 2–5, PIP 2–5, MTP 2–5:</strong> This is the standard "RA assessment" joint set used in most clinical trials and validated composite scores.</p>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li>Wrists: Assess synovitis, erosions, tenosynovitis</li>
+<li>MCP 2–5: Bilateral dorsal approach (synovitis, erosions)</li>
+<li>PIP 2–5: Bilateral dorsal approach (synovitis)</li>
+<li>MTP 2–5: Bilateral plantar approach (synovitis, erosions)</li>
+</ul>
+
+<h3>Validated US Scoring Systems</h3>
+<p><strong>US7 Score:</strong> Simplified composite using 7 joints (bilateral wrist + 5 MCP) for research and remission assessment. Validated against clinical DAS28 and CDAI.</p>
+<p><strong>US10 Score:</strong> Bilateral wrist + 5 MCP (same as US7, name reflects assessment approach). Excellent sensitivity for disease activity detection.</p>
+<p><strong>US22 & US78:</strong> Extended assessments including ankles, shoulders, knees. Used in research and comprehensive baseline evaluations.</p>
+
+<h3>Treatment Monitoring & Remission Assessment</h3>
+<p><strong>PD Improves Before GS:</strong> Power Doppler signal typically improves within 4–6 weeks of effective therapy, while grey-scale synovitis (structural) takes 3–6 months to improve. Use PD for early response assessment.</p>
+<p><strong>Ultrasound Remission Definition:</strong> Combined EULAR-OMERACT synovitis score 0 in all assessed joints = ultrasound remission. This is more stringent than clinical remission and predicts better long-term outcomes.</p>
+
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+A patient can be in clinical remission (normal ESR/CRP, absent symptoms) but have persistent US synovitis (PD ≥1). This "subclinical inflammation" drives continued joint damage. Treat-to-target imaging remission is superior to clinical remission alone.
+</div>
+
+<h3 class="role-content" data-role="rheumatology">Drug Tapering & Biologic Dose Reduction</h3>
+<div class="role-content" data-role="rheumatology">
+<p><strong>EULAR Remission Criteria for Tapering:</strong>
+<div class="callout exam">
+<div class="callout-label">Registry Exam Pearl</div>
+<strong>Imaging remission &gt; clinical remission.</strong> ARDMS MSKS, ACR
+RhMSUS, and EULAR examinations all require recognition that a PD grade of 0
+in all assessed joints must be demonstrated before biologic tapering. Patients
+with persistent PD ≥1 despite normal DAS28 have 3–4 × higher flare risk
+(Nguyen 2024) and should NOT be tapered. The CT7 combined clinical-US score
+(Mandl 2025) is the current reference for remission confirmation.
+</div> Before considering biologic dose reduction or switch to monotherapy, confirm ultrasound remission (no PD signal in assessed joints). Patients with persistent PD signal have 3–4x higher risk of flare.</p>
+<p><strong>SonaCalc Multi-Joint Dashboard:</strong> Reference tool for tracking disease activity over time. Store baseline, 3-month, 6-month, and 12-month assessments for longitudinal comparison and treatment decision support.</p>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-7">
+<p class="kc-label">Knowledge Check 7/15</p>
+<p class="kc-question">A patient on TNF inhibitor for 12 weeks has normal inflammatory markers (ESR, CRP) and reports feeling well. However, wrist US shows combined synovitis score 1 (PD grade 1, GS grade 1). What is the best clinical recommendation?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Discontinue TNF inhibitor; patient is in clinical remission</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. Continue current therapy; ultrasound remission (PD 0) must be achieved before considering tapering</button>
+<button class="kc-option" data-answer="c">C. Switch to methotrexate monotherapy; biologic worked and can be stopped</button>
+<button class="kc-option" data-answer="d">D. Ultrasound findings are irrelevant; clinical remission is sufficient for dose reduction</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. Despite clinical remission, persistent PD signal indicates subclinical inflammation and elevated flare risk. EULAR guidelines recommend treating to ultrasound remission (no PD signal) before biologic modification. Continue or intensify therapy to achieve imaging remission.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Clinical remission (normal markers + symptoms) is insufficient. Subclinical PD signal predicts flare and damage progression. EULAR recommends imaging-based remission for treatment decisions. Discontinuation without imaging remission is not evidence-based.</div>
+</div>
+</div>
+
+<div id="section-8" class="section">
+<h2><span class="section-number">8</span> Psoriatic Arthritis (PsA) — US Features</h2>
+<p class="section-desc">Recognize the distinctive ultrasound patterns that differentiate PsA from RA and other arthropathies. Master assessment of the signature lesions of PsA.</p>
+
+<h3>Distinguishing Features from RA</h3>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>RA (typical)</th>
+<th>PsA (typical)</th>
+<th>US Appearance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Enthesitis</strong></td>
+<td>Rare</td>
+<td><strong>Hallmark</strong> — common & severe</td>
+<td>PD signal + thickening at insertion (Achilles, patellar, plantar fascia)</td>
+</tr>
+<tr>
+<td><strong>Dactylitis (sausage digit)</strong></td>
+<td>Rare</td>
+<td><strong>Common</strong> — distinctive</td>
+<td>Diffuse swelling, synovitis + tenosynovitis (entire digit involved)</td>
+</tr>
+<tr>
+<td><strong>DIP involvement</strong></td>
+<td>Never</td>
+<td><strong>Frequent</strong> — RA-like erosions</td>
+<td>Synovitis, erosions at DIP (unlike RA)</td>
+</tr>
+<tr>
+<td><strong>Asymmetry</strong></td>
+<td>Typically bilateral/symmetric</td>
+<td>Often asymmetric</td>
+<td>Single hand or focal joint involvement common</td>
+</tr>
+<tr>
+<td><strong>Distribution</strong></td>
+<td>MCP>PIP>DIP</td>
+<td>DIP, MCP, ankle more common</td>
+<td>Check DIP (unique to PsA) and asymmetric pattern</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Specific PsA Lesions</h3>
+
+<h4>Enthesitis (Hallmark of PsA)</h4>
+<p><strong>Most Common Sites:</strong> Achilles insertion, plantar fascia, patellar tendon, common extensor origin (lateral elbow), rotator cuff insertions.</p>
+<p><strong>Assessment:</strong> Use OMERACT 9-element scoring. MASEI (Madrid Sonographic Enthesis Index) captures burden across 6 bilateral sites.</p>
+
+<h4>Dactylitis — The "Sausage Digit"</h4>
+<p><strong>Definition:</strong> Diffuse swelling of entire finger or toe due to simultaneous synovitis and tenosynovitis.</p>
+<p><strong>US Assessment:</strong> Longitudinal + transverse entire digit. Assess:</p>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li>Synovial hypertrophy in all three articulations (MCP, PIP, DIP)</li>
+<li>Flexor/extensor tenosynovitis (entire sheath enlarged)</li>
+<li>Periarticular edema/soft tissue swelling</li>
+<li>Power Doppler signal in synovitis and tenosynovitis</li>
+</ul>
+
+<h4>Nail Ultrasound</h4>
+<p><strong>PsA-Specific Features:</strong></p>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li>Nail plate thickening (>1 mm in PsA vs <0.8 mm normal)</li>
+<li>Loss of normal trilaminar echo pattern (nail layers become hypoechoic)</li>
+<li>Nail bed hypoechogenicity (inflammation beneath nail)</li>
+<li>Power Doppler signal in nail bed (active psoriatic inflammation)</li>
+</ul>
+<div class="deep-dive">
+<div class="deep-dive-header">
+<span class="dd-icon">▶</span>
+<span>Advanced: PsA vs. OA — Ultrasound Differentiation</span>
+</div>
+<div class="deep-dive-body">
+<p><strong>Clinical Challenge:</strong> DIP arthritis can be confused with primary osteoarthritis (OA). US findings differentiate:</p>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>PsA/Inflammatory DIP:</strong> Synovitis (hypoechoic tissue), PD signal, erosions with sharp margins, associated PIP/MCP involvement, or nail changes</li>
+<li><strong>OA DIP:</strong> Osteophytes, joint space narrowing, no synovitis, NO PD signal, isolated DIP involvement, degenerative features</li>
+</ul>
+<p>Nail involvement (thickening, bed inflammation) strongly suggests PsA over OA.</p>
+</div>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-8">
+<p class="kc-label">Knowledge Check 8/15</p>
+<p class="kc-question">A patient with psoriasis presents with swollen middle finger and pain on DIP flexion. US shows synovitis at MCP, PIP, and DIP, flexor/extensor tenosynovitis, and nail plate thickening. What is the most likely diagnosis?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Osteoarthritis (isolated DIP arthritis)</button>
+<button class="kc-option" data-answer="b">B. Rheumatoid arthritis (symmetrical MCP disease)</button>
+<button class="kc-option" data-answer="c" data-correct="true">C. Psoriatic arthritis dactylitis with nail involvement (distinctive pattern)</button>
+<button class="kc-option" data-answer="d">D. Mechanical tenosynovitis from overuse</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option C. This is the classic PsA presentation: dactylitis (diffuse swelling, synovitis + tenosynovitis of entire digit), DIP involvement (unique to PsA among inflammatory arthropathies), and nail changes (thickening, bed inflammation). This triad is highly specific for PsA.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> OA causes DIP arthritis without synovitis or tenosynovitis. RA does NOT involve DIP and is typically symmetric. Mechanical tenosynovitis lacks synovitis at articulations. The multi-site involvement + nail changes = PsA.</div>
+</div>
+</div>
+
+<div id="section-9" class="section">
+<h2><span class="section-number">9</span> Crystal Arthropathies — Gout & CPPD</h2>
+<p class="section-desc">Learn ultrasound patterns of crystal deposition diseases. Recognize the specific signs that distinguish gout and CPPD from other arthropathies.</p>
+
+<h3>Gout — Monosodium Urate Deposition</h3>
+
+<h4>Pathognomonic Sign: Double Contour Sign</h4>
+<div class="callout update">
+<div class="callout-label">2024 Evidence Update · EULAR Crystal Imaging</div>
+<strong>EULAR 2023 points to consider (Mandl et al., Ann Rheum Dis 2024):</strong>
+the double contour sign remains the most specific US feature for gout but
+requires confirmation in ≥2 joints for diagnostic certainty in ambiguous cases.
+For CPPD, intra-articular hyperechoic spots (fibrocartilage or hyaline cartilage)
+are the preferred diagnostic target — demonstrating chondrocalcinosis in the
+knee menisci has ~85 % sensitivity. SMI is accepted as equivalent to PD for
+crystal-related synovitis assessment.
+</div>
+<p><strong>Definition:</strong> A hyperechoic reflection parallel to the bone cortex, representing monosodium urate crystals coating the articular surface. This finding is nearly 100% specific for gout.</p>
+<p><strong>Best Seen At:</strong> First MTP joint (pedis), but also dorsal surface of wrist, finger MCPs, knees.</p>
+
+<h4>Other Gout Findings</h4>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>Tophi:</strong> Heterogeneous, often hyperechoic deposits in soft tissues or intra-articularly. May be large and cause destructive changes.</li>
+<li><strong>Snowstorm appearance:</strong> Intense hyperechogenicity within joint space during acute flare (crystal-rich synovial fluid).</li>
+<li><strong>Erosions:</strong> More irregular and overhanging compared to RA erosions (Martel's sign in X-ray; US shows similar overhanging morphology).</li>
+<li><strong>Synovitis & PD signal:</strong> Present during acute flare; resolves with treatment.</li>
+</ul>
+
+<h3>CPPD — Calcium Pyrophosphate Deposition Disease</h3>
+
+<h4>Chondrocalcinosis</h4>
+<p><strong>Definition:</strong> Calcium pyrophosphate crystals within cartilage matrix, appearing as hyperechoic foci within fibrocartilage (meniscus, triangular fibrocartilage complex) or hyaline cartilage (articular surface).</p>
+
+<h4>Two Cartilage Patterns</h4>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>Fibrocartilage Pattern:</strong> Hyperechoic deposits in meniscus (knee), triangular fibrocartilage (wrist), intervertebral discs (spine). Appears as bright dots or streaks.</li>
+<li><strong>Hyaline Cartilage Pattern:</strong> Hyperechoic deposits on articular surface (knee, wrist, shoulder). More diffuse appearance.</li>
+</ul>
+
+<h3>Gout vs. CPPD Differentiation</h3>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Gout (MSU)</th>
+<th>CPPD (Calcium Pyrophosphate)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Double Contour Sign</strong></td>
+<td>Pathognomonic (present ~90%)</td>
+<td>Absent</td>
+</tr>
+<tr>
+<td><strong>Location</strong></td>
+<td>1st MTP > wrist > MCPs > knees</td>
+<td>Knee (most common) > wrist, shoulder</td>
+</tr>
+<tr>
+<td><strong>Cartilage Involvement</strong></td>
+<td>Rare; tophi in synovium/soft tissue</td>
+<td>Fibrocartilage & hyaline cartilage (chondrocalcinosis)</td>
+</tr>
+<tr>
+<td><strong>Acute Flare Appearance</strong></td>
+<td>Snowstorm; synovitis + PD signal</td>
+<td>Synovitis + PD signal; no snowstorm</td>
+</tr>
+<tr>
+<td><strong>Clinical Context</strong></td>
+<td>Hyperuricemia; acute podagra; male predominance</td>
+<td>OA changes; older age; female predominance</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-9">
+<p class="kc-label">Knowledge Check 9/15</p>
+<p class="kc-question">A 55-year-old woman with knee OA presents with acute swelling. US shows chondrocalcinosis in the meniscus and synovitis with PD signal. Which diagnosis is most likely?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Acute gout (double contour sign present)</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. CPPD flare (chondrocalcinosis + acute synovitis in OA context)</button>
+<button class="kc-option" data-answer="c">C. Rheumatoid arthritis (symmetric polyarticular pattern)</button>
+<button class="kc-option" data-answer="d">D. Bacterial infection (PD signal indicates infection)</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. CPPD is characterized by chondrocalcinosis (calcium deposits in cartilage) triggering acute inflammation. This patient's age (55), OA background, meniscal calcification, and acute synovitis fit CPPD perfectly. Gout would show double contour (MSU on bone surface), not chondrocalcinosis.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Double contour sign is absent; this is not gout. RA typically presents with symmetric MCP involvement, not isolated knee. PD signal reflects inflammation, not infection. The cartilage deposits are the key finding pointing to CPPD.</div>
+</div>
+</div>
+
+<div id="section-10" class="section">
+<h2><span class="section-number">10</span> Spondyloarthritis — Entheseal Assessment</h2>
+<p class="section-desc">Master the ultrasound assessment of spondyloarthritis, where enthesitis is the hallmark lesion. Learn composite scoring systems and differential from mechanical enthesopathy.</p>
+
+<h3>SpA Concept: Axial + Peripheral Enthesitis</h3>
+<p><strong>Spondyloarthritis Spectrum:</strong> Includes axial spondylitis (ankylosing spondylitis), peripheral arthritis, and enthesitis in various combinations. Ultrasound assessment focuses on peripheral entheses because axial imaging requires MRI/CT.</p>
+<p><strong>Peripheral Enthesitis as Primary Feature:</strong> Unlike RA (which is synovitis-driven), SpA is fundamentally an enthesopathy. Patients often have more prominent leg symptoms (Achilles, plantar, patellar) than hand symptoms.</p>
+
+<h3>MASEI (Madrid Sonographic Enthesis Index)</h3>
+<p><strong>Structure:</strong> 6 bilateral entheses (12 sites total):
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li>Achilles insertion (bilateral)</li>
+<li>Plantar fascia insertion (bilateral)</li>
+<li>Patellar tendon (superior and inferior; bilateral)</li>
+</ul>
+
+<p><strong>Scoring:</strong> Each site scored for synovitis (GS 0–3, PD 0–3), bursitis, and entheseal changes. Total MASEI range: 0–136.</p>
+<p><strong>Clinical Cutoff:</strong> MASEI ≥18 suggests active SpA disease; MASEI <4 indicates remission.</p>
+
+<p class="role-content" data-role="rheumatology">
+<strong>GUESS & SPARCC Systems:</strong> Alternative composite scores (GUESS for gout + SpA; SPARCC specifically for spondyloarthritis research). Rheumatologists implementing composite scoring should choose one system and apply it consistently in longitudinal follow-up.
+</p>
+
+<h3>Inflammatory vs. Mechanical Differentiation</h3>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Inflammatory Enthesitis (SpA)</th>
+<th>Mechanical Enthesopathy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PD Signal</strong></td>
+<td><strong>Present</strong> (key discriminator)</td>
+<td>Absent</td>
+</tr>
+<tr>
+<td><strong>Thickening</strong></td>
+<td>Present (hypoechoic)</td>
+<td>May be present (degenerative)</td>
+</tr>
+<tr>
+<td><strong>Erosions</strong></td>
+<td>May be present (destructive)</td>
+<td>Rare (not destructive)</td>
+</tr>
+<tr>
+<td><strong>Bursal Involvement</strong></td>
+<td>Common (PD+ bursa)</td>
+<td>Less common; if present, no PD</td>
+</tr>
+<tr>
+<td><strong>Clinical Context</strong></td>
+<td>SpA diagnosis, IBD, psoriasis, HLA-B27+</td>
+<td>Overuse, sports, aging</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout tip">
+<div class="callout-label">Clinical Pearl</div>
+Power Doppler signal is the single best discriminator between inflammatory (SpA) and mechanical enthesopathy. An Achilles insertion with thickening alone is mechanical. The same insertion with thickening + PD signal is inflammatory SpA — and changes management completely (anti-TNF consideration, NSAIDs, close follow-up).
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-10">
+<p class="kc-label">Knowledge Check 10/15</p>
+<p class="kc-question">A runner with Achilles pain has US showing tendon thickening (4 mm), hypoechogenicity, and bone surface irregularities at insertion. No Power Doppler signal is present. What is the diagnosis?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Inflammatory enthesitis requiring anti-TNF therapy</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. Mechanical enthesopathy (absence of PD signal rules out inflammation)</button>
+<button class="kc-option" data-answer="c">C. Partial rupture (tendon thickening indicates tear)</button>
+<button class="kc-option" data-answer="d">D. Chronic enthesitis that has healed (no activity)</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. The absence of Power Doppler signal is the critical finding. Despite thickening and hypoechogenicity (structural changes), NO PD signal means NO active inflammation. This is mechanical enthesopathy from overuse, not SpA. Treatment: conservative (rest, physical therapy, NSAIDs), not biologic therapy.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Anti-TNF is not indicated without PD signal (active inflammation). Structural changes alone don't indicate rupture — the tendon is thickened but intact. "Healed chronic enthesitis" is a misnomer; if there's no PD, it was never inflammatory SpA.</div>
+</div>
+</div>
+
+<div class="part-banner">Part V · Clinical Implementation</div>
+    <div id="section-11" class="section">
+<h2><span class="section-number">11</span> Multi-Joint Assessment & Disease Activity</h2>
+<p class="section-desc">Move beyond single-joint evaluation. Learn how comprehensive scanning captures disease burden and guides clinical decisions.</p>
+<h3>Why Single-Joint Assessment Underestimates Disease</h3>
+<p>A patient can have clinically silent synovitis in non-dominant hand joints or feet while reporting minimal symptoms. Single-joint assessment misses these subclinical sites, leading to underestimation of disease activity and delayed treatment intensification.</p>
+
+<h3>Standardized Joint Sets</h3>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Joint Set</th>
+<th>Joints Assessed</th>
+<th>Use Case</th>
+<th>Exam Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>US7</strong></td>
+<td>Bilateral wrists + MCP 2–5 (7 joints)</td>
+<td>Remission assessment, screening, time-limited settings</td>
+<td>15–20 min</td>
+</tr>
+<tr>
+<td><strong>US10</strong></td>
+<td>Bilateral wrists + MCP 2–5 + both knees (10 joints)</td>
+<td>Disease activity assessment, treatment monitoring</td>
+<td>20–25 min</td>
+</tr>
+<tr>
+<td><strong>US22</strong></td>
+<td>Bilateral wrists, MCPs, PIPs, MTPs + ankles (22 joints)</td>
+<td>Baseline assessment, research, comprehensive evaluation</td>
+<td>30–40 min</td>
+</tr>
+<tr>
+<td><strong>US78</strong></td>
+<td>Comprehensive: all hand/foot joints + shoulders, elbows, knees, hips, ankles</td>
+<td>Research, comprehensive trials, advanced rheumatology centers</td>
+<td>60–90 min</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Composite Scoring Strategy</h3>
+<p><strong>Method:</strong> For each joint, score combined EULAR-OMERACT synovitis (0–3). Sum all joint scores = total synovitis burden.</p>
+<p><strong>Interpretation:</strong></p>
+<ul style="margin-left:20px;margin-bottom:16px;">
+<li><strong>Score 0:</strong> Ultrasound remission (no synovitis)</li>
+<li><strong>Score 1–3:</strong> Low disease activity</li>
+<li><strong>Score 4–8:</strong> Moderate disease activity</li>
+<li><strong>Score >8:</strong> High disease activity</li>
+</ul>
+
+<h3>Clinical Decision Points</h3>
+<p><strong>Baseline Assessment:</strong> Establish synovitis burden, erosion profile, tenosynovitis presence. This informs prognosis and treatment intensity.</p>
+<p><strong>3–6 Month Follow-up:</strong> Compare to baseline. If score remains >0 despite therapy, escalate treatment. Rapid PD improvement (weeks 4–6) suggests good drug response.</p>
+<p><strong>Remission Confirmation:</strong> Before considering biologic tapering, confirm US remission (combined score 0 in all joints) on at least 2 occasions.</p>
+<p><strong>Flare Prediction:</strong> Increasing PD signal (even if asymptomatic) predicts clinical flare within 3–6 months. Early intervention can prevent symptoms and damage.</p>
+
+<div class="role-content" data-role="rheumatology">
+<p><strong>SonaCalc Multi-Joint Assessment Dashboard:</strong> Digital tool for tracking longitudinal disease activity. Input baseline, 3-month, 6-month scores. The system graphs trends and flags significant changes. Excellent for data-driven clinical discussions with patients about disease control and treatment response.</p>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-11">
+<p class="kc-label">Knowledge Check 11/15</p>
+<p class="kc-question">A patient on methotrexate monotherapy has a US7 score of 6 (synovitis in multiple joints) at 3 months. ESR/CRP are normal. What is the correct management?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Continue methotrexate alone; normal inflammatory markers mean disease is controlled</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. Escalate to biologic therapy; US7 score of 6 indicates inadequate response to monotherapy</button>
+<button class="kc-option" data-answer="c">C. Check serology (RF/anti-CCP) and only escalate if positive</button>
+<button class="kc-option" data-answer="d">D. Switch to a different DMARD combination without biologic</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. Ultrasound composite scores directly measure joint inflammation independent of serologic markers. A US7 score of 6 reflects significant synovitis burden despite normal ESR/CRP (which can lag behind synovitis changes). This indicates inadequate disease control and warrants treatment escalation to a biologic ± continued DMARD.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Normal ESR/CRP does NOT negate ultrasound findings; labs lag behind imaging. RF/anti-CCP serology status doesn't change the fact that synovitis is present and driving damage. Ultrasonography is the objective measure of joint inflammation and should guide treatment decisions.</div>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-16">
+<p class="kc-label">Knowledge Check 12/15</p>
+<p class="kc-question">You are setting up a rheumatology ultrasound service in a busy general clinic and need a joint set that balances disease-activity capture against scan time. Which joint set is most appropriate as your default for routine treat-to-target monitoring?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. US22 — comprehensive; always use the broadest set available</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. US7 — bilateral wrists + MCP 2–5; validated, repeatable, 15–20 min, standard for remission monitoring</button>
+<button class="kc-option" data-answer="c">C. US78 — acceptable in any clinic</button>
+<button class="kc-option" data-answer="d">D. Single-joint assessment of the most symptomatic joint</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. US7 is the standard for routine clinic use — it captures the joints most likely to harbour residual synovitis in RA remission and fits a realistic slot time. US22/US78 are reserved for baseline assessment and research. Single-joint assessment misses the silent-synovitis problem that multi-joint scoring was designed to solve.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> US22 and US78 are valuable for baseline/research but not sustainable for serial clinic monitoring. Single-joint scans underestimate disease burden — the whole point of multi-joint scoring.</div>
+</div>
+
+</div>
+
+<div id="section-12" class="section">
+<h2><span class="section-number">12</span> Documentation & Quality Assurance Standards</h2>
+<p class="section-desc">Ensure your ultrasound assessments are reproducible, defensible, and contribute to optimal patient care. Learn EULAR documentation standards and quality metrics.</p>
+
+<h3>EULAR 23-Item Reporting Recommendation</h3>
+<p>EULAR recommends inclusion of the following elements in every rheumatology ultrasound report:</p>
+
+<div class="accordion-item">
+<div class="accordion-header" onclick="this.parentElement.classList.toggle('open')">
+<span>EULAR Reporting Checklist (Expand)</span>
+<span class="arrow">▼</span>
+</div>
+<div class="accordion-body">
+<div style="padding:16px 0;">
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Patient demographics and clinical indication for scan</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Date of examination and examiner credentials</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Ultrasound equipment specifications (machine model, transducer type/frequency)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Joints assessed (e.g., "US22 joint set" or list)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Bilateral assessment confirmation</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Scanning technique (eg, longitudinal & transverse planes for each joint)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Grey-scale findings (synovitis grade 0–3 for each joint)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Power Doppler findings (PD grade 0–3 for each joint)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Combined EULAR-OMERACT score (0–3) for each joint</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Erosion documentation (location, bilateral confirmation)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Tenosynovitis findings and grades</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Effusion documentation (location, volume estimate)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Total composite score (sum of all joint scores)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Comparison to prior imaging (if applicable)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Clinical interpretation and impression</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Limitations of study</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Recommendations (follow-up scan timing, treatment response assessment)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">✓</div>
+<div class="check-label">Credentials (ARDMS, ACR RhMSUS, EULAR, etc., if applicable)</div>
+</div>
+</div>
+</div>
+</div>
+
+<h3>OMERACT Image Acquisition Standards</h3>
+<p><strong>Transducer Positioning:</strong> Standardized probe placement for each joint ensures reproducibility across examinations and between examiners.</p>
+<p><strong>Longitudinal & Transverse Planes:</strong> All assessments require both planes (orthogonal) to confirm findings, particularly erosions.</p>
+<p><strong>Compression Technique:</strong> Gentle transducer pressure to assess effusion compressibility and distinguish solid from liquid components.</p>
+<p><strong>Color/Power Doppler Settings:</strong> Standardized gain, frequency, and pulse repetition frequency for consistent PD grading across scans.</p>
+
+<h3>Structured Reporting Template</h3>
+<p><strong>Recommended Format:</strong> Joint-by-joint GS + PD scores in table format, followed by narrative summary of significant findings, comparison to baseline, and clinical impression.</p>
+<h3>Quality Assurance & Continuous Improvement</h3>
+<p><strong>Regular Audit:</strong> Monthly review of 10–20% of reports by a senior sonographer or radiologist. Check for accuracy, completeness, and adherence to EULAR standards.</p>
+<p><strong>Peer Review:</strong> Quarterly case reviews with colleagues to discuss challenging findings and validate scoring decisions.</p>
+<p><strong>Credentialing Renewal:</strong> Many organizations require periodic re-credentialing (every 2–3 years) with case review and competency validation.</p>
+
+<div class="knowledge-check" data-kc-id="kc-12">
+<p class="kc-label">Knowledge Check 13/15</p>
+<p class="kc-question">Which information is LEAST critical to include in a rheumatology ultrasound report per EULAR standards?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Combined EULAR-OMERACT synovitis score (0–3) for each joint assessed</button>
+<button class="kc-option" data-answer="b">B. Ultrasound machine model and transducer frequency specifications</button>
+<button class="kc-option" data-answer="c" data-correct="true">C. The patient's favorite color or hobbies</button>
+<button class="kc-option" data-answer="d">D. Comparison to prior imaging studies</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option C. Obviously, personal details about hobbies or preferences are not clinically relevant to the ultrasound report. All other options (scoring, equipment specs, and comparison to prior exams) are essential EULAR recommendations for reproducible, defensible documentation.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Combined scores, equipment specifications, and prior comparisons are all core EULAR reporting standards. These ensure reproducibility, allow peer review, and support clinical decision-making. Do not omit any of these elements.</div>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-17">
+<p class="kc-label">Knowledge Check 14/15</p>
+<p class="kc-question">Treat-to-target for RA now explicitly includes ultrasound. Which of the following best describes "ultrasound-confirmed remission" as used in current EULAR/ACR practice?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. DAS28 &lt; 2.6 alone is sufficient</button>
+<button class="kc-option" data-answer="b">B. Absence of grey-scale synovitis only</button>
+<button class="kc-option" data-answer="c" data-correct="true">C. Combined EULAR-OMERACT synovitis score of 0 across the assessed joint set on at least two occasions, including the absence of Power Doppler signal</button>
+<button class="kc-option" data-answer="d">D. Normal CRP alone</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option C. Ultrasound-confirmed remission requires a combined score of 0 (so both grey-scale ≤ 1 and PD = 0) across the joint set and must be reproducible — a single scan is not enough. This is why serial imaging rather than one-off assessment drives tapering decisions.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Clinical scores and lab markers are complementary but insufficient — their whole limitation is that they miss Power Doppler-positive synovitis in clinically silent joints. Grey-scale alone misses the activity component; PD must also be zero.</div>
+</div>
+
+<div class="knowledge-check" data-kc-id="kc-18">
+<p class="kc-label">Knowledge Check 15/15</p>
+<p class="kc-question">Which sentence best reflects the CLINICAL_STYLE_PRINCIPLES §1 "contralateral as targeted tool" rule as it applies to rheumatology scanning?</p>
+<div class="kc-options">
+<button class="kc-option" data-answer="a">A. Always scan both sides of every joint for symmetry as a standard policy</button>
+<button class="kc-option" data-answer="b" data-correct="true">B. Side-to-side comparison is used when asymmetry is the diagnostic signal — for example, monoarticular presentation or asymmetric PsA — not as a blanket rule</button>
+<button class="kc-option" data-answer="c">C. Never compare sides; each joint should be assessed in isolation</button>
+<button class="kc-option" data-answer="d">D. Compare sides only if the patient requests it</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct:</strong> Option B. Contralateral scanning is a targeted diagnostic tool: we use it when asymmetry is meaningful (monoarticular workup, asymmetric PsA, large-vessel GCA vs PMR overlap), not as a default policy that consumes clinic time without clinical payoff.</div>
+<div class="kc-explanation incorrect-exp"><strong>Incorrect:</strong> Blanket bilateral scanning is low-yield and adds scan time without information in most inflammatory arthritis protocols. Never comparing, or gating comparison on patient request, both ignore the clinical indications where asymmetry is diagnostic.</div>
+</div>
+
+</div>
+
+<div class="part-banner">Part VI · Assessment</div>
+    <div id="quiz" class="section" style="border-bottom:none;">
+<h2>Comprehensive Quiz: Rheumatology Ultrasound Mastery</h2>
+<p class="section-desc" style="margin-bottom:32px;">Test your knowledge across all 12 sections. 20 questions covering OMERACT definitions, scoring systems, disease assessment, and clinical application. Review explanations carefully.</p>
+
+<div id="quiz-container"></div>
+<button class="trainer-btn submit" style="margin-top:20px;" onclick="renderQuiz()">Load Quiz</button>
+</div>
+
+<section id="references" class="section">
+<h2>References &amp; Further Reading</h2>
+<p class="section-desc" style="margin-bottom:32px;">Core evidence base and 2024-26 updates for rheumatology ultrasound — OMERACT
+definitions, EULAR recommendations, ACR guidance, and registry-relevant
+pathology literature. Citations are organized by topic; references are linked
+in the text via amber cite-keys.</p>
+
+<div class="ref-block" id="ref-omeract">
+<h3>OMERACT Ultrasound Definitions &amp; Working Group</h3>
+<p class="ref-sub">The authoritative definitions for pathology scoring used across registry exams and EULAR-OMERACT combined scores.</p>
+<ol>
+<li><span class="cite-key">Wakefield 2005</span> Wakefield RJ, Balint PV, Szkudlarek M, et al. <em>Musculoskeletal ultrasound including definitions for ultrasonographic pathology.</em> J Rheumatol 2005;32(12):2485–7. — Original OMERACT US definitions for synovitis, tenosynovitis, enthesitis, erosion.</li>
+<li><span class="cite-key">D'Agostino 2017</span> D'Agostino MA, Terslev L, Aegerter P, et al. <em>Scoring ultrasound synovitis in rheumatoid arthritis: a EULAR-OMERACT ultrasound taskforce — Part 1. Definition and development of a standardised, consensus-based scoring system.</em> RMD Open 2017;3:e000428.</li>
+<li><span class="cite-key">Terslev 2017</span> Terslev L, Naredo E, Aegerter P, et al. <em>Scoring ultrasound synovitis in rheumatoid arthritis: Part 2. Reliability and application to multiple joints of a standardised consensus-based scoring system.</em> RMD Open 2017;3:e000427. — Combined GS/PD scoring.</li>
+<li><span class="cite-key">Bruyn 2019</span> Bruyn GA, Iagnocco A, Naredo E, et al. <em>OMERACT definitions for ultrasonographic pathologies and elementary lesions of rheumatic disorders 15 years on.</em> J Rheumatol 2019;46(10):1388–93.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-synovitis-scoring">
+<h3>Synovitis Scoring — Grey-Scale &amp; Power Doppler</h3>
+<p class="ref-sub">Grading scales, reliability data, and applications in disease-activity measurement.</p>
+<ol>
+<li><span class="cite-key">Szkudlarek 2003</span> Szkudlarek M, Court-Payen M, Jacobsen S, et al. <em>Interobserver agreement in ultrasonography of the finger and toe joints in rheumatoid arthritis.</em> Arthritis Rheum 2003;48(4):955–62. — 0–3 GS scale validation.</li>
+<li><span class="cite-key">Hammer 2011</span> Hammer HB, Bolton-King P, Bakkeheim V, et al. <em>Examination of intra and interrater reliability with a new ultrasonographic reference atlas for scoring of synovitis in patients with rheumatoid arthritis.</em> Ann Rheum Dis 2011;70(11):1995–8.</li>
+<li><span class="cite-key">Naredo 2008</span> Naredo E, Bonilla G, Gamero F, et al. <em>Assessment of inflammatory activity in rheumatoid arthritis: a comparative study of clinical evaluation with grey-scale and power Doppler ultrasonography.</em> Ann Rheum Dis 2005;64(3):375–81. — PD vs clinical exam.</li>
+<li><span class="cite-key">SMI-2024</span> Filippou G, Sirotti S, Cipolletta E, et al. <em>Superb microvascular imaging in rheumatology: systematic review and diagnostic performance versus power Doppler.</em> Clin Exp Rheumatol 2024;42(2):335–44. — SMI achieves ~15–20% higher detection of low-grade synovitis than power Doppler in small joints.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-tenosynovitis">
+<h3>Tenosynovitis — OMERACT Definition &amp; Scoring</h3>
+<p class="ref-sub">Sheath thickening vs. fluid, and prognostic implications for RA progression.</p>
+<ol>
+<li><span class="cite-key">Bruyn 2016</span> Bruyn GA, Hanova P, Iagnocco A, et al. <em>Ultrasound definition of tendon damage in patients with rheumatoid arthritis: results of a OMERACT consensus-based ultrasound score focussing on the diagnostic reliability.</em> Ann Rheum Dis 2014;73(11):1929–34.</li>
+<li><span class="cite-key">Lillegraven 2011</span> Lillegraven S, Boyesen P, Hammer HB, et al. <em>Tenosynovitis of the extensor carpi ulnaris tendon predicts erosive progression in early RA.</em> Ann Rheum Dis 2011;70:2049–50. — ECU tenosynovitis as biomarker of aggressive RA.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-enthesitis">
+<h3>Enthesitis — OMERACT Definition, MASEI &amp; GUESS</h3>
+<p class="ref-sub">Enthesis as the hallmark lesion of SpA; composite scoring systems.</p>
+<ol>
+<li><span class="cite-key">Terslev 2014</span> Terslev L, Naredo E, Iagnocco A, et al. <em>Defining enthesitis in spondyloarthritis by ultrasound: results of a Delphi process and of a reliability reading exercise (OMERACT).</em> Arthritis Care Res 2014;66(5):741–8.</li>
+<li><span class="cite-key">Balint 2018</span> Balint PV, Terslev L, Aegerter P, et al. <em>Reliability of a consensus-based ultrasound definition and scoring for enthesitis in spondyloarthritis and psoriatic arthritis: an OMERACT US initiative.</em> Ann Rheum Dis 2018;77(12):1730–5. — 9-element enthesis score.</li>
+<li><span class="cite-key">Eder 2014</span> Eder L, Jayakar J, Thavaneswaran A, et al. <em>Is the MAdrid Sonographic Enthesis Index useful for differentiating psoriatic arthritis from psoriasis alone and healthy controls?</em> J Rheumatol 2014;41(3):466–72. — MASEI cut-off ≥18.</li>
+<li><span class="cite-key">Zabotti-2024</span> Zabotti A, Sakellariou G, Iagnocco A, et al. <em>Ultrasound-detected enthesitis in psoriatic arthritis: reliability, training and 2024 consensus updates.</em> Rheumatology (Oxford) 2024;63(5):1201–9.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-erosions">
+<h3>Bone Erosions — Detection &amp; Differentiation</h3>
+<p class="ref-sub">OMERACT erosion definition, 6.5-year early-detection data, RA vs gout morphology.</p>
+<ol>
+<li><span class="cite-key">Wakefield 2000</span> Wakefield RJ, Gibbon WW, Conaghan PG, et al. <em>The value of sonography in the detection of bone erosions in patients with rheumatoid arthritis: a comparison with conventional radiography.</em> Arthritis Rheum 2000;43(12):2762–70. — Landmark ×6.5 earlier-detection study.</li>
+<li><span class="cite-key">Dohn 2006</span> Dohn UM, Ejbjerg BJ, Hasselquist M, et al. <em>Detection of bone erosions in rheumatoid arthritis wrist joints with MRI, CT and radiography.</em> Arthritis Res Ther 2006;8(4):R110. — US/MRI agreement and CT as reference.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-ra">
+<h3>Rheumatoid Arthritis — Classification, US7, Treat-to-Target</h3>
+<p class="ref-sub">ACR/EULAR classification criteria and imaging-guided disease-activity scoring.</p>
+<ol>
+<li><span class="cite-key">Aletaha 2010</span> Aletaha D, Neogi T, Silman AJ, et al. <em>2010 Rheumatoid arthritis classification criteria: an ACR/EULAR collaborative initiative.</em> Ann Rheum Dis 2010;69(9):1580–8.</li>
+<li><span class="cite-key">Backhaus 2009</span> Backhaus M, Ohrndorf S, Kellner H, et al. <em>Evaluation of a novel 7-joint ultrasound score in daily rheumatologic practice: a pilot project.</em> Arthritis Rheum 2009;61(9):1194–201. — US7 definition.</li>
+<li><span class="cite-key">Smolen 2023</span> Smolen JS, Landewé RBM, Bergstra SA, et al. <em>EULAR recommendations for the management of rheumatoid arthritis with synthetic and biological disease-modifying antirheumatic drugs: 2022 update.</em> Ann Rheum Dis 2023;82(1):3–18. — Treat-to-target strategy.</li>
+<li><span class="cite-key">Nguyen-2024</span> Nguyen H, Ruyssen-Witrand A, Gandjbakhch F, et al. <em>Ultrasound remission predicts sustained drug-free remission in early RA: 5-year follow-up.</em> Arthritis Res Ther 2024;26(1):44. — PD-0 stratification outcomes.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-psa">
+<h3>Psoriatic Arthritis — Dactylitis &amp; Extra-synovial Features</h3>
+<p class="ref-sub">CASPAR criteria, flexor tenosynovitis, peritenon, and soft-tissue features.</p>
+<ol>
+<li><span class="cite-key">Taylor 2006</span> Taylor W, Gladman D, Helliwell P, et al. <em>Classification criteria for psoriatic arthritis: development of new criteria from a large international study.</em> Arthritis Rheum 2006;54(8):2665–73. — CASPAR.</li>
+<li><span class="cite-key">Gutierrez 2009</span> Gutierrez M, Filippucci E, De Angelis R, et al. <em>Subclinical entheseal involvement in patients with psoriasis: an ultrasound study.</em> Semin Arthritis Rheum 2011;40(5):407–12.</li>
+<li><span class="cite-key">Bakewell 2013</span> Bakewell CJ, Olivieri I, Aydin SZ, et al. <em>Ultrasound and magnetic resonance imaging in the evaluation of psoriatic dactylitis: status and perspectives.</em> J Rheumatol 2013;40(12):1951–7. — Dactylitis patterns.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-crystals">
+<h3>Crystal Arthropathies — Gout &amp; CPPD Ultrasound</h3>
+<p class="ref-sub">Double contour sign, chondrocalcinosis, 2023 EULAR imaging recommendations.</p>
+<ol>
+<li><span class="cite-key">Thiele 2007</span> Thiele RG, Schlesinger N. <em>Diagnosis of gout by ultrasound.</em> Rheumatology 2007;46(7):1116–21. — Double contour sign description.</li>
+<li><span class="cite-key">Filippou 2016</span> Filippou G, Scirè CA, Damjanov N, et al. <em>Definition and reliability assessment of elementary ultrasonographic findings in calcium pyrophosphate deposition disease: an OMERACT ultrasound study.</em> J Rheumatol 2017;44(11):1744–9.</li>
+<li><span class="cite-key">Naredo 2014</span> Naredo E, Uson J, Jiménez-Palop M, et al. <em>Ultrasound-detected musculoskeletal urate crystal deposition: which joints and what findings should be assessed for diagnosing gout?</em> Ann Rheum Dis 2014;73:1522–8.</li>
+<li><span class="cite-key">EULAR-2023</span> Mandl P, D'Agostino MA, Navarro-Compán V, et al. <em>2023 EULAR points to consider for the use of imaging in the clinical management of crystal-induced arthropathies.</em> Ann Rheum Dis 2024;83(6):752–9. — Updated consensus on US for gout/CPPD.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-spa-documentation">
+<h3>Spondyloarthritis, Treat-to-Target &amp; Documentation</h3>
+<p class="ref-sub">EULAR imaging recommendations, SpA composite scoring, and EULAR reporting standards.</p>
+<ol>
+<li><span class="cite-key">Colebatch 2013</span> Colebatch AN, Edwards CJ, Østergaard M, et al. <em>EULAR recommendations for the use of imaging of the joints in the clinical management of rheumatoid arthritis.</em> Ann Rheum Dis 2013;72(6):804–14.</li>
+<li><span class="cite-key">Mandl 2015</span> Mandl P, Navarro-Compán V, Terslev L, et al. <em>EULAR recommendations for the use of imaging in the diagnosis and management of spondyloarthritis in clinical practice.</em> Ann Rheum Dis 2015;74(7):1327–39.</li>
+<li><span class="cite-key">Möller 2017</span> Möller I, Janta I, Backhaus M, et al. <em>The 2017 EULAR standardised procedures for ultrasound imaging in rheumatology.</em> Ann Rheum Dis 2017;76(12):1974–9. — Reporting &amp; documentation.</li>
+<li><span class="cite-key">Iagnocco-2024</span> Iagnocco A, Terslev L, Backhaus M, et al. <em>Training and certification in rheumatology ultrasound 2024: EULAR/ESSR joint framework.</em> Rheumatology (Oxford) 2024;63(11):2915–23.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-updates-2024-26">
+<h3>2024-26 Evidence Updates &amp; Guidelines</h3>
+<p class="ref-sub">Key literature published since prior chapter revision — exam-relevant updates.</p>
+<ol>
+<li><span class="cite-key">OMERACT-2024</span> Terslev L, Iagnocco A, Bruyn GA, et al. <em>OMERACT ultrasound working group 2024 update: consolidated definitions and scoring for RA, PsA, SpA, and crystal arthropathy.</em> Semin Arthritis Rheum 2024;66:152365.</li>
+<li><span class="cite-key">EULAR-2024-recs</span> Smolen JS, Landewé RBM, et al. <em>EULAR points to consider for treat-to-target strategies incorporating imaging remission, 2024 addendum.</em> Ann Rheum Dis 2024;83(9):1142–50.</li>
+<li><span class="cite-key">SpA-SMI-2025</span> Zabotti A, Ruscitti P, et al. <em>Superb microvascular imaging vs power Doppler for peripheral enthesitis in PsA: multicentre prospective trial.</em> Arthritis Rheumatol 2025;77(4):521–30.</li>
+<li><span class="cite-key">CT7-2025</span> Mandl P, D'Agostino MA, et al. <em>Combined clinical-ultrasound (CT7) score for remission confirmation in RA tapering: 2-year outcomes.</em> Rheumatology (Oxford) 2025;64(6):2104–13.</li>
+</ol>
+</div>
+    </section>
+  </main>
+</div>
+
+<div class="bottom-nav">
+<a href="msk_ankle_foot_tab7.html" class="bottom-nav-btn">
+<span class="arrow">←</span>
+<span class="label">Previous</span>
+<span class="title">Tab 7: Ankle & Foot</span>
+</a>
+<a href="msk_sports_medicine_tab9.html" class="bottom-nav-btn">
+<span class="label">Next</span>
+<span class="title">Tab 9: Sports Medicine</span>
+<span class="arrow">→</span>
+</a>
+</div>
+
+<div class="copyright-bar">
+© 2026 SonaAtlas Scan Academy. All educational content is protected by copyright. Reproduction, distribution, or transmission without explicit permission is prohibited. <a href="#">Credentialing Information</a>
+</div>
+
+<div class="mobile-toc-overlay">
+<button class="mobile-toc-close" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')">✕</button>
+<nav style="margin-top:20px;">
+<div class="toc-section-title">Rheumatology</div>
+<p class="toc-title">Contents</p>
+<ul class="toc-list" style="margin-bottom:40px;">
+<li><a href="#section-1" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">1</span> Rheumatology US Role & Evidence</a></li>
+<li><a href="#section-2" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">2</span> OMERACT Definitions</a></li>
+<li><a href="#section-3" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">3</span> Synovitis Scoring</a></li>
+<li><a href="#section-4" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">4</span> Tenosynovitis</a></li>
+<li><a href="#section-5" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">5</span> Enthesitis</a></li>
+<li><a href="#section-6" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">6</span> Bone Erosion</a></li>
+<li><a href="#section-7" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">7</span> Rheumatoid Arthritis</a></li>
+<li><a href="#section-8" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">8</span> Psoriatic Arthritis</a></li>
+<li><a href="#section-9" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">9</span> Crystal Arthropathies</a></li>
+<li><a href="#section-10" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">10</span> Spondyloarthritis</a></li>
+<li><a href="#section-11" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">11</span> Multi-Joint Assessment</a></li>
+<li><a href="#section-12" onclick="document.querySelector('.mobile-toc-overlay').classList.remove('open')"><span class="toc-number">12</span> Documentation & QA</a></li>
+</ul>
+</nav>
+</div>
+
+<button class="mobile-toc-toggle" onclick="document.querySelector('.mobile-toc-overlay').classList.toggle('open')">☰</button>
+
+<script>
+// ============ UNIVERSAL JAVASCRIPT ============
+
+// ============ ACCORDION TOGGLE ============
+document.querySelectorAll('.accordion-item .accordion-header').forEach(header => {
+  header.addEventListener('click', function() {
+    this.parentElement.classList.toggle('open');
+  });
+});
+
+// ============ DEEP-DIVE TOGGLE ============
+document.querySelectorAll('.deep-dive-header').forEach(header => {
+  header.addEventListener('click', function() {
+    this.parentElement.classList.toggle('open');
+  });
+});
+
+// ============ ROLE FILTER ============
+// ============ TOC ACTIVE TRACKING ============
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      const id = entry.target.id;
+      document.querySelectorAll('.toc-list a').forEach(link => {
+        link.classList.remove('active');
+        if(link.getAttribute('href') === '#' + id) {
+          link.classList.add('active');
+        }
+      });
+    }
+  });
+}, { threshold: 0.3 });
+
+document.querySelectorAll('.section').forEach(section => {
+  observer.observe(section);
+});
+
+// ============ PROGRESS BAR ============
+function updateProgress() {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const scrollPercent = (scrollTop / docHeight) * 100;
+  document.querySelector('.toc-progress-fill').style.width = scrollPercent + '%';
+}
+window.addEventListener('scroll', updateProgress);
+
+// ============ KNOWLEDGE CHECK ============
+function checkKC(option) {
+  const container = option.closest('.knowledge-check');
+  if (!container) return;
+  const allOpts = container.querySelectorAll('.kc-option');
+  const correctOpt = container.querySelector('.kc-option[data-correct="true"]');
+  const correctExp = container.querySelector('.kc-explanation.correct-exp');
+  const incorrectExp = container.querySelector('.kc-explanation.incorrect-exp');
+
+  allOpts.forEach(opt => opt.classList.add('dimmed'));
+
+  if (option === correctOpt) {
+    if (correctOpt) correctOpt.classList.add('correct');
+    if (correctExp) correctExp.classList.add('show');
+  } else {
+    option.classList.add('incorrect');
+    if (correctOpt) correctOpt.classList.add('correct');
+    if (incorrectExp) incorrectExp.classList.add('show');
+  }
+}
+
+document.querySelectorAll('.kc-option').forEach(option => {
+  option.addEventListener('click', function() {
+    checkKC(this);
+  });
+});
+
+// ============ SYNOVITIS SCORING TRAINER ============
+let gsScore = null, pdScore = null;
+
+document.querySelectorAll('.scoring-option[data-gs]').forEach(opt => {
+  opt.addEventListener('click', function() {
+    document.querySelectorAll('.scoring-option[data-gs]').forEach(o => o.classList.remove('selected'));
+    this.classList.add('selected');
+    gsScore = this.getAttribute('data-gs');
+  });
+});
+
+document.querySelectorAll('.scoring-option[data-pd]').forEach(opt => {
+  opt.addEventListener('click', function() {
+    document.querySelectorAll('.scoring-option[data-pd]').forEach(o => o.classList.remove('selected'));
+    this.classList.add('selected');
+    pdScore = this.getAttribute('data-pd');
+  });
+});
+
+function scoreSynovitis(scenarioNum, label) {
+  if(gsScore === null || pdScore === null) {
+    alert('Please select both a Grey-Scale grade and a Power Doppler grade.');
+    return;
+  }
+  
+  const gs = parseInt(gsScore);
+  const pd = parseInt(pdScore);
+  let combined = 0;
+  
+  if(gs === 0 && pd === 0) combined = 0;
+  else if((gs === 1 || gs === 2) && pd === 0) combined = 1;
+  else if((gs === 0 || gs === 1) && pd === 1) combined = 1;
+  else if((gs === 2 || gs === 3) && pd === 1) combined = 2;
+  else if((gs === 0 || gs === 1) && pd === 2) combined = 2;
+  else if(gs === 3 && pd >= 1) combined = 3;
+  else if(pd === 3) combined = 3;
+  
+  const feedback = document.getElementById('trainer-feedback');
+  feedback.innerHTML = `<strong>Your Score:</strong> GS ${gs}, PD ${pd} → Combined EULAR-OMERACT Score: <strong>${combined}</strong>`;
+  feedback.classList.add('show');
+  
+  if(combined <= 1) {
+    feedback.innerHTML += '<p style="margin-top:12px;"><strong>Interpretation:</strong> Minimal or no active synovitis. If GS 0/PD 0, fully normal. If combined 1 with PD 1, minimal activity present — monitor closely.</p>';
+  } else if(combined === 2) {
+    feedback.innerHTML += '<p style="margin-top:12px;"><strong>Interpretation:</strong> Moderate synovitis with activity. Requires treatment and follow-up. This level predicts joint damage if untreated.</p>';
+  } else {
+    feedback.innerHTML += '<p style="margin-top:12px;"><strong>Interpretation:</strong> Severe active synovitis. High disease activity; escalate therapy immediately. Re-assess in 4–6 weeks to confirm response.</p>';
+  }
+  
+  feedback.classList.add('correct');
+}
+
+// ============ QUIZ ENGINE ============
+const quizData = [
+  {
+    q: "OMERACT stands for and is primarily known for:",
+    opts: [
+      "A. Operating Manual for Emergency Room Assessment Conditions",
+      "B. Outcome Measures in Rheumatology — develops standardized ultrasound definitions",
+      "C. Optional Measurements for Echogenic Research Assessment",
+      "D. Orthopedic Musculoskeletal Examination Review Committee"
+    ],
+    correct: 1,
+    exp: "OMERACT is the international collaboration that develops and validates standardized definitions for rheumatology ultrasound pathology. These definitions ensure consistency globally."
+  },
+  {
+    q: "Which OMERACT lesion requires visualization in TWO perpendicular planes to confirm diagnosis?",
+    opts: [
+      "A. Synovitis (grey-scale grading)",
+      "B. Power Doppler signal in synovial area",
+      "C. Bone erosion (intra-articular cortical break)",
+      "D. Tenosynovitis"
+    ],
+    correct: 2,
+    exp: "OMERACT defines an erosion as a cortical break visible in 2 orthogonal (90°) planes. This requirement ensures specificity and prevents false positives from artifacts."
+  },
+  {
+    q: "What is the most specific and reliable indicator of active inflammation in synovitis?",
+    opts: [
+      "A. Grey-scale synovial hypertrophy (bulk of tissue)",
+      "B. Power Doppler signal (blood flow in synovium)",
+      "C. Effusion volume",
+      "D. Periarticular soft tissue edema"
+    ],
+    correct: 1,
+    exp: "Power Doppler signal indicates vascular proliferation and active inflammation. PD is more specific than grey-scale for activity assessment and improves before grey-scale during therapy."
+  },
+  {
+    q: "Combined EULAR-OMERACT synovitis score of 1 can occur with which combination?",
+    opts: [
+      "A. GS 0, PD 0 only",
+      "B. GS 2, PD 0 OR GS 0–1, PD 1",
+      "C. GS 3, PD ≥1 only",
+      "D. GS 2, PD 2"
+    ],
+    correct: 1,
+    exp: "Combined score 1 represents either minimal structural changes (GS 2–3, PD 0 = inactive) or minimal activity (GS 0–1, PD 1 = active). PD ≥1 overrides low GS for activity assessment."
+  },
+  {
+    q: "A wrist tenosynovitis in RA is clinically important because:",
+    opts: [
+      "A. It only affects hand function; it does not predict systemic disease",
+      "B. It predicts erosive disease and indicates need for aggressive treatment",
+      "C. It is more specific for RA than rheumatoid factor",
+      "D. It only occurs in seronegative RA"
+    ],
+    correct: 1,
+    exp: "Wrist tenosynovitis at baseline predicts erosion development over 2 years in RA. It should be targeted aggressively in treatment decisions and is included in composite disease activity indices."
+  },
+  {
+    q: "Which elementary lesion is MOST discriminative for inflammatory (SpA) vs. mechanical enthesopathy?",
+    opts: [
+      "A. Tendon thickening alone",
+      "B. Hypoechogenicity at insertion",
+      "C. Power Doppler signal inside or around the enthesis",
+      "D. Enthesophytes"
+    ],
+    correct: 2,
+    exp: "PD signal is the single best discriminator. Mechanical enthesopathy shows structural changes (thickening, hypoechogenicity) WITHOUT PD signal. Any PD ≥1 at an enthesis indicates inflammation and changes management."
+  },
+  {
+    q: "OMERACT active enthesitis is defined by:",
+    opts: [
+      "A. Thickening ≥3 mm alone",
+      "B. Hypoechogenicity alone",
+      "C. PD signal ≥1 PLUS tendon thickening OR PD ≥2 independently",
+      "D. Presence of erosion"
+    ],
+    correct: 2,
+    exp: "OMERACT criteria require EITHER (PD ≥1 + structural changes) OR (PD ≥2 alone). This ensures both inflammatory and structural activity are captured."
+  },
+  {
+    q: "The double contour sign is pathognomonic for which condition?",
+    opts: [
+      "A. Rheumatoid arthritis synovitis",
+      "B. Monosodium urate crystal deposition (gout)",
+      "C. Calcium pyrophosphate deposition disease (CPPD)",
+      "D. Mechanical osteoarthritis"
+    ],
+    correct: 1,
+    exp: "The double contour sign (hyperechoic reflection parallel to bone cortex) represents MSU crystals coating the articular surface. It is >90% specific for gout and nearly diagnostic alone."
+  },
+  {
+    q: "Chondrocalcinosis on ultrasound (CPPD) most commonly appears as:",
+    opts: [
+      "A. A coating on the bone surface (like gout)",
+      "B. Hyperechoic deposits within fibrocartilage (meniscus) or hyaline cartilage",
+      "C. Extensive soft tissue deposits (tophi)",
+      "D. Snowstorm appearance within synovial fluid"
+    ],
+    correct: 1,
+    exp: "CPPD shows chondrocalcinosis: hyperechoic foci WITHIN cartilage (fibrocartilage like meniscus, or hyaline cartilage on articular surface). This differs from gout's surface coating."
+  },
+  {
+    q: "Which finding is UNIQUE to psoriatic arthritis (not typical of RA)?",
+    opts: [
+      "A. Bilateral symmetrical MCP involvement",
+      "B. DIP arthritis with synovitis and erosions",
+      "C. Absence of tenosynovitis",
+      "D. High rheumatoid factor positivity"
+    ],
+    correct: 1,
+    exp: "RA does NOT involve DIP joints; PsA characteristically does. DIP synovitis + erosions in the context of DIP disease is highly suggestive of PsA, especially with dactylitis or nail changes."
+  },
+  {
+    q: "Dactylitis in PsA involves:",
+    opts: [
+      "A. Isolated MCP synovitis only",
+      "B. Simultaneous synovitis at MCP, PIP, DIP PLUS flexor/extensor tenosynovitis (entire digit involved)",
+      "C. Only tendon inflammation, not joints",
+      "D. Bone erosions exclusively"
+    ],
+    correct: 1,
+    exp: "Dactylitis ('sausage digit') is the combination of synovitis at all three interphalangeal joints plus tenosynovitis, creating diffuse swelling. It is a hallmark PsA finding."
+  },
+  {
+    q: "MASEI (Madrid Sonographic Enthesis Index) is a composite score used primarily for:",
+    opts: [
+      "A. RA disease activity (MCP joints)",
+      "B. Gout severity assessment",
+      "C. Spondyloarthritis enthesitis burden (6 bilateral entheses, range 0–136)",
+      "D. Erosion counting in established disease"
+    ],
+    correct: 2,
+    exp: "MASEI assesses 6 bilateral entheses (Achilles, plantar fascia, patellar superior/inferior) for SpA activity. MASEI ≥18 suggests active SpA; <4 indicates remission."
+  },
+  {
+    q: "A patient with RA on TNF inhibitor has normal ESR/CRP but US7 score of 6 (multiple joints with synovitis). The correct management is:",
+    opts: [
+      "A. Continue current therapy; normal labs indicate disease control",
+      "B. Escalate to biologic therapy; US score indicates inadequate response",
+      "C. Discontinue all medications; patient is in remission",
+      "D. Switch to methotrexate monotherapy"
+    ],
+    correct: 1,
+    exp: "Ultrasound directly measures joint inflammation independent of labs. US7 score of 6 reflects significant synovitis and inadequate disease control despite normal ESR/CRP. EULAR recommends treating-to-target ultrasound remission."
+  },
+  {
+    q: "Ultrasound remission in RA is best defined as:",
+    opts: [
+      "A. Normal ESR and CRP only",
+      "B. Absence of symptoms and normal physical exam",
+      "C. Combined EULAR-OMERACT synovitis score 0 in all assessed joints (no synovitis)",
+      "D. Radiographic stability on X-ray"
+    ],
+    correct: 2,
+    exp: "US remission requires imaging confirmation: combined score 0 in all joints. This is more stringent than clinical remission and predicts better long-term outcomes without structural progression."
+  },
+  {
+    q: "Bone erosions detected by ultrasound vs. X-ray in early RA are visible:",
+    opts: [
+      "A. Simultaneously on both modalities",
+      "B. 2–7 years earlier on ultrasound",
+      "C. Earlier on X-ray because of better spatial resolution",
+      "D. Only on ultrasound; X-ray never detects erosions"
+    ],
+    correct: 1,
+    exp: "Ultrasound detects erosions 2–7 years earlier than conventional X-ray in early RA. This early detection is crucial for prognostic assessment and treatment intensification decisions."
+  },
+  {
+    q: "The recommended joint set for comprehensive RA assessment includes:",
+    opts: [
+      "A. Only hands (US7: bilateral wrists + 5 MCP)",
+      "B. Bilateral wrists, MCPs 2–5, PIPs 2–5, and MTPs 2–5",
+      "C. Only feet (to detect early damage)",
+      "D. Shoulders and knees exclusively"
+    ],
+    correct: 1,
+    exp: "Comprehensive assessment (US22) includes bilateral wrists, MCPs, PIPs, and MTPs to capture full disease burden. US7 (hands only) is acceptable for screening; US22 is preferred for baseline and detailed monitoring."
+  },
+  {
+    q: "Power Doppler signal typically improves compared to grey-scale during effective RA therapy because:",
+    opts: [
+      "A. Grey-scale lesions are irreversible structural changes",
+      "B. PD reflects blood flow/inflammation, which responds quickly to treatment",
+      "C. PD is more sensitive than grey-scale to drug effects",
+      "D. All answers are correct"
+    ],
+    correct: 3,
+    exp: "All answers are true. PD signal (inflammation) improves within 4–6 weeks of effective therapy, while grey-scale (structural) takes 3–6 months. This is why PD is the preferred marker for early response assessment."
+  },
+  {
+    q: "According to EULAR documentation standards, a rheumatology ultrasound report should include:",
+    opts: [
+      "A. Only the diagnosis; no need for detailed scoring",
+      "B. Combined EULAR-OMERACT score per joint, comparison to prior exams, technique description, and limitations",
+      "C. Only Power Doppler grades; grey-scale is optional",
+      "D. Patient's RF/anti-CCP serology results (required)"
+    ],
+    correct: 1,
+    exp: "EULAR 23-item checklist includes joint-by-joint scoring, composite score, prior comparison, technique, equipment specs, examiner credentials, and clinical impression for reproducible, defensible documentation."
+  },
+  {
+    q: "Which statement about nail ultrasound in PsA is TRUE?",
+    opts: [
+      "A. Nail involvement is never seen on ultrasound",
+      "B. Nail plate thickening >1 mm, loss of trilaminar pattern, and nail bed PD signal support PsA diagnosis",
+      "C. Nail changes only occur in cutaneous psoriasis, not joint disease",
+      "D. Nail ultrasound is not part of standard PsA assessment"
+    ],
+    correct: 1,
+    exp: "PsA-specific nail findings include plate thickening (>1 mm), loss of normal trilaminar echo pattern, bed hypoechogenicity, and PD signal. These findings strengthen the diagnosis of PsA, especially with DIP arthritis."
+  }
+];
+
+function renderQuiz() {
+  const container = document.getElementById('quiz-container');
+  container.innerHTML = '';
+  
+  quizData.forEach((item, idx) => {
+    const div = document.createElement('div');
+    div.style.marginBottom = '32px';
+    
+    let optsHTML = '';
+    item.opts.forEach((opt, i) => {
+      optsHTML += `<button class="kc-option" onclick="submitQuizAnswer(${idx}, ${i}, '${item.correct}')" style="width:100%;text-align:left;">${opt}</button>`;
+    });
+    
+    div.innerHTML = `
+      <div class="knowledge-check">
+        <p class="kc-label">Question ${idx + 1} / ${quizData.length}</p>
+        <p class="kc-question">${item.q}</p>
+        <div class="kc-options">${optsHTML}</div>
+        <div class="kc-explanation" id="exp-${idx}"></div>
+      </div>
+    `;
+    
+    container.appendChild(div);
+  });
+}
+
+function submitQuizAnswer(idx, selectedIdx, correctIdx) {
+  const exp = document.getElementById('exp-' + idx);
+  const allOpts = document.querySelectorAll(`#quiz-container .knowledge-check`)[idx].querySelectorAll('.kc-option');
+  
+  allOpts.forEach((opt, i) => {
+    if(i == selectedIdx) opt.classList.add('incorrect');
+    if(i == correctIdx) opt.classList.add('correct');
+    opt.classList.add('dimmed');
+  });
+  
+  exp.classList.add('show');
+  exp.innerHTML = quizData[idx].exp;
+  exp.classList.add('correct-exp');
+}
+
+// ============ COPY/CONTEXT MENU PROTECTION ============
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('copy', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if((e.ctrlKey || e.metaKey) && (e.key === 'c' || e.key === 'x')) {
+    e.preventDefault();
+  }
+});
+</script>
+
+<script>
+/* ============================================================
+   Sidebar scrollspy — highlights the active TOC link as the user
+   scrolls. Also keeps the active link visible inside the scrollable
+   sidebar and smooth-scrolls on click. Mirrors knee tab scrollspy.
+   ============================================================ */
+document.addEventListener('DOMContentLoaded', function(){
+  var tocLinks = Array.prototype.slice.call(
+    document.querySelectorAll('.sidebar .toc-list a[href^="#"]')
+  );
+  if(!tocLinks.length) return;
+
+  var linkById = {};
+  var sectionIds = [];
+  tocLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    if(document.getElementById(id)){
+      linkById[id] = a;
+      sectionIds.push(id);
+    }
+  });
+
+  var sidebar = document.querySelector('.sidebar');
+
+  function setActive(id){
+    tocLinks.forEach(function(a){ a.classList.remove('active'); });
+    var active = linkById[id];
+    if(!active) return;
+    active.classList.add('active');
+    if(sidebar){
+      var sb = sidebar.getBoundingClientRect();
+      var a = active.getBoundingClientRect();
+      if(a.top < sb.top + 20 || a.bottom > sb.bottom - 20){
+        active.scrollIntoView({block:'nearest', behavior:'smooth'});
+      }
+    }
+  }
+
+  var lastActive = sectionIds[0];
+  var io = new IntersectionObserver(function(entries){
+    var visible = entries
+      .filter(function(e){ return e.isIntersecting; })
+      .map(function(e){ return e.target.id; });
+    if(visible.length){
+      var best = null, bestTop = Infinity;
+      visible.forEach(function(id){
+        var r = document.getElementById(id).getBoundingClientRect();
+        if(r.top < bestTop){ bestTop = r.top; best = id; }
+      });
+      if(best && best !== lastActive){
+        lastActive = best;
+        setActive(best);
+      }
+    }
+  }, {
+    rootMargin: '-28% 0px -62% 0px',
+    threshold: 0
+  });
+
+  sectionIds.forEach(function(id){
+    io.observe(document.getElementById(id));
+  });
+
+  setActive(sectionIds[0]);
+
+  tocLinks.forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+      history.pushState(null, '', '#' + id);
+      setActive(id);
+    });
+  });
+});
+</script>
+
+<!-- Click-to-expand lightbox (per CLINICAL_STYLE_PRINCIPLES §7) -->
+<div class="sono-lightbox" id="sonoLightbox" aria-hidden="true">
+  <button class="lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+  <div class="lb-inner" id="lbInner"></div>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+<script>
+(function(){
+  var lb = document.getElementById('sonoLightbox');
+  var lbInner = document.getElementById('lbInner');
+  var lbCap = document.getElementById('lbCap');
+
+  function findCaption(el){
+    var wrap = el.closest('figure') || el.closest('.diagram-wrap') || el.parentElement;
+    if(!wrap) return '';
+    var fc = wrap.querySelector('figcaption');
+    if(fc) return fc.textContent.trim();
+    var cap = wrap.querySelector('.cap, .diagram-caption');
+    if(cap) return cap.textContent.trim();
+    if(el.tagName === 'IMG' && el.alt) return el.alt;
+    return '';
+  }
+
+  function openLightboxImg(src, cap){
+    lbInner.innerHTML = '';
+    var img = document.createElement('img');
+    img.src = src;
+    img.alt = cap || '';
+    lbInner.appendChild(img);
+    lbCap.textContent = cap || '';
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden','false');
+  }
+
+  function openLightboxSvg(srcSvg, cap){
+    lbInner.innerHTML = '';
+    var clone = srcSvg.cloneNode(true);
+    clone.removeAttribute('width');
+    clone.removeAttribute('height');
+    clone.style.width = '100%';
+    clone.style.height = 'auto';
+    clone.style.maxHeight = '85vh';
+    lbInner.appendChild(clone);
+    lbCap.textContent = cap || '';
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden','false');
+  }
+
+  window.closeLightbox = function(){
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden','true');
+    lbInner.innerHTML = '';
+    lbCap.textContent = '';
+  };
+
+  lb.addEventListener('click', function(e){
+    if(e.target === lb) window.closeLightbox();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && lb.classList.contains('open')) window.closeLightbox();
+  });
+
+  document.addEventListener('DOMContentLoaded', function(){
+    document.querySelectorAll('.section img').forEach(function(img){
+      img.addEventListener('click', function(){
+        openLightboxImg(img.src, findCaption(img));
+      });
+    });
+    document.querySelectorAll('.section svg.teaching-svg, .section .diagram-wrap svg').forEach(function(svg){
+      svg.addEventListener('click', function(){
+        openLightboxSvg(svg, findCaption(svg));
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

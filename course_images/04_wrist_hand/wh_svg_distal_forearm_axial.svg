@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <radialGradient id="radB" cx="45%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#f7ecd0"/>
+      <stop offset="60%" stop-color="#e8d5a3"/>
+      <stop offset="100%" stop-color="#c4a868"/>
+    </radialGradient>
+    <radialGradient id="ulnB" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#f0e4c0"/>
+      <stop offset="60%" stop-color="#dfc890"/>
+      <stop offset="100%" stop-color="#bca060"/>
+    </radialGradient>
+    <filter id="ds">
+      <feDropShadow dx="1" dy="1.5" stdDeviation="2.5" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="640" fill="#1a1a2e" rx="10"/>
+
+  <text x="360" y="30" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700" letter-spacing="0.5">DISTAL FOREARM — AXIAL CROSS-SECTION</text>
+  <text x="360" y="48" text-anchor="middle" fill="#8899aa" font-size="10">~5 cm proximal to wrist crease · Dorsal at top</text>
+
+  <!-- Orientation -->
+  <text x="18" y="330" fill="#556677" font-size="11" font-weight="600">RADIAL</text>
+  <text x="660" y="330" fill="#556677" font-size="11" font-weight="600">ULNAR</text>
+  <text x="360" y="72" text-anchor="middle" fill="#556677" font-size="11" font-weight="600">D O R S A L</text>
+  <text x="360" y="618" text-anchor="middle" fill="#556677" font-size="11" font-weight="600">V O L A R</text>
+
+  <!-- ═══ FASCIA OUTLINE ═══ -->
+  <ellipse cx="360" cy="340" rx="305" ry="240" fill="none" stroke="#334455" stroke-width="2.5" opacity="0.3"/>
+
+  <!-- ═══ RADIUS ═══ -->
+  <ellipse cx="260" cy="335" rx="80" ry="70" fill="url(#radB)" stroke="#b8a060" stroke-width="2" opacity="0.6" filter="url(#ds)"/>
+  <text x="260" y="342" text-anchor="middle" fill="#7a6830" font-size="14" font-weight="700">RADIUS</text>
+
+  <!-- ═══ ULNA ═══ -->
+  <ellipse cx="505" cy="335" rx="52" ry="55" fill="url(#ulnB)" stroke="#b8a060" stroke-width="2" opacity="0.6" filter="url(#ds)"/>
+  <text x="505" y="342" text-anchor="middle" fill="#7a6830" font-size="13" font-weight="700">ULNA</text>
+
+  <!-- ═══ INTEROSSEOUS MEMBRANE ═══ -->
+  <line x1="340" y1="330" x2="453" y2="330" stroke="#5577aa" stroke-width="5" opacity="0.5"/>
+  <text x="396" y="324" text-anchor="middle" fill="#7799bb" font-size="8" font-weight="600">IOM</text>
+
+  <!-- ═══ PRONATOR QUADRATUS ═══ -->
+  <path d="M270,400 Q370,390 480,400" stroke="#d47090" stroke-width="8" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <text x="375" y="396" text-anchor="middle" fill="#d47090" font-size="8" opacity="0.6">Pronator Quadratus</text>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- DORSAL COMPARTMENT TENDONS        -->
+  <!-- ═══════════════════════════════════ -->
+
+  <!-- Comp 1: APL + EPB -->
+  <circle cx="145" cy="218" r="14" fill="#e05555" stroke="#b83030" stroke-width="1.8" filter="url(#ds)"/>
+  <text x="145" y="223" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">APL</text>
+  <circle cx="175" cy="210" r="12" fill="#e07070" stroke="#c04040" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="175" y="215" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">EPB</text>
+
+  <!-- Comp 2: ECRL + ECRB -->
+  <circle cx="212" cy="196" r="13" fill="#e8a44a" stroke="#c47e20" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="212" y="201" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">ECRL</text>
+  <circle cx="244" cy="188" r="13" fill="#e8a44a" stroke="#c47e20" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="244" y="193" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">ECRB</text>
+
+  <!-- Comp 3: EPL -->
+  <circle cx="295" cy="178" r="13" fill="#3fb950" stroke="#2a8a3a" stroke-width="1.8" filter="url(#ds)"/>
+  <text x="295" y="183" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">EPL</text>
+
+  <!-- Comp 4: ED ×4 + EI -->
+  <circle cx="345" cy="172" r="12" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="370" cy="170" r="12" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="395" cy="170" r="12" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="420" cy="172" r="12" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ds)"/>
+  <text x="345" y="177" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700">ED</text>
+  <text x="370" y="175" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700">ED</text>
+  <text x="395" y="175" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700">ED</text>
+  <text x="420" y="177" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700">ED</text>
+  <circle cx="448" cy="178" r="12" fill="#5bb8e8" stroke="#3090b0" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="448" y="183" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">EI</text>
+
+  <!-- Comp 5: EDM -->
+  <circle cx="500" cy="198" r="13" fill="#c084d9" stroke="#8a4aad" stroke-width="1.8" filter="url(#ds)"/>
+  <text x="500" y="203" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">EDM</text>
+
+  <!-- Comp 6: ECU -->
+  <circle cx="558" cy="228" r="14" fill="#d47090" stroke="#b04060" stroke-width="1.8" filter="url(#ds)"/>
+  <text x="558" y="233" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">ECU</text>
+
+  <!-- Compartment numbers (small, above tendons) -->
+  <text x="158" y="195" text-anchor="middle" fill="#e05555" font-size="11" font-weight="700">①</text>
+  <text x="228" y="175" text-anchor="middle" fill="#e8a44a" font-size="11" font-weight="700">②</text>
+  <text x="295" y="160" text-anchor="middle" fill="#3fb950" font-size="11" font-weight="700">③</text>
+  <text x="395" y="152" text-anchor="middle" fill="#4a90d9" font-size="11" font-weight="700">④</text>
+  <text x="500" y="178" text-anchor="middle" fill="#c084d9" font-size="11" font-weight="700">⑤</text>
+  <text x="558" y="208" text-anchor="middle" fill="#d47090" font-size="11" font-weight="700">⑥</text>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- VOLAR FLEXOR TENDONS              -->
+  <!-- ═══════════════════════════════════ -->
+
+  <!-- FCR -->
+  <ellipse cx="195" cy="445" rx="14" ry="12" fill="#c06030" stroke="#904020" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="195" y="450" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">FCR</text>
+
+  <!-- FPL -->
+  <ellipse cx="245" cy="418" rx="14" ry="12" fill="#a85828" stroke="#803818" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="245" y="423" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">FPL</text>
+
+  <!-- PL -->
+  <circle cx="280" cy="472" r="10" fill="#d08050" stroke="#a06030" stroke-width="1.2" stroke-dasharray="4,2" filter="url(#ds)"/>
+  <text x="280" y="477" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">PL</text>
+
+  <!-- FDS (×4) -->
+  <circle cx="320" cy="440" r="12" fill="#c06030" stroke="#904020" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="346" cy="438" r="12" fill="#c06030" stroke="#904020" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="372" cy="438" r="12" fill="#c06030" stroke="#904020" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="398" cy="440" r="12" fill="#c06030" stroke="#904020" stroke-width="1.3" filter="url(#ds)"/>
+
+  <!-- FDP (×4, deeper row) -->
+  <circle cx="320" cy="410" r="11" fill="#a04820" stroke="#802010" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="346" cy="408" r="11" fill="#a04820" stroke="#802010" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="372" cy="408" r="11" fill="#a04820" stroke="#802010" stroke-width="1.3" filter="url(#ds)"/>
+  <circle cx="398" cy="410" r="11" fill="#a04820" stroke="#802010" stroke-width="1.3" filter="url(#ds)"/>
+
+  <!-- FCU -->
+  <ellipse cx="490" cy="448" rx="14" ry="12" fill="#c06030" stroke="#904020" stroke-width="1.5" filter="url(#ds)"/>
+  <text x="490" y="453" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">FCU</text>
+
+  <!-- ═══ NERVES ═══ -->
+  <!-- Median nerve -->
+  <ellipse cx="300" cy="465" rx="13" ry="10" fill="#f0d040" stroke="#c0a020" stroke-width="2" filter="url(#ds)"/>
+  <text x="300" y="470" text-anchor="middle" fill="#333" font-size="8" font-weight="700">MN</text>
+
+  <!-- Ulnar nerve -->
+  <circle cx="462" cy="455" r="10" fill="#f0d040" stroke="#c0a020" stroke-width="2" filter="url(#ds)"/>
+  <text x="462" y="460" text-anchor="middle" fill="#333" font-size="8" font-weight="700">UN</text>
+
+  <!-- ═══ ARTERIES ═══ -->
+  <!-- Radial artery -->
+  <circle cx="155" cy="430" r="10" fill="#e03030" stroke="#a01515" stroke-width="1.8" filter="url(#ds)"/>
+  <text x="155" y="435" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">RA</text>
+
+  <!-- Ulnar artery -->
+  <circle cx="475" cy="468" r="10" fill="#e03030" stroke="#a01515" stroke-width="1.8" filter="url(#ds)"/>
+  <text x="475" y="473" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">UA</text>
+
+  <!-- ═══ LABELS ═══ -->
+  <!-- FDS label -->
+  <line x1="360" y1="455" x2="430" y2="500" stroke="#789" stroke-width="0.8"/>
+  <text x="433" y="498" fill="#c06030" font-size="10" font-weight="600">FDS (×4)</text>
+
+  <!-- FDP label -->
+  <line x1="360" y1="400" x2="430" y2="388" stroke="#789" stroke-width="0.8"/>
+  <text x="433" y="386" fill="#a04820" font-size="10" font-weight="600">FDP (×4)</text>
+
+  <!-- Median nerve -->
+  <line x1="300" y1="478" x2="300" y2="520" stroke="#789" stroke-width="0.8"/>
+  <text x="300" y="534" text-anchor="middle" fill="#f0d040" font-size="11" font-weight="600">Median Nerve</text>
+
+  <!-- Ulnar nerve -->
+  <line x1="462" y1="468" x2="462" y2="520" stroke="#789" stroke-width="0.8"/>
+  <text x="462" y="534" text-anchor="middle" fill="#f0d040" font-size="11" font-weight="600">Ulnar Nerve</text>
+
+  <!-- Radial artery -->
+  <line x1="145" y1="440" x2="95" y2="480" stroke="#789" stroke-width="0.8"/>
+  <text x="55" y="490" fill="#e03030" font-size="10" font-weight="600">Radial A</text>
+
+  <!-- Ulnar artery -->
+  <line x1="485" y1="475" x2="530" y2="510" stroke="#789" stroke-width="0.8"/>
+  <text x="533" y="508" fill="#e03030" font-size="10" font-weight="600">Ulnar A</text>
+
+  <!-- PL note -->
+  <line x1="270" y1="475" x2="230" y2="520" stroke="#789" stroke-width="0.8"/>
+  <text x="170" y="530" fill="#d08050" font-size="9">PL (absent ~14%)</text>
+
+  <!-- ═══ LEGEND ═══ -->
+  <rect x="15" y="92" width="145" height="105" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1"/>
+  <text x="28" y="110" fill="#ccc" font-size="10" font-weight="600">KEY</text>
+  <circle cx="32" cy="126" r="5" fill="#f0d040"/>
+  <text x="44" y="130" fill="#aaa" font-size="9">Nerves</text>
+  <circle cx="100" cy="126" r="5" fill="#e03030"/>
+  <text x="112" y="130" fill="#aaa" font-size="9">Arteries</text>
+  <circle cx="32" cy="146" r="5" fill="#c06030"/>
+  <text x="44" y="150" fill="#aaa" font-size="9">Flexors (superficial)</text>
+  <circle cx="32" cy="166" r="5" fill="#a04820"/>
+  <text x="44" y="170" fill="#aaa" font-size="9">Flexors (deep)</text>
+  <circle cx="32" cy="186" r="5" fill="#4a90d9"/>
+  <text x="44" y="190" fill="#aaa" font-size="9">Extensors</text>
+
+  <!-- Attribution -->
+  <text x="360" y="636" text-anchor="middle" fill="#445566" font-size="7">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

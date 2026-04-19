@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 780" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="boneGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8d5a3"/>
+      <stop offset="50%" stop-color="#f5e6c0"/>
+      <stop offset="100%" stop-color="#e0c890"/>
+    </linearGradient>
+    <linearGradient id="tendonGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a90d9"/>
+      <stop offset="100%" stop-color="#2c5f9e"/>
+    </linearGradient>
+    <linearGradient id="sagBandGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ec88b"/>
+      <stop offset="100%" stop-color="#4a9e5c"/>
+    </linearGradient>
+    <linearGradient id="transGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c084d9"/>
+      <stop offset="100%" stop-color="#8a4aad"/>
+    </linearGradient>
+    <linearGradient id="obliqueGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8a44a"/>
+      <stop offset="100%" stop-color="#c47e20"/>
+    </linearGradient>
+    <linearGradient id="triGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e05555"/>
+      <stop offset="100%" stop-color="#b83030"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="420" height="780" fill="#1a1a2e" rx="8"/>
+
+  <!-- Title -->
+  <text x="210" y="32" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700" letter-spacing="0.5">DORSAL HOOD — EXTENSOR APPARATUS</text>
+  <text x="210" y="50" text-anchor="middle" fill="#8899aa" font-size="10">Dorsal view · Finger extended</text>
+
+  <!-- ═══ BONES (bottom layer) ═══ -->
+  <!-- Distal Phalanx -->
+  <path d="M185,95 L185,160 Q185,175 195,178 L210,182 L225,178 Q235,175 235,160 L235,95 Q235,78 210,72 Q185,78 185,95Z"
+        fill="url(#boneGrad)" stroke="#b8a060" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="210" y="135" text-anchor="middle" fill="#6b5a30" font-size="11" font-weight="600">DP</text>
+
+  <!-- Middle Phalanx -->
+  <rect x="182" y="210" width="56" height="140" rx="10" fill="url(#boneGrad)" stroke="#b8a060" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="210" y="286" text-anchor="middle" fill="#6b5a30" font-size="11" font-weight="600">MP</text>
+
+  <!-- Proximal Phalanx -->
+  <rect x="175" y="410" width="70" height="175" rx="12" fill="url(#boneGrad)" stroke="#b8a060" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="210" y="502" text-anchor="middle" fill="#6b5a30" font-size="11" font-weight="600">PP</text>
+
+  <!-- Metacarpal -->
+  <path d="M168,645 L168,730 Q168,755 210,760 Q252,755 252,730 L252,645 Q252,625 210,620 Q168,625 168,645Z"
+        fill="url(#boneGrad)" stroke="#b8a060" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="210" y="700" text-anchor="middle" fill="#6b5a30" font-size="12" font-weight="700">MC</text>
+
+  <!-- ═══ JOINT SPACES ═══ -->
+  <rect x="180" y="175" width="60" height="38" rx="4" fill="#2a2a40" stroke="#555" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="210" y="198" text-anchor="middle" fill="#667788" font-size="8">DIP</text>
+
+  <rect x="175" y="348" width="70" height="65" rx="5" fill="#2a2a40" stroke="#555" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="210" y="385" text-anchor="middle" fill="#667788" font-size="8">PIP</text>
+
+  <rect x="168" y="582" width="84" height="42" rx="5" fill="#2a2a40" stroke="#555" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="210" y="607" text-anchor="middle" fill="#667788" font-size="8">MCP</text>
+
+  <!-- ═══ ED TENDON (central line, bottom layer of apparatus) ═══ -->
+  <path d="M210,760 L210,72" stroke="url(#tendonGrad)" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.9"/>
+
+  <!-- ═══ SAGITTAL BAND (wraps around MCP) ═══ -->
+  <ellipse cx="210" cy="595" rx="72" ry="38" fill="none" stroke="url(#sagBandGrad)" stroke-width="6" opacity="0.85"/>
+  <ellipse cx="210" cy="595" rx="72" ry="38" fill="url(#sagBandGrad)" opacity="0.12"/>
+
+  <!-- ═══ TRANSVERSE BAND ═══ -->
+  <ellipse cx="210" cy="460" rx="60" ry="28" fill="none" stroke="url(#transGrad)" stroke-width="5" opacity="0.85"/>
+  <ellipse cx="210" cy="460" rx="60" ry="28" fill="url(#transGrad)" opacity="0.1"/>
+
+  <!-- ═══ OBLIQUE BANDS (converging toward terminal tendon) ═══ -->
+  <!-- Radial oblique -->
+  <path d="M148,460 Q165,350 195,260 Q200,240 205,160"
+        stroke="url(#obliqueGrad)" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <!-- Ulnar oblique -->
+  <path d="M272,460 Q255,350 225,260 Q220,240 215,160"
+        stroke="url(#obliqueGrad)" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- ═══ LATERAL BANDS (from lumbrical/interossei) ═══ -->
+  <!-- Radial lateral band -->
+  <path d="M140,595 Q145,520 155,460 Q165,400 180,350 Q190,310 195,280 Q200,255 205,175"
+        stroke="#5bb8e8" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-dasharray="8,3" opacity="0.7"/>
+  <!-- Ulnar lateral band -->
+  <path d="M280,595 Q275,520 265,460 Q255,400 240,350 Q230,310 225,280 Q220,255 215,175"
+        stroke="#5bb8e8" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-dasharray="8,3" opacity="0.7"/>
+
+  <!-- ═══ TRIANGULAR LIGAMENT (at DIP level) ═══ -->
+  <path d="M175,185 L210,165 L245,185" stroke="url(#triGrad)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M175,185 L210,165 L245,185Z" fill="url(#triGrad)" opacity="0.15"/>
+
+  <!-- ═══ CENTRAL SLIP (inserts at MP base) ═══ -->
+  <path d="M200,350 L210,348 L220,350" stroke="#4a90d9" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <line x1="210" y1="345" x2="210" y2="210" stroke="#4a90d9" stroke-width="7" stroke-linecap="round" opacity="0.9"/>
+  <!-- Central slip insertion marker -->
+  <circle cx="210" cy="352" r="4" fill="#4a90d9" stroke="#fff" stroke-width="1"/>
+
+  <!-- ═══ TERMINAL TENDON (inserts at DP base) ═══ -->
+  <circle cx="210" cy="175" r="4" fill="#4a90d9" stroke="#fff" stroke-width="1"/>
+
+  <!-- ═══ TRIFURCATION POINT ═══ -->
+  <circle cx="210" cy="348" r="6" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="2,2"/>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- LABELS WITH LEADER LINES          -->
+  <!-- ═══════════════════════════════════ -->
+
+  <!-- Terminal tendon -->
+  <line x1="210" y1="168" x2="310" y2="100" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="210" cy="168" r="2" fill="#aaa"/>
+  <text x="314" y="96" fill="#4a90d9" font-size="10" font-weight="600">Terminal</text>
+  <text x="314" y="108" fill="#4a90d9" font-size="10" font-weight="600">Tendon</text>
+
+  <!-- Triangular ligament -->
+  <line x1="230" y1="178" x2="330" y2="145" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="230" cy="178" r="2" fill="#aaa"/>
+  <text x="334" y="141" fill="#e05555" font-size="10" font-weight="600">Triangular</text>
+  <text x="334" y="153" fill="#e05555" font-size="10" font-weight="600">Ligament</text>
+
+  <!-- Oblique band -->
+  <line x1="158" y1="380" x2="60" y2="340" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="158" cy="380" r="2" fill="#aaa"/>
+  <text x="8" y="336" fill="#e8a44a" font-size="10" font-weight="600">Oblique</text>
+  <text x="8" y="348" fill="#e8a44a" font-size="10" font-weight="600">Band</text>
+
+  <!-- Central slip -->
+  <line x1="220" y1="300" x2="320" y2="280" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="220" cy="300" r="2" fill="#aaa"/>
+  <text x="324" y="276" fill="#4a90d9" font-size="10" font-weight="600">Central Slip</text>
+  <text x="324" y="288" fill="#7ab8e8" font-size="9">(inserts at MP base)</text>
+
+  <!-- Trifurcation -->
+  <line x1="210" y1="348" x2="320" y2="340" stroke="#aaa" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="324" y="338" fill="#ccc" font-size="9" font-style="italic">Trifurcation</text>
+
+  <!-- Transverse band -->
+  <line x1="272" y1="455" x2="340" y2="430" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="272" cy="455" r="2" fill="#aaa"/>
+  <text x="344" y="426" fill="#c084d9" font-size="10" font-weight="600">Transverse</text>
+  <text x="344" y="438" fill="#c084d9" font-size="10" font-weight="600">Band</text>
+
+  <!-- Lateral band -->
+  <line x1="280" y1="520" x2="340" y2="510" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="280" cy="520" r="2" fill="#aaa"/>
+  <text x="344" y="506" fill="#5bb8e8" font-size="10" font-weight="600">Lateral Band</text>
+  <text x="344" y="518" fill="#8899aa" font-size="9">(lumbrical/interossei)</text>
+
+  <!-- Sagittal band -->
+  <line x1="140" y1="590" x2="55" y2="570" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="140" cy="590" r="2" fill="#aaa"/>
+  <text x="8" y="564" fill="#7ec88b" font-size="10" font-weight="600">Sagittal</text>
+  <text x="8" y="576" fill="#7ec88b" font-size="10" font-weight="600">Band</text>
+  <text x="8" y="588" fill="#8899aa" font-size="9">(centralises ED</text>
+  <text x="8" y="599" fill="#8899aa" font-size="9"> over MCP)</text>
+
+  <!-- ED tendon -->
+  <line x1="210" y1="700" x2="310" y2="720" stroke="#aaa" stroke-width="0.8"/>
+  <circle cx="210" cy="700" r="2" fill="#aaa"/>
+  <text x="314" y="716" fill="#4a90d9" font-size="10" font-weight="600">ED Tendon</text>
+  <text x="314" y="728" fill="#8899aa" font-size="9">(extensor digitorum)</text>
+
+  <!-- ═══ BRACKET — "Dorsal Hood" ═══ -->
+  <path d="M395,445 L405,445 L405,620 L395,620" stroke="#8899aa" stroke-width="1.5" fill="none"/>
+  <text x="407" y="536" fill="#e0e0e0" font-size="11" font-weight="700" transform="rotate(90,407,536)">DORSAL HOOD</text>
+
+  <!-- ═══ COLOR LEGEND ═══ -->
+  <rect x="12" y="690" width="155" height="84" rx="6" fill="#111122" stroke="#333" stroke-width="0.8"/>
+  <text x="20" y="706" fill="#aaa" font-size="9" font-weight="600">LEGEND</text>
+  <line x1="20" y1="718" x2="32" y2="718" stroke="#4a90d9" stroke-width="3"/>
+  <text x="36" y="722" fill="#aaa" font-size="8.5">ED Tendon / Central Slip</text>
+  <line x1="20" y1="730" x2="32" y2="730" stroke="#7ec88b" stroke-width="3"/>
+  <text x="36" y="734" fill="#aaa" font-size="8.5">Sagittal Band</text>
+  <line x1="20" y1="742" x2="32" y2="742" stroke="#c084d9" stroke-width="3"/>
+  <text x="36" y="746" fill="#aaa" font-size="8.5">Transverse Band</text>
+  <line x1="20" y1="754" x2="32" y2="754" stroke="#e8a44a" stroke-width="3"/>
+  <text x="36" y="758" fill="#aaa" font-size="8.5">Oblique Band</text>
+  <line x1="20" y1="766" x2="32" y2="766" stroke="#e05555" stroke-width="3"/>
+  <text x="36" y="770" fill="#aaa" font-size="8.5">Triangular Ligament</text>
+
+  <!-- Attribution -->
+  <text x="210" y="775" text-anchor="middle" fill="#445566" font-size="7">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

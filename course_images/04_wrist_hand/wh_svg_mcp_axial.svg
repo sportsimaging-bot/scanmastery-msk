@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <radialGradient id="boneR" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#f7ecd0"/>
+      <stop offset="60%" stop-color="#e8d5a3"/>
+      <stop offset="100%" stop-color="#c4a868"/>
+    </radialGradient>
+    <radialGradient id="cartR" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#a0dde8"/>
+      <stop offset="100%" stop-color="#60aabb"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softShadow">
+      <feDropShadow dx="1.5" dy="1.5" stdDeviation="2.5" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="560" fill="#1a1a2e" rx="10"/>
+
+  <!-- Title -->
+  <text x="300" y="32" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700" letter-spacing="0.5">MCP JOINT — AXIAL CROSS-SECTION</text>
+  <text x="300" y="50" text-anchor="middle" fill="#8899aa" font-size="10">Short-axis view · Dorsal at top · 3rd finger</text>
+
+  <!-- Orientation -->
+  <text x="18" y="280" fill="#556677" font-size="11" font-weight="600">U<tspan dy="11" dx="-6">L</tspan><tspan dy="11" dx="-5">N</tspan><tspan dy="11" dx="-6">A</tspan><tspan dy="11" dx="-5">R</tspan></text>
+  <text x="560" y="268" fill="#556677" font-size="11" font-weight="600">R<tspan dy="11" dx="-6">A</tspan><tspan dy="11" dx="-5">D</tspan><tspan dy="11" dx="-6">I</tspan><tspan dy="11" dx="-6">A</tspan><tspan dy="11" dx="-5">L</tspan></text>
+  <text x="300" y="76" text-anchor="middle" fill="#556677" font-size="11" font-weight="600">D O R S A L</text>
+  <text x="300" y="530" text-anchor="middle" fill="#556677" font-size="11" font-weight="600">V O L A R</text>
+
+  <!-- ═══ METACARPAL HEAD ═══ -->
+  <!-- Articular cartilage halo -->
+  <ellipse cx="300" cy="265" rx="120" ry="118" fill="url(#cartR)" opacity="0.18" stroke="#70b8cc" stroke-width="1"/>
+  <!-- Bone -->
+  <ellipse cx="300" cy="265" rx="108" ry="106" fill="url(#boneR)" stroke="#b8a060" stroke-width="2" filter="url(#softShadow)"/>
+  <!-- Cartilage rim -->
+  <ellipse cx="300" cy="265" rx="114" ry="112" fill="none" stroke="#88ccdd" stroke-width="5" opacity="0.35"/>
+  <text x="300" y="258" text-anchor="middle" fill="#7a6830" font-size="16" font-weight="700">MC</text>
+  <text x="300" y="278" text-anchor="middle" fill="#7a6830" font-size="13">Head</text>
+
+  <!-- ═══ DORSAL PLATE ═══ -->
+  <path d="M178,138 Q300,108 422,138" stroke="#5bb8e8" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M178,138 Q300,115 422,138Z" fill="#5bb8e8" opacity="0.08"/>
+
+  <!-- ═══ ED TENDON (dorsal) ═══ -->
+  <ellipse cx="300" cy="122" rx="20" ry="15" fill="#4a90d9" stroke="#2c5f9e" stroke-width="2" filter="url(#softShadow)"/>
+  <text x="300" y="128" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">ED</text>
+
+  <!-- ═══ SAGITTAL BANDS ═══ -->
+  <!-- Radial -->
+  <path d="M320,130 Q440,170 435,270 Q432,345 420,400"
+        stroke="#7ec88b" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.75"/>
+  <!-- Ulnar -->
+  <path d="M280,130 Q160,170 165,270 Q168,345 180,400"
+        stroke="#7ec88b" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- ═══ PROPER COLLATERAL LIGAMENTS ═══ -->
+  <!-- Radial -->
+  <path d="M415,230 Q428,280 415,345"
+        stroke="#e05555" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- Ulnar -->
+  <path d="M185,230 Q172,280 185,345"
+        stroke="#e05555" stroke-width="9" fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- ═══ ACCESSORY COLLATERAL LIGAMENTS ═══ -->
+  <!-- Radial -->
+  <path d="M430,260 Q445,310 435,380"
+        stroke="#e8a44a" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="8,4" opacity="0.75"/>
+  <!-- Ulnar -->
+  <path d="M170,260 Q155,310 165,380"
+        stroke="#e8a44a" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="8,4" opacity="0.75"/>
+
+  <!-- ═══ PALMAR PLATE ═══ -->
+  <path d="M175,410 Q300,445 425,410" stroke="#3fb950" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M175,410 Q300,450 425,410Z" fill="#3fb950" opacity="0.1"/>
+
+  <!-- ═══ A1 PULLEY ═══ -->
+  <path d="M248,425 Q300,472 352,425" stroke="#c084d9" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- ═══ FLEXOR TENDONS ═══ -->
+  <!-- FDP (deep) -->
+  <ellipse cx="300" cy="460" rx="18" ry="14" fill="#b85525" stroke="#8a3515" stroke-width="1.8" filter="url(#softShadow)"/>
+  <text x="300" y="465" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">FDP</text>
+  <!-- FDS (split, flanking) -->
+  <ellipse cx="265" cy="445" rx="14" ry="11" fill="#d07848" stroke="#a05530" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="265" y="450" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">FDS</text>
+  <ellipse cx="335" cy="445" rx="14" ry="11" fill="#d07848" stroke="#a05530" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="335" y="450" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">FDS</text>
+
+  <!-- ═══ DTMCL ═══ -->
+  <line x1="60" y1="420" x2="175" y2="408" stroke="#e0c060" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <line x1="425" y1="408" x2="540" y2="420" stroke="#e0c060" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- ═══ DIGITAL NEUROVASCULAR BUNDLES ═══ -->
+  <!-- Ulnar side -->
+  <circle cx="150" cy="430" r="8" fill="#e03030" stroke="#a01515" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="150" y="434" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">A</text>
+  <circle cx="132" cy="418" r="7" fill="#f0d040" stroke="#c0a020" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="132" y="422" text-anchor="middle" fill="#333" font-size="7" font-weight="700">N</text>
+  <!-- Radial side -->
+  <circle cx="450" cy="430" r="8" fill="#e03030" stroke="#a01515" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="450" y="434" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">A</text>
+  <circle cx="468" cy="418" r="7" fill="#f0d040" stroke="#c0a020" stroke-width="1.5" filter="url(#softShadow)"/>
+  <text x="468" y="422" text-anchor="middle" fill="#333" font-size="7" font-weight="700">N</text>
+
+  <!-- ═══ LABELS ═══ -->
+  <!-- ED -->
+  <line x1="300" y1="107" x2="300" y2="86" stroke="#789" stroke-width="0.8"/>
+  <text x="300" y="82" text-anchor="middle" fill="#4a90d9" font-size="11" font-weight="600">ED Tendon</text>
+
+  <!-- Dorsal plate -->
+  <line x1="370" y1="120" x2="475" y2="95" stroke="#789" stroke-width="0.8"/>
+  <text x="478" y="92" fill="#5bb8e8" font-size="10" font-weight="600">Dorsal Plate</text>
+
+  <!-- Sagittal band R -->
+  <line x1="440" y1="195" x2="500" y2="170" stroke="#789" stroke-width="0.8"/>
+  <text x="503" y="166" fill="#7ec88b" font-size="10" font-weight="600">Sagittal Band</text>
+
+  <!-- Sagittal band U -->
+  <line x1="160" y1="195" x2="82" y2="170" stroke="#789" stroke-width="0.8"/>
+  <text x="80" y="166" text-anchor="end" fill="#7ec88b" font-size="10" font-weight="600">Sagittal Band</text>
+
+  <!-- Proper collateral R -->
+  <line x1="425" y1="285" x2="503" y2="272" stroke="#789" stroke-width="0.8"/>
+  <text x="506" y="268" fill="#e05555" font-size="10" font-weight="600">Proper</text>
+  <text x="506" y="281" fill="#e05555" font-size="10" font-weight="600">Collateral Lig</text>
+
+  <!-- Accessory collateral R -->
+  <line x1="445" y1="330" x2="506" y2="322" stroke="#789" stroke-width="0.8"/>
+  <text x="509" y="318" fill="#e8a44a" font-size="10" font-weight="600">Accessory</text>
+  <text x="509" y="331" fill="#e8a44a" font-size="10" font-weight="600">Collateral Lig</text>
+
+  <!-- Palmar plate -->
+  <line x1="300" y1="445" x2="300" y2="500" stroke="#789" stroke-width="0.8"/>
+  <text x="300" y="513" text-anchor="middle" fill="#3fb950" font-size="11" font-weight="600">Palmar Plate</text>
+
+  <!-- A1 pulley -->
+  <line x1="340" y1="458" x2="410" y2="480" stroke="#789" stroke-width="0.8"/>
+  <text x="413" y="478" fill="#c084d9" font-size="10" font-weight="600">A1 Pulley</text>
+
+  <!-- DTMCL -->
+  <text x="58" y="440" text-anchor="end" fill="#e0c060" font-size="9" font-weight="600">DTMCL</text>
+  <text x="542" y="440" fill="#e0c060" font-size="9" font-weight="600">DTMCL</text>
+
+  <!-- NV bundle labels -->
+  <text x="90" y="450" text-anchor="end" fill="#8899aa" font-size="8">Digital N &amp; A</text>
+  <text x="510" y="450" fill="#8899aa" font-size="8">Digital N &amp; A</text>
+
+  <!-- Attribution -->
+  <text x="300" y="552" text-anchor="middle" fill="#445566" font-size="7">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

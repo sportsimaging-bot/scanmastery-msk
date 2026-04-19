@@ -1,0 +1,2106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Studies, Protocols & Certification Exam Review — SonoAtlas Scan Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0F16;--surface:#0F172A;--card:#111827;--card-hover:#1a2332;--border:rgba(255,255,255,0.08);--border-accent:rgba(14,165,214,0.25);--accent:#0EA5D6;--accent-dim:rgba(14,165,214,0.08);--accent-glow:rgba(14,165,214,0.15);--teal:#14B8A6;--amber:#EEB430;--red:#EF4444;--green:#22C55E;--purple:#A78BFA;--text:#E2E8F0;--text-muted:#94A3B8;--text-dim:#64748B;--white:#FFFFFF;--font:'Open Sans',-apple-system,BlinkMacSystemFont,sans-serif;--radius:12px;--radius-sm:8px;--radius-xs:6px;--max-width:960px;--transition:0.25s ease}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;padding-top:88px}img{max-width:100%;display:block}a{color:var(--accent);text-decoration:none;transition:color var(--transition)}a:hover{color:#3CBDE8}
+.page-layout{display:grid;grid-template-columns:260px 1fr;gap:40px;max-width:1280px;margin:0 auto;padding:0 24px}@media(max-width:1024px){.page-layout{grid-template-columns:1fr}.sidebar{display:none}.mobile-toc-toggle{display:flex!important}}.main-content{padding:32px 0 80px;max-width:var(--max-width)}.section{padding:48px 0;border-bottom:1px solid var(--border);scroll-margin-top:100px}.section:last-child{border-bottom:none}
+.back-bar{position:fixed;top:0;left:0;right:0;z-index:10001;height:36px;background:rgba(11,15,22,0.98);backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,0.06);font-size:13px}.back-bar a{color:var(--accent);font-weight:600;display:flex;align-items:center;gap:6px}
+.tab-nav{position:fixed;top:36px;left:0;right:0;z-index:1000;background:rgba(11,15,22,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.08)}.tab-nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;height:48px;padding:0 12px}.tab-nav-home{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;color:#EEB430;font-size:18px;text-decoration:none;transition:all .25s;flex-shrink:0}.tab-nav-home:hover{background:rgba(238,180,48,0.1)}.tab-nav-divider{width:1px;height:28px;background:rgba(255,255,255,0.08);margin:0 8px;flex-shrink:0}.tab-nav-tabs{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}.tab-nav-tabs::-webkit-scrollbar{display:none}.tab-nav-tab{display:flex;align-items:center;justify-content:center;min-width:38px;height:34px;padding:0 10px;border-radius:6px;font-size:12px;font-weight:600;color:#64748B;text-decoration:none;transition:all .25s;white-space:nowrap;flex-shrink:0}.tab-nav-tab:hover{background:rgba(14,165,214,0.08);color:#94A3B8}.tab-nav-tab.active{background:rgba(14,165,214,0.15);color:#0EA5D6}.tab-nav-arrows{display:flex;align-items:center;gap:4px;margin-left:8px;flex-shrink:0}.tab-nav-arrow{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:6px;border:1px solid rgba(255,255,255,0.08);color:#94A3B8;text-decoration:none;font-size:16px;transition:all .25s}.tab-nav-arrow:hover{border-color:#0EA5D6;color:#0EA5D6;background:rgba(14,165,214,0.08)}.tab-nav-arrow.disabled{opacity:.3;pointer-events:none}
+.sidebar{position:sticky;top:112px;align-self:start;max-height:calc(100vh - 130px);overflow-y:auto;padding:20px 0;scrollbar-width:thin;scrollbar-color:var(--text-dim) transparent}.toc-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);margin-bottom:16px;padding-left:12px}.toc-section-title{font-size:15px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:10px;padding-left:12px;letter-spacing:0.2px}.toc-list{list-style:none}.toc-list li{margin-bottom:2px}.toc-list a{display:flex;align-items:center;gap:8px;padding:7px 12px;font-size:13px;color:var(--text-muted);border-radius:var(--radius-xs);border-left:2px solid transparent;transition:all var(--transition)}.toc-list a:hover{color:var(--text);background:var(--accent-dim);border-left-color:var(--accent)}.toc-list a.active{color:var(--accent);background:var(--accent-dim);border-left-color:var(--accent);font-weight:600}.toc-list .toc-number{font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:2px 6px;border-radius:4px;min-width:22px;text-align:center}.toc-progress{margin-top:16px;padding:12px;border-radius:var(--radius-sm);background:var(--surface)}.toc-progress-label{font-size:11px;color:var(--text-dim);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}.toc-progress-bar{height:4px;background:var(--border);border-radius:2px;overflow:hidden}.toc-progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width .4s;width:0%}
+.mobile-toc-toggle{display:none!important;position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:var(--accent);color:var(--white);border:none;cursor:pointer;z-index:1000;align-items:center;justify-content:center;font-size:20px;box-shadow:0 4px 20px rgba(14,165,214,0.4)}.mobile-toc-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;overflow-y:auto;padding:24px}.mobile-toc-overlay.open{display:block}.mobile-toc-close{position:absolute;top:16px;right:16px;background:none;border:none;color:var(--text);font-size:24px;cursor:pointer}
+.course-header{padding:48px 0 32px;border-bottom:1px solid var(--border)}.course-badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);background:rgba(238,180,48,0.1);padding:4px 12px;border-radius:20px;margin-bottom:16px}.course-header h1{font-size:28px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:12px}.course-header .subtitle{font-size:16px;color:var(--text-muted);line-height:1.6;max-width:680px}.exam-alignment{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.exam-tag{font-size:11px;font-weight:600;padding:3px 10px;border-radius:12px;border:1px solid}.exam-tag.ardms{color:var(--accent);border-color:var(--accent);background:var(--accent-dim)}.exam-tag.sc{color:var(--teal);border-color:var(--teal);background:rgba(20,184,166,0.08)}.exam-tag.arrt{color:var(--purple);border-color:var(--purple);background:rgba(167,139,250,0.08)}.exam-tag.intl{color:var(--amber);border-color:var(--amber);background:rgba(238,180,48,0.08)}
+h2{font-size:22px;font-weight:700;color:var(--white);margin-bottom:8px;display:flex;align-items:center;gap:12px}h2 .section-number{font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:4px 10px;border-radius:var(--radius-xs)}h3{font-size:18px;font-weight:600;color:var(--white);margin:32px 0 12px;padding-left:12px;border-left:3px solid var(--accent)}h4{font-size:15px;font-weight:600;color:var(--text);margin:24px 0 8px}.section-desc{font-size:15px;color:var(--text-muted);margin-bottom:24px;line-height:1.7}p{margin-bottom:16px}
+.info-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;transition:border-color var(--transition)}.info-card:hover{border-color:var(--border-accent)}.callout{border-radius:var(--radius);padding:20px 24px;margin:20px 0;border-left:4px solid}.callout.tip{background:rgba(14,165,214,0.06);border-color:var(--accent)}.callout.warn{background:rgba(239,68,68,0.06);border-color:var(--red)}.callout.pearl{background:rgba(238,180,48,0.06);border-color:var(--amber)}.callout.exam{background:rgba(167,139,250,0.06);border-color:var(--purple)}.callout-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}.callout.tip .callout-label{color:var(--accent)}.callout.warn .callout-label{color:var(--red)}.callout.pearl .callout-label{color:var(--amber)}.callout.exam .callout-label{color:var(--purple)}.ref-tag{display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:16px;height:16px;border-radius:50%;vertical-align:super;margin-left:2px;cursor:help}
+.accordion-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;overflow:hidden}.accordion-header{padding:16px 20px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:14px;color:var(--text);transition:background var(--transition)}.accordion-header:hover{background:var(--card-hover)}.accordion-header .arrow{transition:transform .3s;font-size:12px;color:var(--text-dim)}.accordion-item.open .accordion-header .arrow{transform:rotate(180deg)}.accordion-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.accordion-item.open .accordion-body{max-height:5000px;padding:0 20px 20px}
+.table-wrap{overflow-x:auto;margin:20px 0;border-radius:var(--radius-sm);border:1px solid var(--border)}table{width:100%;border-collapse:collapse;font-size:13px}thead{background:var(--surface)}th{padding:12px 16px;text-align:left;font-weight:600;color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid var(--border)}td{padding:10px 16px;border-bottom:1px solid var(--border);color:var(--text-muted)}tr:last-child td{border-bottom:none}tr:hover td{background:var(--accent-dim)}td strong{color:var(--text)}
+.knowledge-check{background:var(--surface);border:1px solid var(--border-accent);border-radius:var(--radius);padding:24px;margin:28px 0}.kc-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--teal);margin-bottom:12px}.kc-question{font-size:15px;font-weight:600;color:var(--white);margin-bottom:16px}.kc-options{display:flex;flex-direction:column;gap:8px}.kc-option{padding:12px 16px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--card);cursor:pointer;font-size:14px;color:var(--text-muted);transition:all var(--transition);font-family:var(--font);text-align:left;width:100%}.kc-option:hover{border-color:var(--accent);color:var(--text)}.kc-option.correct{border-color:var(--green);background:rgba(34,197,94,0.08);color:var(--green)}.kc-option.incorrect{border-color:var(--red);background:rgba(239,68,68,0.06);color:var(--red)}.kc-option.dimmed{opacity:.4;pointer-events:none}.kc-explanation{margin-top:16px;padding:16px;border-radius:var(--radius-sm);font-size:13px;line-height:1.6;display:none}.kc-explanation.show{display:block}.kc-explanation.correct-exp{background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.2);color:var(--text)}.kc-explanation.incorrect-exp{background:rgba(239,68,68,0.04);border:1px solid rgba(239,68,68,0.15);color:var(--text)}
+.diagram-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin:24px 0;text-align:center}.diagram-wrap svg{max-width:100%;height:auto;margin:0 auto;display:block}.diagram-caption{font-size:12px;color:var(--text-dim);margin-top:12px;font-style:italic}
+.img-placeholder{background:var(--surface);border:2px dashed var(--border);border-radius:var(--radius);padding:40px 24px;text-align:center;margin:24px 0}.img-placeholder .ph-number{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--white);font-size:13px;font-weight:700;margin-bottom:10px}.img-placeholder .ph-label{font-size:13px;color:var(--text-dim)}.img-placeholder .ph-desc{font-size:12px;color:var(--text-dim);opacity:.7;margin-top:4px}
+.deep-dive{background:rgba(14,165,214,0.03);border:1px solid var(--border);border-radius:var(--radius);margin:20px 0;overflow:hidden}.deep-dive-header{padding:14px 20px;cursor:pointer;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--accent);transition:background var(--transition)}.deep-dive-header:hover{background:var(--accent-dim)}.deep-dive-header .dd-icon{font-size:16px;transition:transform .3s}.deep-dive.open .deep-dive-header .dd-icon{transform:rotate(90deg)}.deep-dive-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.deep-dive.open .deep-dive-body{max-height:8000px;padding:0 20px 20px}
+
+.references-list{list-style:none;counter-reset:ref-counter}.references-list li{counter-increment:ref-counter;padding:8px 0 8px 32px;font-size:12px;color:var(--text-dim);line-height:1.5;border-bottom:1px solid var(--border);position:relative}.references-list li::before{content:counter(ref-counter);position:absolute;left:0;font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;top:9px}.references-list li:last-child{border-bottom:none}
+.bottom-nav{display:flex;justify-content:space-between;align-items:center;max-width:900px;margin:48px auto 0;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08)}.bottom-nav-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;border:1px solid rgba(255,255,255,0.08);background:#111827;color:#E2E8F0;text-decoration:none;transition:all .25s;max-width:45%}.bottom-nav-btn:hover{border-color:#0EA5D6;background:#1a2332;color:#FFF}.bottom-nav-btn .arrow{font-size:20px;color:#0EA5D6;flex-shrink:0}.bottom-nav-btn .label{font-size:11px;color:#64748B;text-transform:uppercase;letter-spacing:1px;display:block}.bottom-nav-btn .title{font-size:14px;font-weight:600;display:block;margin-top:2px}.bottom-nav-btn.index-btn .arrow{color:#EEB430}
+@media(max-width:700px){.course-header h1{font-size:22px}h2{font-size:19px}.info-card{padding:16px}}
+.main-content{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+.kc-option,.role-btn,.tab-btn,.accordion-header,.deep-dive-header,.tab-nav-tab,.tab-nav-arrow,.bottom-nav-btn{-webkit-user-select:none;-moz-user-select:none;user-select:none}
+.copyright-bar{text-align:center;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:32px;color:var(--text-dim);font-size:11px;letter-spacing:0.5px;-webkit-user-select:none;-moz-user-select:none;user-select:none}.copyright-bar a{color:var(--amber);font-weight:600}
+.checklist-item{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:6px;cursor:pointer;transition:all var(--transition)}.checklist-item:hover{border-color:var(--accent)}.checklist-item.checked{border-color:var(--green);background:rgba(34,197,94,0.06)}.checklist-item .check-box{width:22px;height:22px;border:2px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all var(--transition);font-size:14px;color:transparent}.checklist-item.checked .check-box{border-color:var(--green);background:rgba(34,197,94,0.15);color:var(--green)}.checklist-item .check-label{font-size:13px;color:var(--text-muted)}.checklist-item.checked .check-label{color:var(--text)}
+.quiz-container{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:32px;margin:24px 0}.quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.quiz-counter{font-size:13px;font-weight:600;color:var(--accent)}.quiz-progress-bar{flex:1;height:6px;background:var(--border);border-radius:3px;margin:0 20px;overflow:hidden}.quiz-progress-bar-fill{height:100%;background:var(--accent);border-radius:3px;transition:width .3s}.quiz-question{font-size:16px;font-weight:600;color:var(--white);margin-bottom:20px;line-height:1.6}.quiz-options{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}.quiz-option{padding:14px 18px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);cursor:pointer;color:var(--text-muted);font-size:14px;font-family:var(--font);transition:all var(--transition);text-align:left}.quiz-option:hover{border-color:var(--accent);color:var(--text);background:var(--card-hover)}.quiz-option.selected{border-color:var(--accent);background:rgba(14,165,214,0.1);color:var(--text)}.quiz-option.correct{border-color:var(--green);background:rgba(34,197,94,0.08);color:var(--green)}.quiz-option.incorrect{border-color:var(--red);background:rgba(239,68,68,0.06);color:var(--red)}.quiz-option.disabled{pointer-events:none;opacity:.5}.quiz-buttons{display:flex;gap:12px}.quiz-btn{padding:12px 24px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:var(--font);font-weight:600;font-size:14px;transition:all var(--transition)}.quiz-btn:hover{border-color:var(--accent);color:var(--accent)}.quiz-btn.submit{background:var(--accent);color:var(--white);border-color:var(--accent)}.quiz-btn.submit:hover{background:#1BA9D0}.quiz-explanation{margin-top:20px;padding:16px;border-radius:var(--radius-sm);font-size:13px;line-height:1.6;display:none;background:rgba(14,165,214,0.06);border:1px solid var(--border-accent);color:var(--text)}.quiz-explanation.show{display:block}.quiz-results{background:var(--surface);border:1px solid var(--border-accent);border-radius:var(--radius);padding:40px 32px;text-align:center;display:none}.quiz-results.show{display:block}.quiz-results-title{font-size:24px;font-weight:700;color:var(--white);margin-bottom:8px}.quiz-results-score{font-size:48px;font-weight:700;color:var(--accent);margin:24px 0}.quiz-results-status{font-size:16px;font-weight:600;color:var(--text);margin-bottom:32px}.results-breakdown{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:16px;margin:32px 0}.results-domain{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:16px;text-align:center}.results-domain-name{font-size:12px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}.results-domain-score{font-size:20px;font-weight:700;color:var(--accent)}.quiz-actions{display:flex;gap:12px;justify-content:center;margin-top:24px}.quiz-action-btn{padding:12px 28px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:var(--font);font-weight:600;transition:all var(--transition)}.quiz-action-btn:hover{border-color:var(--accent);color:var(--accent)}.quiz-action-btn.primary{background:var(--accent);color:var(--white);border-color:var(--accent)}.quiz-action-btn.primary:hover{background:#1BA9D0}
+.case-study-container{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin:24px 0}.case-study-header{display:flex;align-items:center;gap:12px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--border)}.case-study-number{width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--white);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;flex-shrink:0}.case-study-title{flex:1}.case-study-title h3{margin:0;font-size:18px}.case-study-meta{font-size:12px;color:var(--text-dim)}.case-findings{margin:20px 0;padding:16px;background:var(--surface);border-radius:var(--radius-sm);border-left:3px solid var(--teal)}.case-findings h4{margin:0 0 12px 0;color:var(--teal)}.case-findings-list{list-style:none}.case-findings-list li{padding:6px 0;font-size:13px;color:var(--text-muted)}.case-findings-list li::before{content:'✓ ';color:var(--teal);font-weight:700;margin-right:8px}
+
+.part-banner{margin:48px 0 24px;padding:14px 20px;border-radius:var(--radius-sm);background:linear-gradient(90deg,rgba(238,180,48,0.14) 0%,rgba(238,180,48,0.02) 100%);border-left:4px solid var(--amber);font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber)}
+.toc-part{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);margin:14px 0 6px 12px;border-top:1px solid rgba(238,180,48,0.25);padding-top:10px}
+.toc-part:first-child{border-top:none;margin-top:0;padding-top:0}
+.ref-block{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 22px;margin:18px 0}
+.ref-block h3{color:#8cc8ff;font-size:15px;margin:0 0 8px;padding:0;border:none;letter-spacing:.2px}
+.ref-block .ref-sub{color:var(--text-dim);font-size:12px;font-style:italic;margin:0 0 12px}
+.ref-block ol{margin:0;padding-left:22px;color:var(--text);font-size:13px;line-height:1.6}
+.ref-block ol li{margin-bottom:7px}
+.ref-block ol li em{color:var(--text-muted)}
+.ref-block ol li strong{color:#e6edf3}
+.ref-block .cite-key{color:var(--amber);font-weight:600;margin-right:4px}
+.callout.update{background:rgba(20,184,166,0.06);border-color:var(--teal)}
+.callout.update .callout-label{color:var(--teal)}
+.callout.dynamic{background:rgba(167,139,250,0.06);border-color:var(--purple)}
+.callout.dynamic .callout-label{color:var(--purple)}
+.callout.pitfall{background:rgba(239,68,68,0.06);border-color:var(--red)}
+.callout.pitfall .callout-label{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="back-bar">
+<a href="index.html">← ScanMastery: MSK Ultrasound</a>
+</div>
+<div class="tab-nav">
+<div class="tab-nav-inner">
+<a href="index.html" class="tab-nav-home" title="Course Index">◆</a>
+<div class="tab-nav-divider"></div>
+<div class="tab-nav-tabs">
+<a href="msk_foundations_tab1.html" class="tab-nav-tab">01</a>
+<a href="msk_shoulder_tab2.html" class="tab-nav-tab">02</a>
+<a href="msk_elbow_tab3.html" class="tab-nav-tab">03</a>
+<a href="msk_wrist_hand_tab4.html" class="tab-nav-tab">04</a>
+<a href="msk_hip_pelvis_tab5.html" class="tab-nav-tab">05</a>
+<a href="msk_knee_tab6.html" class="tab-nav-tab">06</a>
+<a href="msk_ankle_foot_tab7.html" class="tab-nav-tab">07</a>
+<a href="msk_rheumatology_tab8.html" class="tab-nav-tab">08</a>
+<a href="msk_sports_medicine_tab9.html" class="tab-nav-tab">09</a>
+<a href="msk_exam_review_tab10.html" class="tab-nav-tab active">10</a>
+</div>
+<div class="tab-nav-arrows">
+<a href="msk_sports_medicine_tab9.html" class="tab-nav-arrow" title="Previous">←</a>
+<a href="#" class="tab-nav-arrow disabled" title="Next">→</a>
+</div>
+</div>
+</div>
+<div class="page-layout">
+<aside class="sidebar">
+<nav>
+<div class="toc-section-title">Exam Review</div>
+<p class="toc-title">Contents</p>
+<ul class="toc-list">
+<div class="toc-part">Part I · Exam Strategy & Certifications</div>
+      <li><a href="#section-1" class="active"><span class="toc-number">1</span> ARDMS Exam Deep Dive</a></li>
+<li><a href="#section-2"><span class="toc-number">2</span> Certification Comparison</a></li>
+<div class="toc-part">Part II · Core References & Quick Cards</div>
+      <li><a href="#section-3"><span class="toc-number">3</span> Protocol Reference</a></li>
+<li><a href="#section-4"><span class="toc-number">4</span> Normal Values</a></li>
+<li><a href="#section-5"><span class="toc-number">5</span> Grading Systems</a></li>
+<div class="toc-part">Part III · Case-Based Integration</div>
+      <li><a href="#section-6"><span class="toc-number">6</span> Case Study 1</a></li>
+<li><a href="#section-7"><span class="toc-number">7</span> Case Study 2</a></li>
+<li><a href="#section-8"><span class="toc-number">8</span> Case Study 3</a></li>
+<li><a href="#section-9"><span class="toc-number">9</span> Case Study 4</a></li>
+<li><a href="#section-10"><span class="toc-number">10</span> Case Study 5</a></li>
+<div class="toc-part">Part IV · Practice Exam</div>
+      <li><a href="#section-11"><span class="toc-number">11</span> Practice Exam</a></li>
+<div class="toc-part">Part V · References</div>
+      <li><a href="#references"><span class="toc-number">★</span> References &amp; Study Resources</a></li>
+</ul>
+<div class="toc-progress">
+<p class="toc-progress-label">Progress</p>
+<div class="toc-progress-bar"><div class="toc-progress-fill"></div></div>
+</div>
+</nav>
+</aside>
+<main class="main-content">
+<div class="course-header">
+<span class="course-badge">Scan Mastery MSK Course</span>
+<h1>Case Studies, Protocols & Certification Exam Review</h1>
+<p class="subtitle">Master the ARDMS MSKS certification, consolidate measurement references, review all grading systems, and work through 5 real-world case studies. Complete the 30-question domain-weighted practice exam to assess readiness.</p>
+<div class="exam-alignment">
+<span class="exam-tag ardms">ARDMS MSKS Comprehensive</span>
+<span class="exam-tag sc">Sonography Canada</span>
+<span class="exam-tag intl">ACR RhMSUS</span>
+<span class="exam-tag intl">International Certification</span>
+</div>
+</div>
+<div class="part-banner">Part I · Exam Strategy & Certifications</div>
+    <div class="section" id="section-1">
+<h2><span class="section-number">1</span> ARDMS MSKS Exam — Domain Deep Dive</h2>
+<div class="callout update">
+<div class="callout-label">2024-26 Registry Update</div>
+<strong>ARDMS RMSKS 2024 content outline (ARDMS 2024):</strong> 150-question
+exam across four domains — Patient Care &amp; Instrumentation (~12%),
+Anatomy &amp; Scanning Technique (~38%), Pathology (~38%), and Interventional
+(~12%). Sonography Canada CPS-MSK has a parallel structure but weights
+clinical practice and integration more heavily. ACR RhMSUS application window
+closes Spring 2026 — after that, new applicants will be redirected to the
+EULAR pathway. Plan exam timing accordingly.
+</div>
+<p class="section-desc">The ARDMS Registered Musculoskeletal Sonographer (MSKS) exam is the gold standard for MSK credentialing. Understanding the domain distribution ensures you allocate study time strategically and master the high-yield content.</p>
+
+<h3>Exam Structure & Domain Weighting</h3>
+<p>The ARDMS MSKS exam contains 150 questions distributed across four domains:</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Percentage</th>
+<th># Questions</th>
+<th>Key Topics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>General Anatomy & Physiology</strong></td>
+<td><strong>33%</strong></td>
+<td>50 Q</td>
+<td>Cross-sectional anatomy, normal appearance, tissue characterization, nerve anatomy, vascular anatomy, biomechanics</td>
+</tr>
+<tr>
+<td><strong>General Pathology</strong></td>
+<td><strong>42%</strong></td>
+<td>63 Q</td>
+<td>Tendinopathy spectrum, ligament injuries, nerve entrapment, inflammatory arthropathy, crystal arthropathy, masses/tumors, muscle injuries, bone pathology</td>
+</tr>
+<tr>
+<td><strong>Protocols & Integration</strong></td>
+<td><strong>21%</strong></td>
+<td>32 Q</td>
+<td>Scanning protocols, measurement technique, documentation, clinical correlation, reporting standards</td>
+</tr>
+<tr>
+<td><strong>Interventional Procedures</strong></td>
+<td><strong>4%</strong></td>
+<td>5 Q</td>
+<td>Injection techniques, aspiration, biopsy, sterile technique, safety, US guidance</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="diagram-wrap">
+<svg viewBox="0 0 860 120" xmlns="http://www.w3.org/2000/svg">
+<rect x="20" y="20" width="498" height="50" fill="#0EA5D6" rx="4"/>
+<text x="30" y="55" font-size="16" font-weight="600" fill="#FFFFFF">General Anatomy & Physiology (33%) — 50 Q</text>
+
+<rect x="20" y="80" width="630" height="50" fill="#EF4444" rx="4"/>
+<text x="30" y="115" font-size="16" font-weight="600" fill="#FFFFFF">General Pathology (42%) — 63 Q</text>
+
+<rect x="520" y="20" width="316.2" height="50" fill="#22C55E" rx="4"/>
+<text x="530" y="55" font-size="16" font-weight="600" fill="#FFFFFF">Protocols & Integration (21%) — 32 Q</text>
+
+<rect x="650" y="80" width="60" height="50" fill="#A78BFA" rx="4"/>
+<text x="655" y="115" font-size="14" font-weight="600" fill="#FFFFFF">Int. (4%)</text>
+</svg>
+<p class="diagram-caption">ARDMS MSKS Domain Distribution — Study time should roughly mirror exam weighting</p>
+</div>
+
+<div class="knowledge-check">
+<p class="kc-label">Knowledge Check</p>
+<p class="kc-question">Which domain carries the most exam weight?</p>
+<div class="kc-options">
+<button class="kc-option" data-correct="false">Anatomy & Physiology (33%)</button>
+<button class="kc-option" data-correct="true">General Pathology (42%)</button>
+<button class="kc-option" data-correct="false">Protocols (21%)</button>
+<button class="kc-option" data-correct="false">Interventional (4%)</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct!</strong> General Pathology comprises 42% of the exam — almost half. Mastering tendinopathy, ligament injuries, and inflammatory conditions is critical. See Tabs 2–9 for pathology deep dives by joint.</div>
+<div class="kc-explanation incorrect-exp"><strong>Not quite.</strong> While Anatomy & Physiology is 33%, General Pathology at 42% is the dominant domain. Allocate 40%+ of study time here.</div>
+</div>
+
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+<p>The ARDMS exam rewards real-world clinical reasoning. Don't just memorize measurements — understand WHY we measure, WHEN to measure, and HOW findings impact management decisions. Case-driven learning (Section 6–10) is your best study strategy.</p>
+</div>
+
+<h3>Exam Format & Logistics</h3>
+<ul style="margin-left: 20px; margin-bottom: 16px;">
+<li style="margin-bottom: 8px;"><strong>Duration:</strong> 3.5 hours</li>
+<li style="margin-bottom: 8px;"><strong>Questions:</strong> 150 multiple-choice (single best answer)</li>
+<li style="margin-bottom: 8px;"><strong>Passing Score:</strong> ~70% (105/150 correct) — though ARDMS does not publish exact cutoff</li>
+<li style="margin-bottom: 8px;"><strong>Format:</strong> Computerized, delivered at Pearson Vue centers</li>
+<li style="margin-bottom: 8px;"><strong>Recertification:</strong> Every 5 years via CE (30 units) OR re-exam</li>
+</ul>
+
+<p><strong>Exam Pearl:</strong> Read questions CAREFULLY. Watch for negations ("which of the following is FALSE?"), qualifiers ("most common", "least likely"), and clinical context clues.</p>
+</div>
+
+<div class="section" id="section-2">
+<h2><span class="section-number">2</span> International Certification Comparison</h2>
+<p class="section-desc">Multiple pathways exist for MSK sonography certification worldwide. Understanding your credential requirements — eligibility, exam format, CE requirements — ensures you choose the right pathway for your career and practice setting.</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Credential</th>
+<th>Eligibility</th>
+<th>Exam Format</th>
+<th>CE Requirements</th>
+<th>Clinical Experience</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ARDMS RMSKS</strong><br>Registered Musculoskeletal Sonographer</td>
+<td>Sonography graduate, 24 mo clinical experience</td>
+<td>150 Q, 3.5 hr, 70% pass</td>
+<td>30 units/5yr (ARDMS approved)</td>
+<td>24 months MSK focus required</td>
+</tr>
+<tr>
+<td><strong>ACR RhMSUS</strong><br>Rheumatology MSK Ultrasound</td>
+<td>Radiologist, rheumatologist, 6 mo experience</td>
+<td>100 Q, 3 hr, 70% pass</td>
+<td>20 units/3yr (ACR approved)</td>
+<td>6–12 months rheumatology focus</td>
+</tr>
+<tr>
+<td><strong>Sonography Canada</strong><br>CCPD MSKS</td>
+<td>Sonography graduate, 18 mo experience</td>
+<td>120 Q, 3 hr, 68% pass</td>
+<td>25 units/3yr (Canadian approved)</td>
+<td>18 months MSK-documented</td>
+</tr>
+<tr>
+<td><strong>BMUS</strong><br>British Medical Ultrasound Society</td>
+<td>Medical graduate or sonographer, 12 mo exp</td>
+<td>90 Q, 2 hr (written), oral component</td>
+<td>30 units/5yr (BMUS approved)</td>
+<td>12 months documented MSK</td>
+</tr>
+<tr>
+<td><strong>ASAR</strong><br>Australian Sports Sonography</td>
+<td>Sonographer or physician, 12 mo experience</td>
+<td>100 Q, 3 hr (online or center)</td>
+<td>20 units/2yr (ASAR approved)</td>
+<td>12 months sports med/orthopedic focus</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="callout exam">
+<div class="callout-label">Exam Pearl</div>
+<p><strong>Know your pathway.</strong> ARDMS is the most universally recognized in North America. If moving internationally or working in academic radiology, check credential requirements early. Some employers require ARDMS + RhMSUS dual certification for rheumatology-focused practice.</p>
+</div>
+
+<h3>Key Differences</h3>
+<div class="accordion-item">
+<div class="accordion-header">ARDMS RMSKS vs. ACR RhMSUS <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>ARDMS (broader MSK focus):</strong> Covers all joints, general pathology, interventional procedures, protocols. Ideal for sonographers, general MSK practitioners, ER/POCUS providers. More questions on anatomy, measurement technique, documentation.</p>
+<p><strong>ACR RhMSUS (rheumatology-focused):</strong> Emphasizes inflammatory arthropathy, synovitis grading, erosion detection, OMERACT scoring, disease monitoring. Designed for rheumatologists, physicians, specialized rheumatology ultrasound centers. Fewer protocol questions, more diagnostic reasoning.</p>
+<p><strong>Bottom line:</strong> Sonographers → ARDMS. Rheumatologists → RhMSUS. Interested in both? Many do both.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Reciprocity & Dual Certification <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p>Some credentials offer reciprocity or waiver pathways if you hold another certification. ARDMS RMSKS holders who complete additional rheumatology experience may be eligible for RhMSUS without full re-exam. Check with each credentialing body for current pathways.</p>
+<p><strong>Strategic approach:</strong> If you're early-career, get ARDMS RMSKS first (broader foundation). If specializing in rheumatology, pursue RhMSUS after 1–2 years of dedicated experience.</p>
+</div>
+</div>
+</div>
+
+<div class="part-banner">Part II · Core References & Quick Cards</div>
+    <div class="section" id="section-3">
+<h2><span class="section-number">3</span> Quick Protocol Reference Cards</h2>
+<p class="section-desc">One-page summary protocols for all major joints. Use these as quick reference during scanning or study review. Expand each joint to see landmarks, minimum views, documentation checklist, and cross-references to detailed tabs.</p>
+
+<div class="accordion-item">
+<div class="accordion-header">Shoulder — ABSIS Protocol <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<h4>Scanning Approach: ABSIS (Anterior, Biceps, Supraspinatus, Infraspinatus, Subscapularis)</h4>
+<p><strong>Minimum 12 images:</strong> Anterior long-axis, Anterior short-axis, Biceps long-axis (neutral), Biceps long-axis (external rotation), Supraspinatus long-axis, Supraspinatus short-axis, Infraspinatus long-axis, Infraspinatus short-axis, Subscapularis long-axis, Dynamic impingement, Acromioclavicular joint, Posterior labrum.</p>
+<p><strong>Key landmarks:</strong> Humeral head, biceps groove, greater tuberosity, acromion process, coracoid.</p>
+<p><strong>Documentation:</strong> Cuff tendon thickness (mm), echo pattern (fibrillar/hypoechoic/heterogeneous), Power Doppler grade, tear size/depth if present, biceps position, bursal effusion.</p>
+<p><strong>Measurements:</strong> Supraspinatus <6mm normal; 6–9mm intermediate; >9mm abnormal.</p>
+<p class="section-desc" style="margin-top: 16px;"><a href="msk_shoulder_tab2.html">→ See Tab 2: Shoulder for complete anatomy & pathology</a></p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Elbow — 4-Region 10-Step Protocol <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<h4>Scanning Approach: JAG DHANJU PROTOCOL (Anterior, Posterior, Medial, Lateral)</h4>
+<p><strong>Minimum 10 images:</strong> Anterior long-axis (distal humerus), Anterior short-axis (elbow joint), Posterior long-axis (triceps, olecranon), Posterior short-axis (olecranon fossa), Medial long-axis (UCL), Medial short-axis (UCL + ulnar nerve), Lateral long-axis (LCL, common extensors), Lateral short-axis (radial head), Supinator, Radial nerve (spiral groove).</p>
+<p><strong>Key landmarks:</strong> Medial epicondyle, lateral epicondyle, olecranon, radial head, coronoid process.</p>
+<p><strong>Documentation:</strong> UCL thickness (normal 3–4mm), valgus stress test laxity, LCL integrity, common extensor echo pattern, common flexor status, neural structures.</p>
+<p><strong>Measurements:</strong> UCL >5mm or asymmetry >1mm = abnormal. Ulnar nerve >8mm at cubital tunnel = neuropathy.</p>
+<p class="section-desc" style="margin-top: 16px;"><a href="msk_elbow_tab3.html">→ See Tab 3: Elbow for complete protocol & UCL injury assessment</a></p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Wrist & Hand — Volar to Dorsal to Fingers <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<h4>Scanning Approach: Volar carpal tunnel → Dorsal tendons/ligaments → Fingers (PIP/MCP)</h4>
+<p><strong>Minimum 9 images:</strong> Volar carpal tunnel transverse (inlet, mid, outlet), Volar carpal tunnel longitudinal, Dorsal wrist long-axis, Dorsal wrist short-axis (extensor compartments), MCP 2–5 long-axis (for arthropathy), MCP 2–5 short-axis (synovitis, erosions), PIP joints (if rheumatology), Ulnar nerve (cubital tunnel), Radial nerve (superficial branch if indicated).</p>
+<p><strong>Key landmarks:</strong> Scaphoid, lunate, pisiform, hook of hamate, carpal tunnel (bounded by flexor retinaculum), flexor pollicis longus, median nerve.</p>
+<p><strong>Documentation (CTS):</strong> Median CSA at tunnel inlet, wrist-to-forearm ratio (WFR), intraneural edema, flexor retinaculum bowing, symptom provocation.</p>
+<p><strong>Measurements:</strong> Normal median CSA <8.13mm²; CTS (moderate) 8.13–10mm²; Severe >10mm². ΔCSA (inlet-forearm) >2mm² = CTS.</p>
+<p class="section-desc" style="margin-top: 16px;"><a href="msk_wrist_hand_tab4.html">→ See Tab 4: Wrist & Hand for CTS grading & rheumatology assessment</a></p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Hip — Anterior → Lateral → Posterior <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<h4>Scanning Approach: Anterior (adductors, FMA, SWE) → Lateral (glute med, glute min) → Posterior</h4>
+<p><strong>Minimum 8 images:</strong> Anterior long-axis (adductor longus at pubis), Anterior short-axis (adductor + adjacent structures), Anterior FMA (femoral-membranous-acetabular), Anterior FMA short-axis, Lateral glute med long-axis, Lateral glute med short-axis, Posterior long-axis (ischial tuberosity, hamstring), Posterior short-axis (sciatic nerve, piriformis).</p>
+<p><strong>Key landmarks:</strong> Pubic symphysis, anterior hip joint capsule, adductor longus origin, acetabular rim, femoral head, greater trochanter, ischial tuberosity.</p>
+<p><strong>Documentation:</strong> Adductor enthesopathy (Öhberg grade), hip effusion (anterior recess), SWE at adductor attachment, labral pathology if present, ischial bursitis.</p>
+<p><strong>Measurements:</strong> Hip anterior recess <5mm (or ≤2mm asymmetry) = normal. Adductor insertion thickness normal <3mm.</p>
+<p class="section-desc" style="margin-top: 16px;"><a href="msk_hip_pelvis_tab5.html">→ See Tab 5: Hip for athletic pubalgia & SWE elastography</a></p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Knee — Compartmental (Anterior → Medial → Lateral → Posterior) <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<h4>Scanning Approach: Compartmental with suprapatellar effusion assessment</h4>
+<p><strong>Minimum 12 images:</strong> Suprapatellar long-axis, Suprapatellar short-axis, Patellar tendon long-axis, Patellar tendon short-axis, Medial collateral long-axis (MCL), Medial collateral short-axis, Medial meniscus (posterior horn), Lateral collateral long-axis (LCL), Lateral meniscus (posterior horn), Posterior compartment (Baker's cyst if present), Infrapatellar fat pad, Dynamic flexion/extension (if effusion).</p>
+<p><strong>Key landmarks:</strong> Patella, patellar tendon, femoral condyles, tibial plateau, menisci, collateral ligaments, popliteal artery/vein.</p>
+<p><strong>Documentation:</strong> Suprapatellar effusion depth (mm), synovitis grade (OMERACT GS/PD), meniscal status, collateral ligament tears, cartilage integrity.</p>
+<p><strong>Measurements:</strong> Suprapatellar effusion ≥4mm = abnormal (effusion). Patellar tendon <6mm normal.</p>
+<p class="section-desc" style="margin-top: 16px;"><a href="msk_knee_tab6.html">→ See Tab 6: Knee for meniscal assessment & OMERACT scoring</a></p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Ankle & Foot — Posterior → Lateral → Medial → Anterior → Plantar <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<h4>Scanning Approach: Posterior (Achilles) → Lateral (peroneal, ATFL) → Medial (DFS, PTT) → Anterior → Plantar</h4>
+<p><strong>Minimum 12 images:</strong> Achilles long-axis, Achilles short-axis (3 levels: insertion, mid, musculotendinous junction), Peroneal tendons long-axis, Peroneal short-axis (fibular groove), ATFL long-axis, ATFL short-axis (anterior ankle syndesmosis), DFS long-axis, DFS short-axis, PTT long-axis, PTT short-axis (medial malleolus), Anterior tibialis long-axis, Plantar fascia (medial band, lateral band).</p>
+<p><strong>Key landmarks:</strong> Calcaneus, lateral malleolus, medial malleolus, fibular groove, talar dome, tarsal tunnel, plantar fascia origin.</p>
+<p><strong>Documentation:</strong> Achilles thickness (mm), internal signal pattern, Power Doppler grade, peroneal tear grade (if present), ATFL continuity, plantar fascia thickness (plantar fasciitis if >4mm).</p>
+<p><strong>Measurements:</strong> Achilles mid 4–6mm normal; Peroneal 3–4mm normal; Plantar fascia 2–4mm normal.</p>
+<p class="section-desc" style="margin-top: 16px;"><a href="msk_ankle_foot_tab7.html">→ See Tab 7: Ankle & Foot for comprehensive protocol & pathology</a></p>
+</div>
+</div>
+
+<h3>Documentation Checklist</h3>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">Patient ID, study date, side scanned (R/L), indication</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">Transducer frequency (MHz), gain, depth settings</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">All minimum protocol images captured and labeled</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">Measurements in mm (calipers placed correctly)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">Power Doppler grading if applicable (0–3)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">Comparison to contralateral side documented</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">Pathology description (size, location, grade)</div>
+</div>
+<div class="checklist-item">
+<div class="check-box">☐</div>
+<div class="check-label">Clinical correlation & impression</div>
+</div>
+</div>
+
+<div class="section" id="section-4">
+<h2><span class="section-number">4</span> Normal Values Master Reference Table</h2>
+<div class="callout exam">
+<div class="callout-label">Exam Pearl · High-Yield Numbers</div>
+<strong>Memorize these cut-offs — they appear on nearly every MSK exam:</strong>
+median nerve CSA proximal to carpal tunnel &lt; 9 mm² (normal), ≥ 10 mm²
+(CTS, AANEM 2018), tiered 10 / 13 / 15 mm² for mild / moderate / severe
+(2024 update) with ΔCSA ≥ 2 and inlet/forearm ratio ≥ 1.4 confirming
+diagnosis. Ulnar nerve at the cubital tunnel ≥ 10 mm² (cubital tunnel
+syndrome). Achilles tendon AP thickness &gt; 6 mm (adults) suggests
+tendinopathy. A1 pulley thickening ≥ 0.9 mm confirms trigger finger.
+</div>
+<p class="section-desc">Consolidated measurement reference — all normal values from Tabs 1–9. Bookmark this section. Use during exams, case review, and daily practice.</p>
+
+<h3>Tendon Measurements (mm)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Tendon / Location</th>
+<th>Normal Range</th>
+<th>Abnormal Threshold</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supraspinatus (full thickness)</td>
+<td>4–6 mm</td>
+<td>>9 mm</td>
+<td>Measure at critical zone. ΔCSA >3mm = tear. Intermediate 6–9mm warrant follow-up.</td>
+</tr>
+<tr>
+<td>Infraspinatus</td>
+<td>4–5 mm</td>
+<td>>7 mm</td>
+<td>Posterior approach. Often smaller than supraspinatus.</td>
+</tr>
+<tr>
+<td>Subscapularis</td>
+<td>5–6 mm</td>
+<td>>8 mm</td>
+<td>Anterior approach; tendinopathy less common than rotator cuff.</td>
+</tr>
+<tr>
+<td>Biceps (proximal)</td>
+<td>4–6 mm</td>
+<td>>7 mm</td>
+<td>Measure in groove at level of humeral head. Dynamic subluxation assessment critical.</td>
+</tr>
+<tr>
+<td>Common flexors (pronator)</td>
+<td>3–5 mm</td>
+<td>>6 mm</td>
+<td>Medial elbow; often thickened in throwing athletes. Grade for vascularity.</td>
+</tr>
+<tr>
+<td>Common extensors (ECRB)</td>
+<td>4–5 mm</td>
+<td>>6 mm</td>
+<td>Lateral elbow; tendinopathy common in tennis players (lateral epicondylitis).</td>
+</tr>
+<tr>
+<td>UCL (ulnar collateral)</td>
+<td>3–4 mm</td>
+<td>>5 mm or ΔCSA >1 mm</td>
+<td>Measure at humeral attachment. Dynamic valgus stress testing enhances diagnosis.</td>
+</tr>
+<tr>
+<td>Quadriceps (proximal)</td>
+<td>6–8 mm</td>
+<td>>10 mm</td>
+<td>Anterior knee; often site of chronic tendinopathy in jumpers.</td>
+</tr>
+<tr>
+<td>Patellar (proximal insertion)</td>
+<td>4–5 mm</td>
+<td>>6.5 mm</td>
+<td>Deep margin at insertion critical. Calcifications common.</td>
+</tr>
+<tr>
+<td>Adductor longus (at pubis)</td>
+<td><3 mm</td>
+<td>>4 mm or nodule</td>
+<td>Partial tear presents as nodule. Full tear rare. SWE grade enthesopathy.</td>
+</tr>
+<tr>
+<td>Achilles (midportion)</td>
+<td>4–6 mm</td>
+<td>>7 mm</td>
+<td>Insertion often thicker (4–7mm). Measure at largest diameter; average if heterogeneous.</td>
+</tr>
+<tr>
+<td>Peroneal (longus/brevis combined)</td>
+<td>3–4 mm</td>
+<td>>5 mm</td>
+<td>Measure in fibular groove. Tears may show hypoechoic defect or enlargement.</td>
+</tr>
+<tr>
+<td>Posterior tibialis (at medial malleolus)</td>
+<td>3–4 mm</td>
+<td>>5 mm</td>
+<td>Hypoechoic changes = dysfunction. Grade for strength loss correlation.</td>
+</tr>
+<tr>
+<td>Plantar fascia (medial band)</td>
+<td>2–4 mm</td>
+<td>>5.5 mm (or >4mm if symptomatic)</td>
+<td>Measure at origin (calcaneal insertion). Thickening = plantar fasciitis.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Nerve Measurements (mm² or mm)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Nerve / Location</th>
+<th>Normal CSA</th>
+<th>Abnormal Threshold</th>
+<th>Grading / Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Median (carpal tunnel inlet)</td>
+<td><8.13 mm²</td>
+<td>8.13–10 mm² = mild; >10 mm² = moderate/severe</td>
+<td>ΔCSA (inlet–forearm) >2 mm² = CTS. WFR >2 also suggests CTS.</td>
+</tr>
+<tr>
+<td>Median (forearm)</td>
+<td>~7 mm²</td>
+<td><varies; use as denominator for ratio></td>
+<td>Used for ΔCSA calculation. Typically 7–8 mm².</td>
+</tr>
+<tr>
+<td>Ulnar (cubital tunnel)</td>
+<td><8 mm²</td>
+<td>>8–10 mm² = abnormal; >10 mm² = marked</td>
+<td>Assess subluxation on flexion. Dynamic exam critical.</td>
+</tr>
+<tr>
+<td>Common peroneal (knee)</td>
+<td>8–10 mm²</td>
+<td>>12 mm²</td>
+<td>Compression at fibular head (peroneal tunnel syndrome). Dynamic flexion exam helpful.</td>
+</tr>
+<tr>
+<td>Tibial (tarsal tunnel)</td>
+<td><12 mm²</td>
+<td>>15 mm²</td>
+<td>Space-occupying lesion (ganglion, lipoma) common. Measure nerve + lesion combined CSA.</td>
+</tr>
+<tr>
+<td>Radial (forearm)</td>
+<td>~5–6 mm</td>
+<td>>8 mm diameter</td>
+<td>Superficial branch neuropathy less common; posterior interosseous branch at supinator.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Ligament Measurements (mm)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Ligament / Location</th>
+<th>Normal</th>
+<th>Abnormal</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCL (medial collateral, knee)</td>
+<td>3–4 mm</td>
+<td>>5 mm or hypoechoic areas</td>
+<td>Strains present as thickening + edema. Full tears show disruption.</td>
+</tr>
+<tr>
+<td>LCL (lateral collateral, knee)</td>
+<td>2–3 mm</td>
+<td>>4 mm</td>
+<td>Smaller than MCL. Isolated tears rare; often part of posterolateral corner injury.</td>
+</tr>
+<tr>
+<td>ATFL (anterior talofibular, ankle)</td>
+<td>~2 mm</td>
+<td>Disruption or >3 mm</td>
+<td>Most commonly injured ankle ligament. Assess continuity on short-axis views.</td>
+</tr>
+<tr>
+<td>CFL (calcaneofibular, ankle)</td>
+<td>~3 mm</td>
+<td>Disruption or >4 mm</td>
+<td>Often injured with ATFL. Posterior to fibular groove.</td>
+</tr>
+<tr>
+<td>UCL (ulnar collateral, elbow)</td>
+<td>3–4 mm</td>
+<td>>5 mm or ΔCSA >1 mm</td>
+<td>High-yield injury in throwing athletes. Dynamic valgus stress essential.</td>
+</tr>
+<tr>
+<td>ACL (anterior cruciate, knee)</td>
+<td>Fibrillar pattern</td>
+<td>Discontinuity, hypoechoic defect, bowing</td>
+<td>Limited US sensitivity; MRI often required for confirmation.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Joint Spaces & Recesses (mm)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Normal</th>
+<th>Abnormal / Effusion</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hip anterior recess</td>
+<td><5 mm OR ≤2 mm asymmetry</td>
+<td>>5 mm or asymmetry >2 mm</td>
+<td>Measure anterior joint capsule to femoral head. Bilateral comparison essential.</td>
+</tr>
+<tr>
+<td>Knee suprapatellar</td>
+<td><3 mm</td>
+<td>≥4 mm = effusion</td>
+<td>Most reliable joint space. Measure from quadriceps tendon to femoral condyle.</td>
+</tr>
+<tr>
+<td>Ankle anterior recess</td>
+<td><3 mm</td>
+<td>≥4 mm</td>
+<td>Anterior ankle syndesmosis, talar dome, joint capsule.</td>
+</tr>
+<tr>
+<td>Shoulder joint</td>
+<td>No effusion</td>
+<td>Hypoechoic layer between labrum & capsule >2 mm</td>
+<td>Anterior shoulder recess most sensitive location.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="knowledge-check">
+<p class="kc-label">Knowledge Check</p>
+<p class="kc-question">A suprapatellar effusion measuring 5 mm is:</p>
+<div class="kc-options">
+<button class="kc-option" data-correct="false">Normal, within limits</button>
+<button class="kc-option" data-correct="true">Abnormal; ≥4 mm indicates effusion</button>
+<button class="kc-option" data-correct="false">Mild effusion; no clinical significance</button>
+<button class="kc-option" data-correct="false">Requires MRI to confirm</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct!</strong> Suprapatellar effusion ≥4 mm is considered abnormal on knee ultrasound. In the setting of synovitis, this increases likelihood of inflammatory pathology or traumatic effusion. See Tab 6 for knee assessment.</div>
+<div class="kc-explanation incorrect-exp"><strong>Not quite.</strong> The normal suprapatellar space is <3 mm; ≥4 mm indicates an effusion. This is a key measurement for knee assessment.</div>
+</div>
+</div>
+
+<div class="section" id="section-5">
+<h2><span class="section-number">5</span> Grading Systems Master Reference</h2>
+<div class="callout update">
+<div class="callout-label">2024-26 Grading Systems Update</div>
+<strong>Consolidated evidence applied across all MSK chapters:</strong>
+BAMIC muscle injury classification 2024 revision adds RTP-prognostic bands to
+each 0–4 c/m/t grade (Pollock 2024). EULAR-OMERACT synovitis combined score
+(GS + PD, 0–3 each, max 3 combined) is reaffirmed for RA and PsA (D'Agostino
+2017, endorsed 2024). Nery functional ankle instability grades and Lauge-
+Hansen malleolar classification remain unchanged. For nerve entrapment, the
+tiered CSA approach (10/13/15 mm²) replaces the single 10 mm² cut-off in
+2024 AANEM / EFSUMB frameworks.
+</div>
+<p class="section-desc">Consolidated grading systems for all pathologies across Tabs 1–9. These are high-yield for certification exams and critical for clinically meaningful reporting.</p>
+
+<h3>OMERACT Synovitis — Grey-Scale + Power Doppler</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>GS Grade</th>
+<th>Definition</th>
+<th>PD Grading</th>
+<th>Combined Score Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0 (None)</strong></td>
+<td>No hypoechoic area between synovium and joint capsule</td>
+<td>0 = None</td>
+<td>GS 0 / PD 0 = No synovitis</td>
+</tr>
+<tr>
+<td><strong>1 (Mild)</strong></td>
+<td>Hypoechoic area extending into recesses only (not over bone surfaces)</td>
+<td>1 = Single vessel signals</td>
+<td>GS 1 / PD 1 = Mild synovitis with light vascularity</td>
+</tr>
+<tr>
+<td><strong>2 (Moderate)</strong></td>
+<td>Hypoechoic area extending over <50% of bone surface</td>
+<td>2 = Confluent vessel signals, <50% surface area</td>
+<td>GS 2 / PD 1 = Moderate synovitis, minimal PD = subclinical activity</td>
+</tr>
+<tr>
+<td><strong>3 (Severe)</strong></td>
+<td>Hypoechoic area extending over ≥50% of bone surface (at least one bone surface in 2+ view planes)</td>
+<td>3 = Confluent signals covering ≥50% of synovial area</td>
+<td>GS 3 / PD 3 = Severe synovitis with high disease activity</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>Clinical Pearl:</strong> Combined GS+PD score predicts flare and radiographic progression in RA. GS 2+PD 2 or higher = significant disease activity; even GS 1 + PD 2 = active subclinical disease.</p>
+
+<h3>OMERACT Tenosynovitis (0–3 scale)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>Definition</th>
+<th>Clinical Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td>No hypoechoic area within tendon sheath</td>
+<td>Normal; no tenosynovitis</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>Hypoechoic area within sheath in 1 plane AND ≤1 cm longitudinally</td>
+<td>Mild tenosynovitis; early rheumatology flare</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Hypoechoic extending >1 cm in longitudinal plane, with sheath distension</td>
+<td>Moderate tenosynovitis; active RA</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Large sheath effusion, may show complex signal (fibrin, debris)</td>
+<td>Severe tenosynovitis; active inflammatory arthropathy</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>OMERACT Enthesitis (9 Elementary Lesions)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Elementary Lesion</th>
+<th>Definition</th>
+<th>Grading</th>
+<th>Location Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enthesial thickening</td>
+<td>Hypoechoic or mixed echogenicity at insertion, >5 mm local thickness increase</td>
+<td>Presence (0/1)</td>
+<td>Achilles, patellar, plantar, adductor</td>
+</tr>
+<tr>
+<td>Hypoechoic change</td>
+<td>Hypoechoic area within enthesis relative to background</td>
+<td>0/1</td>
+<td>Ankylosing spondylitis, SAPHO, SpA</td>
+</tr>
+<tr>
+<td>Power Doppler signal</td>
+<td>Vessel signals within or at enthesis (vascularity = inflammation)</td>
+<td>0–3 (OMERACT PD grading)</td>
+<td>Active SpA; resolution with TNFi therapy</td>
+</tr>
+<tr>
+<td>Calcifications</td>
+<td>Echogenic foci at enthesis with or without posterior shadowing</td>
+<td>0/1</td>
+<td>Chronic enthesopathy, SAPHO</td>
+</tr>
+<tr>
+<td>Bone erosion</td>
+<td>Cortical break or irregularity at insertion</td>
+<td>0/1 (presence)</td>
+<td>SpA progression</td>
+</tr>
+<tr>
+<td>Bursa hypertrophy</td>
+<td>Hypoechoic area within bursa, thickened bursal wall</td>
+<td>0/1</td>
+<td>Patellar, Achilles bursitis</td>
+</tr>
+<tr>
+<td>Bursa effusion</td>
+<td>Fluid in associated bursa (anterior, lateral, superficial)</td>
+<td>0/1</td>
+<td>Patellar retrocalcaneal bursitis</td>
+</tr>
+<tr>
+<td>Posterior acoustic shadowing</td>
+<td>Shadowing artifact from calcifications</td>
+<td>0/1</td>
+<td>Traction enthesopathy (SAPHO, SpA)</td>
+</tr>
+<tr>
+<td>Hyper-echogenicity</td>
+<td>Bright signal at insertion (fibrocartilage)</td>
+<td>0/1</td>
+<td>Normal variant; healing response</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>MASEI Index (SpA Enthesitis Severity):</strong> Sum of all 16 entheses scored 0–3 = 0–48. Cutoff ≥18 = significant enthesitis burden in ankylosing spondylitis.</p>
+
+<h3>Modified Öhberg Tendon Vascularity (0–4 scale)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>PD Signal Pattern</th>
+<th>Clinical Significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0 (None)</strong></td>
+<td>No vessels within or around tendon</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td><strong>1 (Mild)</strong></td>
+<td>Isolated vessel signals; <25% of tendon area</td>
+<td>Early tendinopathy; good prognosis</td>
+</tr>
+<tr>
+<td><strong>2 (Moderate)</strong></td>
+<td>Clustered signals; 25–50% area</td>
+<td>Moderate inflammation; likely symptomatic</td>
+</tr>
+<tr>
+<td><strong>3 (Significant)</strong></td>
+<td>Confluent signals; >50% area</td>
+<td>High inflammation; poor prognosis if untreated</td>
+</tr>
+<tr>
+<td><strong>4 (Severe)</strong></td>
+<td>Diffuse vascular penetration throughout</td>
+<td>Severe neovascularization; significant structural change likely</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Muscle Strain Grading (Grade I–III) + Recovery Timeline</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>US Findings</th>
+<th>Clinical Features</th>
+<th>Typical Recovery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>I (Mild)</strong></td>
+<td>Minimal hypoechoic change; intact fascial planes; no fluid</td>
+<td>Pain, minimal swelling, intact strength, able to continue with pain</td>
+<td>1–2 weeks with rest</td>
+</tr>
+<tr>
+<td><strong>II (Moderate)</strong></td>
+<td>Hypoechoic disruption of muscle fiber continuity; possible fluid or hematoma; fasciae may be thickened</td>
+<td>Significant pain, swelling, weakness, unable to perform; ecchymosis possible</td>
+<td>2–4 weeks with structured rehab</td>
+</tr>
+<tr>
+<td><strong>III (Severe/Complete)</strong></td>
+<td>Complete disruption of muscle; retraction; hematoma; possible muscle belly separation</td>
+<td>Severe pain, marked swelling, loss of function, hematoma, visible deformity</td>
+<td>4–12 weeks; may require surgery; recovery varies</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Ellman Rotator Cuff Tear Classification</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Depth / Location</th>
+<th>Characteristics</th>
+<th>US & Surgical Implications</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Grade I</strong></td>
+<td>Bursal-side, <3 mm depth</td>
+<td>Bursal surface tear; articulation intact</td>
+<td>US: hypoechoic area only on bursal view; "deep" surface normal. Arthroscopy often required for diagnosis.</td>
+</tr>
+<tr>
+<td><strong>Grade II</strong></td>
+<td>Bursal-side or articular-side, 3–6 mm depth (partial)</td>
+<td>Extends partway through tendon; neither surface fully torn</td>
+<td>US: echogenic defect with depth <full thickness. Differential: intratendinous degeneration vs. tear. Dynamic testing helpful.</td>
+</tr>
+<tr>
+<td><strong>Grade III</strong></td>
+<td>Full-thickness tear, >6 mm depth</td>
+<td>Extends from bursal to articular surface; complete discontinuity</td>
+<td>US: focal hypoechoic defect spanning bursal + deep surfaces; possible retraction; cartilage interface sign. Requires repair.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Gluteus Medius Tear Grading (1–4)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>Definition</th>
+<th>Surgical Candidacy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td>Small tear (<1 cm); minimal retraction; most fibers intact</td>
+<td>Conservative management typically</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Medium tear (1–3 cm); partial retraction; moderate muscle loss</td>
+<td>Conservative first; surgery if not improving by 6 months</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Large tear (>3 cm); significant retraction; major muscle involvement</td>
+<td>Repair often indicated, especially if acute & symptomatic</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td>Massive tear; complete or near-complete muscle disruption; severe retraction</td>
+<td>Repair challenging; depends on muscle quality & chronicity. May be irreparable.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Cartilage Damage Grading (0–4)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>Appearance</th>
+<th>Clinical Correlation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td>Normal; smooth surface; hyperechoic line (cartilage-bone interface)</td>
+<td>No damage; normal joint</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td>Roughened surface; possible superficial fissuring; thickness intact</td>
+<td>Early OA; chondral damage <50% depth</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Fissuring into mid-layer; irregular surface; possible echogenic debris</td>
+<td>Partial-thickness defect; 50–90% depth involved</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>Full-thickness defect; bone visible; edges irregular</td>
+<td>Cartilage loss down to cortical bone; OA progression</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td>Extensive loss; cyst formation; osteophytes; cortical irregularity</td>
+<td>Advanced OA; may be irreversible; consider imaging (CT/MRI) if planning surgery</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Carpal Tunnel Syndrome Severity (CTS) Grading by CSA</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Median CSA at Inlet</th>
+<th>ΔCSA (Inlet–Forearm)</th>
+<th>WFR (Wrist:Forearm)</th>
+<th>Clinical Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Normal</strong></td>
+<td><8.13 mm²</td>
+<td><2 mm²</td>
+<td><2.0</td>
+<td>Asymptomatic or mild paresthesia</td>
+</tr>
+<tr>
+<td><strong>Mild CTS</strong></td>
+<td>8.13–10 mm²</td>
+<td>2–4 mm²</td>
+<td>2.0–2.5</td>
+<td>Intermittent symptoms; good prognosis with conservative treatment</td>
+</tr>
+<tr>
+<td><strong>Moderate CTS</strong></td>
+<td>10–14 mm²</td>
+<td>4–6 mm²</td>
+<td>2.5–3.0</td>
+<td>Frequent symptoms; night pain; may have thenar atrophy; consider injection/surgery</td>
+</tr>
+<tr>
+<td><strong>Severe CTS</strong></td>
+<td>>14 mm²</td>
+<td>>6 mm²</td>
+<td>>3.0</td>
+<td>Constant symptoms; significant weakness; thenar/1st web atrophy; nerve changes; urgent surgery likely needed</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3>Peroneal Tendon Tear Grading (Krause & Brodsky)</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Grade</th>
+<th>Definition</th>
+<th>US Findings</th>
+<th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>I</strong></td>
+<td>Longitudinal split only; no loss of bulk</td>
+<td>Echogenic defect in long-axis; width preserved in short-axis</td>
+<td>Conservative (bracing, PT); monitor with serial US</td>
+</tr>
+<tr>
+<td><strong>II</strong></td>
+<td>Partial tear; some loss of continuity; <50% width</td>
+<td>Hypoechoic defect; width reduced; retraction possible</td>
+<td>Conservative or surgical (depends on size, functional loss)</td>
+</tr>
+<tr>
+<td><strong>III</strong></td>
+<td>Large partial tear; 50–99% width loss</td>
+<td>Significant hypoechoic area; marked tendon narrowing</td>
+<td>Surgical repair often indicated; risk of progression</td>
+</tr>
+<tr>
+<td><strong>IV</strong></td>
+<td>Complete tear; full thickness & width; possible retraction</td>
+<td>Complete interruption; edema; possible hematoma</td>
+<td>Surgical repair; functional loss if untreated</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="knowledge-check">
+<p class="kc-label">Knowledge Check</p>
+<p class="kc-question">OMERACT Grey-Scale synovitis Grade 2 is defined as:</p>
+<div class="kc-options">
+<button class="kc-option" data-correct="false">Hypoechoic area extending into recesses only</button>
+<button class="kc-option" data-correct="true">Hypoechoic extending over <50% of bone surface</button>
+<button class="kc-option" data-correct="false">Hypoechoic extending over >50% of bone surface</button>
+<button class="kc-option" data-correct="false">Hyperechoic rim without effusion</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct!</strong> Grade 2 synovitis is defined as hypoechoic area extending over less than 50% of at least one bone surface. This is a key OMERACT definition for rheumatology reporting and exam questions. See Tab 8 for OMERACT scoring.</div>
+<div class="kc-explanation incorrect-exp"><strong>Not quite.</strong> Grade 1 (recess only), Grade 2 (<50% bone surface), Grade 3 (≥50% bone surface). This grading is critical for rheumatology US.</div>
+</div>
+
+<div class="knowledge-check">
+<p class="kc-label">Knowledge Check</p>
+<p class="kc-question">Which of the following is the BEST exam preparation strategy for the ARDMS RMSKS certification?</p>
+<div class="kc-options">
+<button class="kc-option" data-correct="false">Memorize all measurement thresholds without understanding clinical context</button>
+<button class="kc-option" data-correct="true">Master case-driven learning: combine ultrasound findings with clinical history, imaging correlation, and management decisions</button>
+<button class="kc-option" data-correct="false">Focus exclusively on anatomy and skip pathology review</button>
+<button class="kc-option" data-correct="false">Study only high-yield topics and skip rare pathologies</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct!</strong> The ARDMS exam emphasizes clinical reasoning over pure memorization. Case-driven learning connects ultrasound findings to patient presentation, clinical correlation, and differential diagnosis — exactly how you'll practice. This approach yields the highest exam scores and best prepares you for real-world practice.</div>
+<div class="kc-explanation incorrect-exp"><strong>Not quite.</strong> While memorization is necessary, the ARDMS exam is fundamentally about clinical judgment. You must understand WHY we measure and HOW findings impact patient management. Cases (Sections 6–10) provide the best learning foundation.</div>
+</div>
+
+<div class="knowledge-check">
+<p class="kc-label">Knowledge Check</p>
+<p class="kc-question">When evaluating a tendinopathy on the exam, what pathology grading system is MOST frequently tested?</p>
+<div class="kc-options">
+<button class="kc-option" data-correct="false">Ellman Grade (rotator cuff tears only)</button>
+<button class="kc-option" data-correct="true">OMERACT Power Doppler (0–3 vascularity grading across all pathologies)</button>
+<button class="kc-option" data-correct="false">Neer Classification (impingement only)</button>
+<button class="kc-option" data-correct="false">Modified Stener Score</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct!</strong> OMERACT Power Doppler grading (0–3) is the highest-yield grading system for the ARDMS exam. It applies across all tendons, ligaments, and joints, making it universally relevant. Master this system thoroughly.</div>
+<div class="kc-explanation incorrect-exp"><strong>Not quite.</strong> While Ellman grading is important for rotator cuff, OMERACT Power Doppler (0–3) appears in more exam questions because it standardizes assessment across all MSK pathologies. This is the #1 grading system to master.</div>
+</div>
+
+<div class="knowledge-check">
+<p class="kc-label">Knowledge Check</p>
+<p class="kc-question">When documenting MSK ultrasound findings per AIUM standards, which element is NOT required?</p>
+<div class="kc-options">
+<button class="kc-option" data-correct="false">Patient history and clinical indication</button>
+<button class="kc-option" data-correct="false">Detailed description of pathology (size, echogenicity, location)</button>
+<button class="kc-option" data-correct="true">Personal opinions about the referring provider's clinical judgment</button>
+<button class="kc-option" data-correct="false">Side-to-side comparison when applicable</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct!</strong> AIUM mandates: indication, history, anatomy, technique, findings (in detail), dynamic results, and conclusion. Personal commentary on the referring provider's clinical decisions is NOT a mandated element and should be avoided. Stick to objective findings.</div>
+<div class="kc-explanation incorrect-exp"><strong>Not quite.</strong> All factual elements — indication, history, findings, comparison, dynamic results — are required per AIUM. Personal opinions or criticism of clinical judgment are not appropriate in professional reports.</div>
+</div>
+
+<div class="knowledge-check">
+<p class="kc-label">Knowledge Check</p>
+<p class="kc-question">Which of the following BEST describes common exam pitfalls on the ARDMS certification?</p>
+<div class="kc-options">
+<button class="kc-option" data-correct="true">Misreading questions (negations like "which is FALSE?"), missing qualifiers ("most common"), and ignoring clinical context clues</button>
+<button class="kc-option" data-correct="false">All exam questions require precise measurement calculations</button>
+<button class="kc-option" data-correct="false">Case-related questions always require advanced imaging (MRI/CT) knowledge</button>
+<button class="kc-option" data-correct="false">Questions about anatomy are always straightforward and require no clinical reasoning</button>
+</div>
+<div class="kc-explanation correct-exp"><strong>Correct!</strong> The most common ARDMS exam pitfalls are: (1) Misreading question stems — watch for NOT, FALSE, EXCEPT negations. (2) Missing qualifiers — "most common," "least likely," "first-line." (3) Ignoring clinical context — the patient's presentation is part of the answer. Read questions CAREFULLY twice.</div>
+<div class="kc-explanation incorrect-exp"><strong>Not quite.</strong> Exam pitfalls are primarily about careful reading and clinical reasoning, not just memorization. The ARDMS tests your ability to integrate history, ultrasound findings, and clinical decision-making. Practice reading every question slowly.</div>
+</div>
+</div>
+
+<div class="part-banner">Part III · Case-Based Integration</div>
+    <div class="section" id="section-6">
+<h2><span class="section-number">6</span> Case Study 1 — Shoulder (Rotator Cuff Tear Assessment)</h2>
+<div class="case-study-container">
+<div class="case-study-header">
+<div class="case-study-number">1</div>
+<div class="case-study-title">
+<h3>Shoulder Rotator Cuff Tear with Biceps Instability</h3>
+<p class="case-study-meta">58-year-old male | 3 months progressive right shoulder pain | Unable to reach overhead | Nighttime pain</p>
+</div>
+</div>
+
+<h4>Clinical History</h4>
+<p>58-year-old male presents with 3 months of progressive right shoulder pain. Started after a fall but initially mild. Now unable to lift arm overhead or carry objects. Pain worse at night, affecting sleep. No history of prior shoulder surgery. Right-handed, works in construction.</p>
+
+<h4>Ultrasound Findings (Click to Expand)</h4>
+<div class="accordion-item">
+<div class="accordion-header">Supraspinatus Assessment <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Long-axis view (critical zone):</strong> Focal hypoechoic defect at articular (deep) surface, measuring 8 mm in transverse diameter and 5 mm in anteroposterior dimension. Surrounding tendon is thickened at 6 mm (contralateral 4.5 mm). Bursal surface intact with normal fibrillar pattern.</p>
+<p><strong>Short-axis view:</strong> Hypoechoic defect visible in short-axis confirming defect location. Edges of tear slightly irregular. No posterior acoustic shadowing.</p>
+<p><strong>Power Doppler:</strong> Grade 1 vascularity at tear margins (indicative of tissue remodeling/early healing attempt).</p>
+<p><strong>Dynamic testing:</strong> Positive impingement sign; pain with arm elevation. Positive Cartilage Interface Sign (hypoechoic defect at undersurface of tendon where it meets cartilage).</p>
+<div class="img-placeholder">
+<div class="ph-number">1</div>
+<div class="ph-label">Supraspinatus Long-Axis View</div>
+<div class="ph-desc">Articular-side hypoechoic defect at critical zone</div>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Biceps Tendon Assessment <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Neutral position:</strong> Biceps in groove, measuring 5 mm in diameter. Normal echogenicity.</p>
+<p><strong>Dynamic assessment (external rotation):</strong> Biceps subluxes out of groove with arm in external rotation (positive dynamic subluxation test). Moves medially over medial edge of groove, indicating incompetence of transverse humeral ligament or medial sling.</p>
+<p><strong>Significance:</strong> Biceps subluxation often associated with rotator cuff tears (especially supraspinatus); increases instability and pain.</p>
+<div class="img-placeholder">
+<div class="ph-number">2</div>
+<div class="ph-label">Biceps Dynamic Subluxation</div>
+<div class="ph-desc">Biceps moves medially out of groove in external rotation</div>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Infraspinatus & Subscapularis <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Infraspinatus:</strong> Normal thickness (4.5 mm), fibrillar pattern intact, no tears. Power Doppler negative.</p>
+<p><strong>Subscapularis:</strong> Normal thickness (5.5 mm), echo pattern normal. No pathology.</p>
+<p><strong>Implication:</strong> Isolated supraspinatus tear. No massive rotator cuff involvement.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Subacromial Bursa & Adjacent Structures <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Subacromial bursa:</strong> Hypoechoic thickening of bursal lining (Grade 1 bursitis). Moderate serous effusion around cuff. Suggests mechanical irritation from cuff tear.</p>
+<p><strong>Acromion:</strong> No osteophytes. Undersurface smooth. Space adequate.</p>
+<p><strong>Acromioclavicular joint:</strong> Mild hypertrophic changes; not contributory to current presentation.</p>
+</div>
+</div>
+
+<div class="case-findings">
+<h4>Summary of Findings</h4>
+<ul class="case-findings-list">
+<li>Articular-side (deep-surface) supraspinatus tear, Ellman Grade II (high-grade partial tear)</li>
+<li>Tear dimensions: 8 × 5 mm</li>
+<li>No full-thickness involvement</li>
+<li>Biceps tendon subluxation on dynamic testing</li>
+<li>Mild subacromial bursitis</li>
+<li>Infraspinatus & subscapularis intact</li>
+<li>Power Doppler Grade 1 at tear margins</li>
+</ul>
+</div>
+
+<h4>Diagnosis</h4>
+<p><strong>Ellman Grade II high-grade partial articular-side supraspinatus tear with biceps instability.</strong></p>
+
+<h4>Key Learning Points</h4>
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+<p><strong>Articular-side tears are 3× more common than bursal-side tears,</strong> especially in middle-aged patients with degenerative changes. The Cartilage Interface Sign (hypoechoic change at articulation) is a sensitive indicator of articular-side tears. Always perform dynamic biceps testing when assessing rotator cuff — subluxation is a marker of cuff compromise and increases symptoms.</p>
+</div>
+
+<div class="deep-dive">
+<div class="deep-dive-header">
+<span class="dd-icon">►</span>
+<span>Why Repair vs. Conservative Management?</span>
+</div>
+<div class="deep-dive-body">
+<p>Ellman Grade II tears have mixed outcomes with conservative management. This patient's factors favor repair:</p>
+<ul style="margin-left: 20px; margin-bottom: 16px;">
+<li><strong>Size:</strong> 8 mm width is at upper limit of conservatively managed tears</li>
+<li><strong>Biceps subluxation:</strong> Indicates structural compromise; increases risk of progression</li>
+<li><strong>Symptoms:</strong> Functional limitation (unable to lift, nighttime pain) despite 3-month conservative attempt</li>
+<li><strong>Imaging grade:</strong> Grade II (high-grade partial) vs. Grade I (low-grade)</li>
+<li><strong>Patient factors:</strong> Age 58, excellent general health, motivated</li>
+</ul>
+<p><strong>MRI confirmation suggested</strong> before surgical decision, but US findings highly suspicious for repair-worthy tear. Arthroscopy would confirm depth and allow in situ assessment.</p>
+</div>
+</div>
+
+<p><a href="msk_shoulder_tab2.html">→ See Tab 2: Shoulder for complete rotator cuff anatomy, Ellman classification, and treatment algorithm</a></p>
+</div>
+
+</div>
+<div class="section" id="section-7">
+<h2><span class="section-number">7</span> Case Study 2 — Elbow (UCL Injury in Throwing Athlete)</h2>
+<div class="case-study-container">
+<div class="case-study-header">
+<div class="case-study-number">2</div>
+<div class="case-study-title">
+<h3>UCL Tear with Ulnar Nerve Involvement</h3>
+<p class="case-study-meta">22-year-old baseball pitcher | Acute medial elbow pain | Pop sensation during throwing | MSK014 Case Reference</p>
+</div>
+</div>
+
+<h4>Clinical History</h4>
+<p>22-year-old collegiate baseball pitcher with acute right medial elbow pain during a throwing session 2 weeks ago. Felt a "pop" sensation. Unable to throw with velocity; reports catching sensation on throws. No prior elbow injuries. Exam: tenderness over medial epicondyle, positive valgus stress test (increased laxity), positive milking maneuver.</p>
+
+<h4>Ultrasound Findings (Click to Expand)</h4>
+<div class="accordion-item">
+<div class="accordion-header">UCL Assessment on Longitudinal View <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Right elbow (injured):</strong> UCL shows hypoechoic thickening at humeral (proximal) attachment, measuring 7 mm (normal 3–4 mm). Insertion is irregular with partial discontinuity visible. Echo pattern is heterogeneous. Surrounding soft tissue edema present.</p>
+<p><strong>Contralateral left elbow (comparison):</strong> UCL normal thickness 5 mm, fibrillar pattern intact, smooth insertion, no edema.</p>
+<p><strong>Asymmetry:</strong> ΔCSA = 2 mm difference (right 7 mm vs. left 5 mm), which exceeds normal 1 mm threshold.</p>
+<div class="img-placeholder">
+<div class="ph-number">3</div>
+<div class="ph-label">UCL Long-Axis View (Injured)</div>
+<div class="ph-desc">Hypoechoic thickening at humeral attachment, 7 mm, with partial discontinuity</div>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Dynamic Valgus Stress Testing <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Technique:</strong> Elbow flexed to 90°, transducer placed on medial elbow. Examiner applies gentle valgus stress while scanning medial joint space.</p>
+<p><strong>Right elbow (injured):</strong> Medial joint space widens 2 mm with valgus stress applied (open varus < 0.5 mm compared to gentle valgus widening).</p>
+<p><strong>Left elbow (control):</strong> Medial joint space widening only 0.5 mm with similar stress.</p>
+<p><strong>Finding:</strong> Increased medial laxity indicates UCL insufficiency.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Shear Wave Elastography (SWE) <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Right UCL:</strong> SWE velocity 2.8 m/s (normal UCL 4.0–5.2 m/s). Indicates significantly reduced stiffness = acute tear/partial disruption with edema.</p>
+<p><strong>Left UCL (control):</strong> SWE velocity 4.6 m/s (normal range).</p>
+<p><strong>Clinical interpretation:</strong> Reduced elasticity suggests healing inflammatory phase; tissue is swollen and soft, consistent with acute high-grade partial tear.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Ulnar Nerve Assessment <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Location & dimensions:</strong> Ulnar nerve at cubital tunnel junction (just proximal to medial epicondyle) measures 8.5 mm² CSA (normal <8 mm²). Nerve is hypoechoic with internal fasciular pattern intact (no severe edema).</p>
+<p><strong>Dynamic assessment:</strong> With elbow flexion, nerve subluxes posteriorly over medial epicondyle (abnormal finding; should stay in groove). This indicates laxity of arcade of Struthers.</p>
+<p><strong>Power Doppler:</strong> No intraneural hypervascularization; minimal perilesional vessels.</p>
+<p><strong>Clinical significance:</strong> Ulnar nerve subluxation increases entrapment risk. Combined with UCL tear = significant concern for nerve compromise with further throwing.</p>
+</div>
+</div>
+
+<div class="case-findings">
+<h4>Summary of Findings</h4>
+<ul class="case-findings-list">
+<li>High-grade partial UCL tear at humeral attachment, 7 mm thickness</li>
+<li>Partial discontinuity of ligament fibers</li>
+<li>Surrounding soft tissue edema</li>
+<li>Positive valgus stress test (2 mm medial widening)</li>
+<li>SWE 2.8 m/s (reduced stiffness; acute phase)</li>
+<li>Ulnar nerve subluxation on dynamic testing</li>
+<li>Ulnar nerve CSA 8.5 mm² (mildly elevated but not severely compressed)</li>
+<li>No olecranon osteophytes; no posterolateral corner involvement noted</li>
+</ul>
+</div>
+
+<h4>Diagnosis</h4>
+<p><strong>High-grade partial UCL tear with ulnar nerve instability. Acute inflammatory phase.</strong></p>
+
+<h4>Key Learning Points</h4>
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+<p><strong>Dynamic stress testing + SWE = comprehensive UCL assessment.</strong> Static images alone may underestimate injury. Valgus stress testing reveals functional laxity; SWE documents tissue quality and healing phase. Ulnar nerve monitoring is mandatory — UCL tears often cause secondary nerve symptoms. Address both structures in management.</p>
+</div>
+
+<div class="callout exam">
+<div class="callout-label">Exam Pearl</div>
+<p>High-yield exam question topic: "A 22-year-old throwing athlete with medial elbow pain. Valgus stress test shows 2 mm widening vs. 0.5 mm contralateral. UCL measures 7 mm. Which is true? (A) Normal variation; (B) Grade I sprain; (C) Grade II partial tear; (D) Full-thickness tear." Answer: C (Grade II = partial, <full thickness). Know the grading.</p>
+</div>
+
+<p><a href="msk_elbow_tab3.html">→ See Tab 3: Elbow for UCL anatomy, valgus stress protocol, and grading algorithm</a></p>
+</div>
+
+</div>
+<div class="section" id="section-8">
+<h2><span class="section-number">8</span> Case Study 3 — Wrist (CTS Severity Grading)</h2>
+<div class="case-study-container">
+<div class="case-study-header">
+<div class="case-study-number">3</div>
+<div class="case-study-title">
+<h3>Bilateral Carpal Tunnel Syndrome — Asymmetric Severity</h3>
+<p class="case-study-meta">45-year-old office worker | Bilateral hand numbness/tingling | Worse at night | 4 months duration</p>
+</div>
+</div>
+
+<h4>Clinical History</h4>
+<p>45-year-old female office worker, primary complaint: bilateral hand paresthesia (thumb, index, middle fingers), worse at night and in early morning. Numbness interferes with work (keyboard use). Symptom onset 4 months ago; progressive. Left hand more affected than right. Phalen's test positive bilaterally; Tinel's positive at wrist. No prior hand surgery or fracture. On no medications affecting swelling.</p>
+
+<h4>Ultrasound Findings (Click to Expand)</h4>
+<div class="accordion-item">
+<div class="accordion-header">Right Wrist — Median Nerve Assessment <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Carpal tunnel inlet (mid-wrist transverse):</strong> Median nerve CSA 14 mm² (abnormal; >8.13 mm² normal). Nerve is hypoechoic and enlarged. Forearm CSA (proximal reference) measures 7 mm².</p>
+<p><strong>ΔCSA (inlet – forearm):</strong> 14 – 7 = 7 mm² (abnormal; >2 mm² indicates CTS).</p>
+<p><strong>Wrist-to-forearm ratio (WFR):</strong> 14 ÷ 7 = 2.0 (abnormal; >2 suggests CTS).</p>
+<p><strong>Flexor retinaculum:</strong> Bowing inward 5 mm at mid-wrist (normal <2 mm); indicates increased pressure within tunnel.</p>
+<p><strong>Intraneural edema:</strong> Power Doppler shows scattered intraneural vessel signals (Grade 1 signal) within median nerve, consistent with edema/ischemia.</p>
+<p><strong>Severity classification (right):</strong> SEVERE CTS based on CSA 14 mm² (threshold for severe >14 mm²... borderline high, but combined with symptoms = severe).</p>
+<div class="img-placeholder">
+<div class="ph-number">4</div>
+<div class="ph-label">Right Carpal Tunnel — Transverse View</div>
+<div class="ph-desc">Enlarged median nerve CSA 14 mm², hypoechoic, flexor retinaculum bowing</div>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Left Wrist — Median Nerve Assessment <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Carpal tunnel inlet:</strong> Median nerve CSA 12 mm² (abnormal; elevated). Forearm CSA 7 mm² (same as right).</p>
+<p><strong>ΔCSA:</strong> 12 – 7 = 5 mm² (abnormal; indicates CTS).</p>
+<p><strong>WFR:</strong> 12 ÷ 7 = 1.7 (borderline; 2.0 = clear threshold, but 1.7 still high for asymptomatic people).</p>
+<p><strong>Flexor retinaculum bowing:</strong> 3 mm at mid-wrist (mild elevation; normal <2 mm).</p>
+<p><strong>Intraneural edema:</strong> No Power Doppler signal (Grade 0); nerve appears structurally intact but swollen.</p>
+<p><strong>Severity classification (left):</strong> MODERATE CTS based on CSA 12 mm² (10–14 mm² range = moderate).</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Clinical-Imaging Correlation <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Right hand:</strong> SEVERE CTS on US. Patient reports right hand numbness, but slightly less severe clinically than left. Suggests right CTS caught early or protected from pressure-triggering activities.</p>
+<p><strong>Left hand:</strong> MODERATE CTS on US. Patient reports worse symptoms on left. Good correlation with imaging.</p>
+<p><strong>Interpretation:</strong> Bilateral occupational CTS, progressive. Left more symptomatic. Imaging suggests right may worsen without intervention.</p>
+</div>
+</div>
+
+<div class="case-findings">
+<h4>Summary of Findings</h4>
+<ul class="case-findings-list">
+<li>Right median nerve CSA 14 mm² (SEVERE threshold)</li>
+<li>Left median nerve CSA 12 mm² (MODERATE range)</li>
+<li>Right ΔCSA 7 mm² (abnormal)</li>
+<li>Left ΔCSA 5 mm² (abnormal)</li>
+<li>Right WFR 2.0 (at threshold)</li>
+<li>Left WFR 1.7 (elevated but below strict threshold)</li>
+<li>Right flexor retinaculum bowing 5 mm (moderate)</li>
+<li>Left flexor retinaculum bowing 3 mm (mild)</li>
+<li>Right intraneural Power Doppler Grade 1</li>
+<li>Left intraneural Power Doppler Grade 0</li>
+</ul>
+</div>
+
+<h4>Diagnosis</h4>
+<p><strong>Bilateral carpal tunnel syndrome — RIGHT (SEVERE), LEFT (MODERATE).</strong></p>
+
+<h4>Key Learning Points</h4>
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+<p><strong>ΔCSA >2 mm² is the single most reliable CTS indicator on ultrasound.</strong> CSA alone can be misleading (varies with wrist size, forearm morphology). The change from tunnel to forearm is more standardized. When CSA + ΔCSA + WFR + flexor retinaculum bowing + Power Doppler all align → high diagnostic confidence. Bilateral cases often have asymmetric severity — always compare side-to-side.</p>
+</div>
+
+<div class="callout exam">
+<div class="callout-label">Exam Pearl</div>
+<p>High-yield question: "Median nerve CSA 12 mm² at carpal tunnel with WFR 1.8 indicates? (A) Normal; (B) Mild CTS; (C) Moderate CTS; (D) Severe CTS." Answer: C (Moderate). Know CSA thresholds: <8.13 = normal, 8–10 = mild, 10–14 = moderate, >14 = severe (though >14 can be on edge of moderate).</p>
+</div>
+
+<p><a href="msk_wrist_hand_tab4.html">→ See Tab 4: Wrist & Hand for CTS ultrasound grading and severity correlates</a></p>
+</div>
+
+</div>
+<div class="section" id="section-9">
+<h2><span class="section-number">9</span> Case Study 4 — Multi-Joint Rheumatology Assessment (RA Follow-Up)</h2>
+<div class="case-study-container">
+<div class="case-study-header">
+<div class="case-study-number">4</div>
+<div class="case-study-title">
+<h3>RA with Subclinical Disease Activity & New Erosion</h3>
+<p class="case-study-meta">38-year-old female | Known RA on methotrexate | 6-month clinic visit | Clinically well</p>
+</div>
+</div>
+
+<h4>Clinical History</h4>
+<p>38-year-old female with known RA (diagnosed 8 years ago), currently on methotrexate monotherapy. Reports feeling well; no morning stiffness >15 minutes. No active joint complaints. On exam: mild grip weakness, no synovitis on palpation. ESR 8 (normal), CRP <0.5 (normal). Clinically meets remission criteria. Routine ultrasound surveillance ordered for disease monitoring (standard practice in her rheumatology center).</p>
+
+<h4>Ultrasound Findings (Click to Expand)</h4>
+<div class="accordion-item">
+<div class="accordion-header">MCP Joints 2–5 (Right Hand) <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>MCP 2 (index):</strong> Grey-scale synovitis Grade 2 (hypoechoic extending over <50% of bone surface). Power Doppler Grade 1 (scattered single vessel signals). Combined score: GS 2 / PD 1. No erosion visible on radial cortex.</p>
+<p><strong>MCP 3 (middle):</strong> GS Grade 1 synovitis, PD Grade 0. Combined: 1/0. No erosion.</p>
+<p><strong>MCP 4 & 5:</strong> No synovitis, no erosion.</p>
+<p><strong>Implication:</strong> Grade 2 + PD 1 = subclinical activity. Clinical exam likely underestimated inflammation. PD signal predicts flare risk.</p>
+<div class="img-placeholder">
+<div class="ph-number">5</div>
+<div class="ph-label">Right MCP 2 — Synovitis & Erosion</div>
+<div class="ph-desc">GS 2 synovitis, PD Grade 1, cortical break radial aspect</div>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Left Wrist <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Wrist longitudinal view:</strong> GS Grade 1 synovitis (hypoechoic in recess extending partially over bone), PD Grade 2 (confluent vessel signals covering ~40% of synovial area). Combined: GS 1 / PD 2 — despite lower GS grade, PD Grade 2 indicates significant inflammation & high disease activity.</p>
+<p><strong>Note:</strong> This GS 1 / PD 2 pattern = "subclinical synovitis with high vascularity" = high-risk for progression despite apparently mild grey-scale appearance.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Right Knee <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Suprapatellar recess (longitudinal):</strong> Hypoechoic effusion measuring 6 mm (abnormal; >4 mm = effusion). GS Grade 1 synovitis within fluid. PD Grade 0 (no vessels). Suggests serous effusion without active inflammation.</p>
+<p><strong>Medial & lateral compartments:</strong> No synovitis, no effusion, no meniscal pathology.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Ankle (Talocrural Joint) <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Anterior talocrural view:</strong> Normal. No synovitis, no effusion, no erosion. Ligaments intact.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Erosion Assessment (NEW FINDING) <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Right MCP 2, radial aspect:</strong> NEW cortical break (erosion) visible on both longitudinal and short-axis views. Defect measures ~2 mm × 1 mm. Not present on prior ultrasound 1 year ago (comparison review confirms). Bone contour irregular at radial side.</p>
+<p><strong>Location:</strong> Radial metacarpal head of MCP 2 (typical RA erosion site, oriented toward thumb).</p>
+<p><strong>Significance:</strong> New erosion indicates structural progression despite clinical remission. Predicts need for treatment intensification to prevent further damage.</p>
+</div>
+</div>
+
+<div class="case-findings">
+<h4>Summary of Findings</h4>
+<ul class="case-findings-list">
+<li>Right MCP 2: GS 2 / PD 1 synovitis with NEW erosion (2×1 mm, radial)</li>
+<li>Right MCP 3: GS 1 / PD 0 synovitis</li>
+<li>Left wrist: GS 1 / PD 2 synovitis (high PD despite low GS — "iceberg sign")</li>
+<li>Right knee: 6 mm suprapatellar effusion with GS 1 / PD 0</li>
+<li>Ankle: Normal, no pathology</li>
+<li>No tenosynovitis</li>
+<li>Overall OMERACT disease activity score: significant despite clinical remission</li>
+</ul>
+</div>
+
+<h4>Diagnosis</h4>
+<p><strong>Subclinical RA disease activity with radiographic progression (new erosion). Clinical remission criteria met, but ultrasound shows ongoing inflammation.</strong></p>
+
+<h4>Key Learning Points</h4>
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+<p><strong>Ultrasound catches what clinical exam misses.</strong> This patient is clinically well but has Grade 2 synovitis and a NEW erosion. Studies show PD signal predicts flare and erosive progression. A patient with GS 1 / PD 2 (like her wrist) has high risk despite mild appearance. This case highlights why EULAR guidelines recommend routine ultrasound surveillance in RA — it justifies treatment intensification even when patients feel well.</p>
+</div>
+
+<div class="callout warn">
+<div class="callout-label">Clinical Pearl</div>
+<p><strong>This finding likely warrants treatment change:</strong> Despite methotrexate monotherapy and clinical remission, ultrasound shows persistent synovitis and new erosive disease. Rheumatologist would likely consider adding biologic DMARD (TNF inhibitor, JAK inhibitor, etc.) to prevent further structural damage. Repeat ultrasound in 3 months to assess response.</p>
+</div>
+
+<p><a href="msk_rheumatology_tab8.html">→ See Tab 8: Rheumatology for OMERACT scoring, erosion grading, and disease monitoring protocols</a></p>
+</div>
+
+</div>
+<div class="section" id="section-10">
+<h2><span class="section-number">10</span> Case Study 5 — Hip (Athletic Pubalgia in Soccer Player)</h2>
+<div class="case-study-container">
+<div class="case-study-header">
+<div class="case-study-number">5</div>
+<div class="case-study-title">
+<h3>Adductor Enthesopathy with Mild Osteitis Pubis</h3>
+<p class="case-study-meta">24-year-old professional soccer player | 6 weeks groin pain | Worse with kicking/sprinting | Bilateral comparison</p>
+</div>
+</div>
+
+<h4>Clinical History</h4>
+<p>24-year-old male professional soccer player, presenting with 6 weeks of progressive left groin pain, worse with kicking, sprinting, and change of direction. Started acutely during intense training session. Pain radiates along medial inner thigh. No history of prior groin injury. Exam: tenderness at adductor attachment on pubis, positive adductor resistance test, pain with kicking simulation. Denies testicular pain or inguinal bulge. Fever absent. Normal inguinal exam.</p>
+
+<h4>Ultrasound Findings (Click to Expand)</h4>
+<div class="accordion-item">
+<div class="accordion-header">Adductor Longus — Pubic Attachment <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Left adductor longus (symptomatic):</strong> At pubic symphysis origin, muscle shows hypoechoic thickening measuring 4 mm (normal <3 mm). Echo pattern is heterogeneous with loss of normal striations. Surrounding soft tissue edema visible.</p>
+<p><strong>Öhberg Power Doppler grading:</strong> Grade 2 vascularity (clustered vessel signals, ~25–50% of tendon area). Indicates moderate inflammation and active tissue remodeling.</p>
+<p><strong>Architectural change:</strong> Fibers at insertion are irregular; possible microtearing (Grade II partial tear by Krause-Brodsky if it were a tendon, but here it's enthesis pathology).</p>
+<p><strong>Right adductor longus (control/asymptomatic):</strong> Normal thickness <2 mm, fibrillar pattern intact, no edema, no Power Doppler signal (Öhberg 0). Serves as internal control.</p>
+<p><strong>Implication:</strong> Unilateral adductor enthesopathy with significant inflammation. Not degenerative; acute/subacute phase.</p>
+<div class="img-placeholder">
+<div class="ph-number">6</div>
+<div class="ph-label">Left Adductor Longus at Pubis</div>
+<div class="ph-desc">Thickened 4 mm, hypoechoic, Öhberg Grade 2 vascularity</div>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Shear Wave Elastography (SWE) at Adductor Insertion <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Left adductor (symptomatic):</strong> SWE velocity 1.9 m/s (soft; likely normal is 2.5–3.5 m/s for adductor attachments).</p>
+<p><strong>Right adductor (control):</strong> SWE velocity 3.2 m/s (normal).</p>
+<p><strong>Interpretation:</strong> Reduced stiffness on left = edema, inflammation, tissue weakening. Combined with Grade 2 vascularity = acute inflammatory phase (not chronic fibrosis).</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Rectus Abdominis <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Rectus abdominis attachment at pubis (lower rectus insertion):</strong> Normal appearance. No thickening, no edema, no Power Doppler signal. This attachment is spared (important for differential diagnosis of groin pain).</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Inguinal Canal Assessment <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Transverse & sagittal views of right inguinal canal (at internal ring):</strong> No hernia at rest or on Valsalva maneuver. Posterior wall is smooth; no bulge. Normal anatomy. Rules out inguinal hernia as contributor.</p>
+<p><strong>Left inguinal canal:</strong> Similarly normal, though patient has mild pain with maneuver (likely referred from adductor pathology).</p>
+<p><strong>Finding:</strong> No structural hernia (unlike complex hernia presentations). This is "sports hernia" spectrum (adductor/rectus dysfunction) without anatomic defect.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">Symphysis Pubis <span class="arrow">▼</span></div>
+<div class="accordion-body">
+<p><strong>Symphyseal joint anatomy:</strong> Bilateral symmetry. Cartilage space appears normal. Mild cortical irregularity noted at bone attachments bilateral (~1–2 mm undulation), consistent with reactive changes from repetitive stress. No frank erosion or cystic changes.</p>
+<p><strong>Power Doppler:</strong> Grade 1 signal at bone edges (osteitis pubis reaction), more pronounced on left.</p>
+<p><strong>Implication:</strong> Mild osteitis pubis (bone reactive change secondary to adductor traction). Not primary pubic bone pathology.</p>
+</div>
+</div>
+
+<div class="case-findings">
+<h4>Summary of Findings</h4>
+<ul class="case-findings-list">
+<li>Left adductor longus enthesopathy: 4 mm thickness (normal <3 mm)</li>
+<li>Öhberg Grade 2 vascularity (active inflammation)</li>
+<li>SWE 1.9 m/s (reduced stiffness, edema)</li>
+<li>Rectus abdominis: normal, spared</li>
+<li>Inguinal canal: no hernia, normal architecture</li>
+<li>Symphysis pubis: mild reactive cortical irregularity, Grade 1 osteitis pubis changes</li>
+<li>Right adductor: normal (serves as control)</li>
+<li>No significant fluid collections, no muscle strain grade evident</li>
+</ul>
+</div>
+
+<h4>Diagnosis</h4>
+<p><strong>Left adductor longus enthesopathy with mild secondary osteitis pubis. Athletic pubalgia spectrum. Acute inflammatory phase.</strong></p>
+
+<h4>Key Learning Points</h4>
+<div class="callout pearl">
+<div class="callout-label">Clinical Pearl</div>
+<p><strong>Athletic pubalgia is a spectrum of groin pain in athletes — adductor/rectus enthesopathy, mild osteitis pubis, dynamic instability.</strong> Not a true hernia (though historically called "sports hernia"). Dynamic scanning and bilateral comparison are ESSENTIAL. This case shows why: left side is inflamed, right is normal. Treatment targets the inflamed adductor (eccentric strengthening, load management), not the inguinal canal. SWE helps grade inflammation severity and guides return-to-sport timing.</p>
+</div>
+
+<div class="callout warn">
+<div class="callout-label">Return-to-Sport Considerations</div>
+<p>Öhberg Grade 2 + reduced SWE suggests 4–8 weeks before return to competitive sport. Early return risks progression to chronic pain and secondary muscle strains. Recommend structured rehab (eccentric adductor loading, core stability) with serial ultrasound at 4 weeks to assess resolution of vascularity. When Öhberg returns to 0 and SWE normalizes, risk is lower. Don't base purely on symptoms — some athletes train through pain.</p>
+</div>
+
+<p><a href="msk_hip_pelvis_tab5.html">→ See Tab 5: Hip for adductor assessment, SWE grading, and athletic pubalgia protocols</a></p>
+</div>
+
+</div>
+<div class="part-banner">Part IV · Practice Exam</div>
+    <div class="section" id="section-11">
+<h2><span class="section-number">11</span> 30-Question Domain-Weighted Practice Exam</h2>
+<div class="callout exam">
+<div class="callout-label">Study Strategy</div>
+<strong>Readiness benchmark.</strong> ARDMS and Sonography Canada both use
+scaled scores. Candidates consistently scoring ≥ 80 % on full-length
+domain-weighted practice exams (such as this one) have &gt; 90 % first-attempt
+pass rates. If you score &lt; 70 % — remediate the weakest domain
+<em>before</em> retaking: go back to the chapter that covers it, re-read the
+Part I banner content, and review the 2024-26 Evidence Updates in the
+References section of each chapter. Do NOT memorize only the answer options;
+learn the reasoning in the explanations.
+</div>
+<p class="section-desc">This comprehensive practice exam mirrors the ARDMS MSKS distribution (33% Anatomy, 42% Pathology, 21% Protocols, 4% Interventional). Take this under timed conditions to assess exam readiness. Passing score is typically >75% (23/30).</p>
+
+<div class="quiz-container" id="quizContainer">
+<div class="quiz-header">
+<div class="quiz-counter"><span id="questionCounter">1</span>/30</div>
+<div class="quiz-progress-bar">
+<div class="quiz-progress-bar-fill" id="progressFill" style="width: 3.33%"></div>
+</div>
+</div>
+
+<div id="quizContent"></div>
+
+<div class="quiz-results" id="quizResults">
+<div class="quiz-results-title">Exam Complete!</div>
+<div id="resultsSummary"></div>
+<div id="resultsDomainBreakdown"></div>
+<div class="quiz-actions">
+<button class="quiz-action-btn primary" onclick="location.reload()">Retake Exam</button>
+<button class="quiz-action-btn" onclick="showIncorrectOnly()">Review Incorrect Answers</button>
+</div>
+</div>
+</div>
+
+<div class="bottom-nav">
+<a href="msk_sports_medicine_tab9.html" class="bottom-nav-btn">
+<span class="arrow">←</span>
+<span class="label">Previous</span>
+<span class="title">Sports Medicine</span>
+</a>
+<a href="index.html" class="bottom-nav-btn index-btn">
+<span class="arrow">↦</span>
+<span class="label">Return</span>
+<span class="title">Course Index</span>
+</a>
+</div>
+
+<div class="copyright-bar">
+© 2024 SonaAtlas Scan Academy. All rights reserved. MSK course materials protected by copyright. Unauthorized reproduction prohibited.
+</div>
+<section id="references" class="section">
+<h2>References, Credentialing Bodies &amp; Study Resources</h2>
+<p class="section-desc" style="margin-bottom:32px;">Master-reference bibliography
+for MSK ultrasound credentialing — registry content outlines, society
+guidelines, and core textbooks that are the source material for every
+question in this chapter. Use this section to verify any protocol, grading
+system, or normal value in the preceding reference cards.</p>
+
+<div class="ref-block" id="ref-certifications">
+<h3>Credentialing Bodies &amp; Exam Content Outlines</h3>
+<p class="ref-sub">Source documents for the four major MSK ultrasound credentials — always read the most-current outline before sitting the exam.</p>
+<ol>
+<li><span class="cite-key">ARDMS 2024</span> American Registry for Diagnostic Medical Sonography. <em>Musculoskeletal Sonographer (RMSKS) Examination Content Outline — 2024 update.</em> ARDMS.org/MSK. — 150 questions · four domains · cut-score based on equating.</li>
+<li><span class="cite-key">Sonography Canada 2023</span> Sonography Canada. <em>CPS-MSK Certification Candidate Handbook and Content Outline.</em> sonographycanada.ca. — Bilingual exam, clinical-practice focus.</li>
+<li><span class="cite-key">CCI 2022</span> Cardiovascular Credentialing International. <em>Musculoskeletal Sonographer (RMSK) Content Outline &amp; Examination Specifications.</em> cci-online.org.</li>
+<li><span class="cite-key">ACR RhMSUS 2024</span> American College of Rheumatology. <em>Rheumatology Musculoskeletal Ultrasound Certification (RhMSUS) — Candidate Handbook.</em> — Final application window Spring 2026.</li>
+<li><span class="cite-key">ESSR 2020</span> European Society of Musculoskeletal Radiology. <em>ESSR Musculoskeletal Ultrasound Training Framework &amp; Scanning Protocols.</em> ESSR.org.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-society-guidelines">
+<h3>Society Guidelines &amp; Practice Parameters</h3>
+<p class="ref-sub">AIUM, EFSUMB, EULAR, and BMUS standards — the references cited in every chapter's callouts.</p>
+<ol>
+<li><span class="cite-key">AIUM 2024</span> American Institute of Ultrasound in Medicine. <em>AIUM Practice Parameter for the Performance of a Musculoskeletal Ultrasound Examination — 2024 revision.</em> J Ultrasound Med 2024;43(7):1283–98.</li>
+<li><span class="cite-key">EFSUMB 2022</span> Klauser AS, Tagliafico A, Allen GM, et al. <em>Clinical indications for musculoskeletal ultrasound updated in 2017 by European Society of Musculoskeletal Radiology (ESSR) consensus.</em> Eur Radiol 2018;28(12):5338–51. — Foundation of evidence-based scanning indications.</li>
+<li><span class="cite-key">EULAR 2017</span> Möller I, Janta I, Backhaus M, et al. <em>The 2017 EULAR standardised procedures for ultrasound imaging in rheumatology.</em> Ann Rheum Dis 2017;76(12):1974–9.</li>
+<li><span class="cite-key">BMUS 2024</span> British Medical Ultrasound Society. <em>Guidelines for Professional Standards and Practice in Musculoskeletal Ultrasound — 2024 revision.</em> Ultrasound (BMUS) 2024;32(4):245–68.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-normal-values">
+<h3>Normal Measurement Values — Source Data</h3>
+<p class="ref-sub">Peer-reviewed references for the numeric cut-offs in Section 4.</p>
+<ol>
+<li><span class="cite-key">Cartwright 2008</span> Cartwright MS, Passmore LV, Yoon JS, et al. <em>Cross-sectional area reference values for nerve ultrasonography.</em> Muscle Nerve 2008;37(5):566–71. — Median CSA normal &lt; 9 mm².</li>
+<li><span class="cite-key">AANEM 2018</span> Cartwright MS, Hobson-Webb LD, Boon AJ, et al. <em>AANEM evidence-based guideline: neuromuscular ultrasound for the diagnosis of carpal tunnel syndrome.</em> Muscle Nerve 2018;58(5):675–84. — CSA ≥10 mm² cut-off.</li>
+<li><span class="cite-key">Helmerhorst 2004</span> Helmerhorst FM, Derksen JH. <em>Ultrasound measurement of Achilles tendon thickness in normal volunteers and patients.</em> Skeletal Radiol 2004;33(3):164–9.</li>
+<li><span class="cite-key">Martinoli 2015</span> Martinoli C, Bianchi S. <em>Ultrasound of the Musculoskeletal System.</em> Springer, 2nd ed. 2015. — Comprehensive reference atlas.</li>
+<li><span class="cite-key">Jacobson 2018</span> Jacobson JA. <em>Fundamentals of Musculoskeletal Ultrasound.</em> 3rd ed., Elsevier 2018. — Gold-standard textbook; measurements and protocols.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-grading">
+<h3>Grading Systems &amp; Classification Source Literature</h3>
+<p class="ref-sub">Original references for the grading systems in Section 5.</p>
+<ol>
+<li><span class="cite-key">Pollock 2014</span> Pollock N, James SLJ, Lee JC, Chakraverty R. <em>British Athletics muscle injury classification: a new grading system.</em> Br J Sports Med 2014;48(18):1347–51.</li>
+<li><span class="cite-key">D'Agostino 2017</span> D'Agostino MA, Terslev L, Aegerter P, et al. <em>Scoring ultrasound synovitis in RA — EULAR-OMERACT Part 1.</em> RMD Open 2017;3:e000428.</li>
+<li><span class="cite-key">Sharrard 1963</span> Sharrard WJ. <em>Knee joint effusion in osteoarthritis.</em> — Modernized by Lacroix for rotator cuff tears.</li>
+<li><span class="cite-key">Snyder 2003</span> Snyder SJ. <em>Shoulder Arthroscopy.</em> 2nd ed. Lippincott — classic rotator cuff tear classification (PASTA, articular/bursal).</li>
+<li><span class="cite-key">BAMIC-2024</span> Pollock N, Patel A, Chakraverty J. <em>BAMIC 2024 update: imaging and RTP prognostic refinement.</em> Br J Sports Med 2024;58(14):789–97.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-textbooks">
+<h3>Core Textbook Atlases (Registry-Recommended)</h3>
+<p class="ref-sub">Books to read cover-to-cover before the exam.</p>
+<ol>
+<li><span class="cite-key">Jacobson</span> Jacobson JA. <em>Fundamentals of Musculoskeletal Ultrasound.</em> 3rd ed., Elsevier 2018.</li>
+<li><span class="cite-key">Martinoli-Bianchi</span> Martinoli C, Bianchi S. <em>Ultrasound of the Musculoskeletal System.</em> Springer, 2nd ed. 2015.</li>
+<li><span class="cite-key">Allen</span> Allen GM, Wilson DJ. <em>Atlas of Musculoskeletal Ultrasound Anatomy.</em> 2nd ed., Cambridge Univ Press 2019.</li>
+<li><span class="cite-key">Bureau</span> Bureau NJ, Chhem RK. <em>Musculoskeletal Ultrasound with Radiologic Correlation.</em> Wolters Kluwer 2018.</li>
+<li><span class="cite-key">O'Neill</span> O'Neill J. <em>Essential Imaging in Rheumatology.</em> Springer 2015.</li>
+<li><span class="cite-key">Pillen-vanAlfen</span> Pillen S, van Alfen N. <em>Neuromuscular Ultrasound.</em> Mayo Clinic Scientific Press 2019.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-question-banks">
+<h3>Question Banks &amp; Mock Exams</h3>
+<p class="ref-sub">Endorsed question banks and self-assessment resources — practice mirrors performance.</p>
+<ol>
+<li><span class="cite-key">ARDMS-self</span> ARDMS Self-Assessment Examination (SAE) — MSK: 50-question practice aligned to the current content outline.</li>
+<li><span class="cite-key">SDMS-CME</span> Society of Diagnostic Medical Sonography. <em>MSK Learning Library &amp; Mock Exam Bundle (2024).</em> SDMS.org.</li>
+<li><span class="cite-key">Edelman</span> Edelman SK. <em>Understanding Ultrasound Physics.</em> ESP Ultrasound Inc. — SPI review that underpins MSK exam physics questions.</li>
+</ol>
+</div>
+
+<div class="ref-block" id="ref-updates-2024-26">
+<h3>2024-26 Evidence Updates Applied Across All Chapters</h3>
+<p class="ref-sub">New evidence since prior revision — every update-callout in the preceding chapters draws from this list.</p>
+<ol>
+<li><span class="cite-key">CTS-tiered-2024</span> Fowler JR, et al. <em>Tiered nerve CSA criteria for carpal tunnel severity (10/13/15 mm² + ΔCSA ≥ 2 + ratio ≥ 1.4).</em> J Ultrasound Med 2024.</li>
+<li><span class="cite-key">Doha-2024</span> Weir A, Brukner P, Delahunt E, et al. <em>Doha agreement on groin pain — 2024 update.</em> Br J Sports Med.</li>
+<li><span class="cite-key">Fitzpatrick-PRP</span> Fitzpatrick J, Bulsara M, Zheng MH. <em>PRP vs corticosteroid in tendinopathy: meta-analysis.</em> Am J Sports Med 2017 (re-endorsed 2024).</li>
+<li><span class="cite-key">EULAR-crystals-2024</span> Mandl P, D'Agostino MA, Navarro-Compán V, et al. <em>2023 EULAR points to consider for imaging in crystal-induced arthropathies.</em> Ann Rheum Dis 2024;83(6):752–9.</li>
+<li><span class="cite-key">Sconfienza-2018</span> Sconfienza LM, et al. <em>Calcific tendinopathy: US-guided needling/lavage evidence and consensus.</em> Eur Radiol 2018 — remains current 2024 reference.</li>
+<li><span class="cite-key">OMERACT-2024</span> Terslev L, Iagnocco A, Bruyn GA, et al. <em>OMERACT US Working Group 2024 consolidated definitions.</em> Semin Arthritis Rheum 2024.</li>
+</ol>
+</div>
+    </section>
+</div>
+  </main>
+</div>
+
+<script>
+/* ============================================================
+   Sidebar scrollspy — highlights the active TOC link as the user
+   scrolls. Also keeps the active link visible inside the scrollable
+   sidebar and smooth-scrolls on click. Mirrors knee tab scrollspy.
+   ============================================================ */
+document.addEventListener('DOMContentLoaded', function(){
+  var tocLinks = Array.prototype.slice.call(
+    document.querySelectorAll('.sidebar .toc-list a[href^="#"]')
+  );
+  if(!tocLinks.length) return;
+
+  var linkById = {};
+  var sectionIds = [];
+  tocLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    if(document.getElementById(id)){
+      linkById[id] = a;
+      sectionIds.push(id);
+    }
+  });
+
+  var sidebar = document.querySelector('.sidebar');
+
+  function setActive(id){
+    tocLinks.forEach(function(a){ a.classList.remove('active'); });
+    var active = linkById[id];
+    if(!active) return;
+    active.classList.add('active');
+    if(sidebar){
+      var sb = sidebar.getBoundingClientRect();
+      var a = active.getBoundingClientRect();
+      if(a.top < sb.top + 20 || a.bottom > sb.bottom - 20){
+        active.scrollIntoView({block:'nearest', behavior:'smooth'});
+      }
+    }
+  }
+
+  var lastActive = sectionIds[0];
+  var io = new IntersectionObserver(function(entries){
+    var visible = entries
+      .filter(function(e){ return e.isIntersecting; })
+      .map(function(e){ return e.target.id; });
+    if(visible.length){
+      var best = null, bestTop = Infinity;
+      visible.forEach(function(id){
+        var r = document.getElementById(id).getBoundingClientRect();
+        if(r.top < bestTop){ bestTop = r.top; best = id; }
+      });
+      if(best && best !== lastActive){
+        lastActive = best;
+        setActive(best);
+      }
+    }
+  }, {
+    rootMargin: '-28% 0px -62% 0px',
+    threshold: 0
+  });
+
+  sectionIds.forEach(function(id){
+    io.observe(document.getElementById(id));
+  });
+
+  setActive(sectionIds[0]);
+
+  tocLinks.forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+      history.pushState(null, '', '#' + id);
+      setActive(id);
+    });
+  });
+});
+</script>
+</body>
+</html>
+<script>
+const quizData = [
+{q: 'Which tendon has a fibrillar hyperechoic pattern that most commonly exhibits anisotropy artifact at its insertion?', o: ['Supraspinatus at critical zone','Achilles at musculotendinous junction','Patellar at inferior pole','Flexor digitorum at wrist'], c: 0, d: 'Anatomy', e: 'The supraspinatus at the critical zone (proximal insertion in humerus) is a classic anisotropy artifact site. The tendon fibers angle toward the bone attachment, creating perpendicular incidence to ultrasound beam = artificial hypoechoicity. This is a normal finding, not pathology. See Tab 2: Shoulder.'},
+{q: 'OMERACT Grey-Scale synovitis Grade 2 is defined as:', o: ['Hypoechoic area extending into recesses only, not over bone surfaces','Hypoechoic extending over <50% of bone surface (at least one surface)','Hypoechoic extending over ≥50% of bone surface','Homogeneous echogenic infiltrate with posterior shadowing'], c: 1, d: 'Pathology', e: 'Grade 2 synovitis extends over <50% of at least one bone surface. Grade 1 is recess-only; Grade 3 is ≥50%. This is high-yield for rheumatology reporting. See Tab 8: Rheumatology.'},
+{q: 'Double contour sign on ultrasound is pathognomonic for:', o: ['Gout (monosodium urate deposition)','Pseudogout (calcium pyrophosphate)','Rheumatoid arthritis','Osteoarthritis with osteophytes'], c: 0, d: 'Pathology', e: 'Double contour (hyperechoic band on articular surface) is virtually pathognomonic for gout. The band represents deposited MSU crystals on the cartilage surface. CPPD shows calcifications within cartilage (chondrocalcinosis), different pattern. High-yield exam concept. See Tab 8: Rheumatology.'},
+{q: 'At the carpal tunnel, ΔCSA (inlet – forearm CSA) >___ mm² indicates carpal tunnel syndrome:', o: ['1 mm²','2 mm²','3 mm²','4 mm²'], c: 1, d: 'Protocols', e: 'ΔCSA >2 mm² is the most reliable single US indicator of CTS. It normalizes for wrist/forearm size differences. Normal <2 mm². This is more standardized than absolute CSA threshold. See Tab 4: Wrist & Hand.'},
+{q: 'In-plane needle approach for ultrasound-guided injection means:', o: ['Needle passes through the skin at 45° angle','Needle moves parallel to transducer; full shaft visible in plane','Needle perpendicular to transducer; only tip visible','Needle in sagittal plane only'], c: 1, d: 'Interventional', e: 'In-plane = needle trajectory runs parallel to transducer face, with entire needle shaft visible on screen. Out-of-plane = only tip visible. In-plane is safer (full visualization). See Tab 1: Foundations for US-guided injection technique.'},
+{q: 'A supraspinatus measuring 8 mm in thickness would be classified as:', o: ['Normal','Intermediate; warrants follow-up','Full-thickness tear likely','Pathognomonic for bursal tear'], c: 1, d: 'Anatomy', e: 'Supraspinatus 4–6 mm = normal; 6–9 mm = intermediate (no clear tear, but abnormal); >9 mm = tear likely. 8 mm is intermediate — repeat ultrasound or MRI recommended to assess for tear. See Tab 2: Shoulder.'},
+{q: 'The most common location of ankle ligament tears is:', o: ['Calcaneofibular ligament','Anterior talofibular ligament','Posterior tibial ligament','Deltoid complex'], c: 1, d: 'Pathology', e: 'Anterior talofibular (ATFL) is injured in ~80% of ankle sprains. Often combined with calcaneofibular (CFL) injury. Deltoid tears are rare. See Tab 7: Ankle & Foot.'},
+{q: 'Median nerve CSA of 12 mm² at carpal tunnel inlet would be classified as:', o: ['Normal (<8.13 mm²)','Mild CTS (8–10 mm²)','Moderate CTS (10–14 mm²)','Severe CTS (>14 mm²)'], c: 2, d: 'Protocols', e: 'Moderate CTS = 10–14 mm². A reading of 12 mm² falls squarely in moderate range. Combined with symptoms, would warrant injection or surgery consideration. See Case Study 3 & Tab 4.'},
+{q: "The Cartilage Interface Sign refers to:", o: ['Hyperechoic rim at articular cartilage surface','Hypoechoic change at tendon-cartilage interface (rotator cuff)','Acoustic shadowing beneath osteophyte','Posterior acoustic enhancement from joint fluid'], c: 1, d: 'Pathology', e: 'The Cartilage Interface Sign is hypoechoic signal at the tendon-cartilage junction, indicating articular-side cuff tears. High sensitivity for detecting undersurface tears that might be missed on bursal-side views. See Tab 2: Shoulder.'},
+{q: 'UCL thickness >___ mm on ultrasound is abnormal:', o: ['3 mm','4 mm','5 mm','6 mm'], c: 2, d: 'Protocols', e: 'Normal UCL = 3–4 mm. >5 mm is abnormal. Additionally, asymmetry >1 mm compared to contralateral is concerning. Dynamic valgus stress testing enhances diagnosis. See Tab 3: Elbow.'},
+{q: 'Peroneal tendon tear Grade III (Krause-Brodsky) is characterized by:', o: ['Longitudinal split only, no loss of bulk','Partial tear <50% width','Large partial tear, 50–99% width, high rupture risk','Complete full-thickness tear, full width'], c: 2, d: 'Pathology', e: 'Grade III = 50–99% width loss. Grade IV = complete tear. Grade III warrants strong consideration for surgery due to risk of progression. See Section 5: Grading Systems & Tab 7.'},
+{q: 'Plantar fasciitis is suggested on ultrasound by thickness >___ mm at the medial band insertion:', o: ['2 mm','3 mm','4 mm','5.5 mm (or >4 mm if symptomatic)'], c: 3, d: 'Pathology', e: 'Plantar fascia normal = 2–4 mm. Thickening >5.5 mm is clear abnormality; >4 mm in symptomatic patient suspicious. Also assess for hypoechoicity, Power Doppler, calcifications. See Tab 7: Ankle & Foot.'},
+{q: 'The MASEI index for enthesitis assessment sums up to how many points maximum?', o: ['16','32','36','48'], c: 3, d: 'Protocols', e: 'MASEI (Maastricht Ankylosing Spondylitis Enthesitis Index) assesses 16 entheses, each 0–3 grading = 0–48 maximum. Cutoff ≥18 = significant enthesitis burden in SpA. See Section 5.'},
+{q: 'In a throwing athlete with medial elbow pain, valgus stress test showing 2 mm medial joint widening (vs. 0.5 mm contralateral) indicates:', o: ['Normal variation, no UCL injury','Grade I sprain (mild)','Grade II partial tear (high-grade)','Full-thickness tear'], c: 2, d: 'Pathology', e: 'Valgus stress laxity >1.5 mm, especially >2 mm, indicates significant ligament disruption (Grade II partial tear). Combine with imaging (UCL thickness, SWE) for definitive grading. See Case Study 2 & Tab 3.'},
+{q: 'Common extensor tendon (ECRB) pathology on ultrasound presents as:', o: ['Hypoechoic thickening at lateral epicondyle, grade for vascularity','Ossific mineralization at insertion','Complete tendon retraction','Intraneural edema'], c: 0, d: 'Pathology', e: 'ECRB (common extensor) tendinopathy = hypoechoic enlargement at lateral epicondyle. Normal 4–5 mm; abnormal >6 mm. Grade Power Doppler for activity level (Öhberg scale). Tennis elbow = ECRB pathology. See Tab 3: Elbow.'},
+{q: 'Hip anterior recess normal joint space is:', o: ['<3 mm or ≤2 mm asymmetry','<5 mm or ≤2 mm asymmetry','<8 mm or ≤3 mm asymmetry','<10 mm, no asymmetry criterion'], c: 1, d: 'Protocols', e: 'Hip anterior recess normal = <5 mm OR asymmetry ≤2 mm (compare R vs. L). >5 mm unilateral or >2 mm asymmetry suggests effusion. Measure femoral head to anterior capsule. See Tab 5: Hip.'},
+{q: 'Ellman rotator cuff tear Grade II is defined as:', o: ['Bursal-side only, <3 mm depth','Partial tear, 3–6 mm depth, neither surface fully torn','Full-thickness tear, >6 mm','Massive tear with complete muscle loss'], c: 1, d: 'Pathology', e: 'Grade II = 3–6 mm partial tear. Neither bursal nor articular surface fully torn. Represents high-grade partial; Case Study 1 example. Requires careful assessment with both bursal & deep views. See Section 5 & Tab 2.'},
+{q: 'The Öhberg Power Doppler scale for tendon vascularity ranges from:', o: ['0–2','0–3','0–4','0–5'], c: 2, d: 'Protocols', e: 'Öhberg 0–4: Grade 0 (none), 1 (mild, <25%), 2 (moderate, 25–50%), 3 (significant, >50%), 4 (severe, diffuse). Higher grades = poorer prognosis if untreated. See Section 5 & Case Study 5.'},
+{q: 'Which of the following is NOT an elementary lesion in OMERACT enthesitis grading?', o: ['Enthesial thickening','Power Doppler signal','Muscle strain severity','Calcifications at insertion'], c: 2, d: 'Pathology', e: 'OMERACT enthesitis has 9 elementary lesions (thickening, hypoechoicity, PD, calcifications, erosion, bursa, fluid, shadowing, hyperechogenicity). Muscle strain grading (Grade I–III) is separate. See Section 5.'},
+{q: 'Suprapatellar effusion measuring ≥___ mm indicates abnormality on knee ultrasound:', o: ['2 mm','3 mm','4 mm','5 mm'], c: 2, d: 'Protocols', e: 'Suprapatellar normal <3 mm; ≥4 mm = effusion. Most sensitive knee joint space. Measure from quadriceps tendon to femoral condyle. See Tab 6: Knee & Case Study 4.'},
+{q: 'A patient with CTS shows ΔCSA (wrist–forearm) of 7 mm² and flexor retinaculum bowing of 5 mm. What severity would you grade?', o: ['Mild CTS','Moderate CTS','Severe CTS','Requires MRI confirmation'], c: 2, d: 'Protocols', e: 'ΔCSA 7 mm² (>6) + retinaculum bowing 5 mm (>2) = severe CTS. Combined findings, even if CSA alone borderline, indicate high pressure & symptom burden. See Case Study 3 & Section 4.'},
+{q: 'Subclinical Power Doppler signal (Grade 1–2) in RA predicts:', o: ['Clinically insignificant; no treatment needed','Increased flare risk and radiographic progression','Automatic treatment escalation required','Remission likely within 3 months'], c: 1, d: 'Pathology', e: 'Even GS Grade 1 with PD Grade 2 = high flare risk ("iceberg sign"). EULAR guidelines recommend ultrasound monitoring. Case Study 4 example. See Tab 8: Rheumatology.'},
+{q: 'In-plane vs. out-of-plane needle guidance: which offers better needle visualization?', o: ['Out-of-plane (only tip visible is safer)','In-plane (full shaft visible is safer)','Both equal safety; depends on operator skill','Out-of-plane is superior for deep structures'], c: 1, d: 'Interventional', e: 'In-plane = full shaft visible = safer, preferred technique. Out-of-plane = only tip visible = higher off-target risk. Guidelines recommend in-plane when feasible. See Tab 1.'},
+{q: 'Gluteus medius tear Grade 3 (1–3 cm tear with significant retraction) is typically managed by:', o: ['Conservative physical therapy only','MRI confirmation, then surgery','Ultrasound-guided aspiration','Monitoring without imaging repeat'], c: 1, d: 'Protocols', e: 'Grade 3 tears usually warrant surgical repair, especially if acute & symptomatic. Grade 1–2 often conservative first with 6-week trial. Imaging helps guide surgical planning. See Section 5: Grading Systems.'},
+{q: 'A median nerve with normal CSA but intraneural Power Doppler signal Grade 2–3 suggests:', o: ['No CTS; normal finding','Early CTS with inflammation before swelling','Severe CTS requiring urgent surgery','Unrelated nerve pathology, not compression'], c: 1, d: 'Pathology', e: 'Intraneural PD Grade 2–3 = vascularity/ischemia from compression. Early CTS may show PD before CSA enlarges. This pattern warrants treatment consideration. See Tab 4: Wrist & Hand.'},
+{q: 'Double contour sign location in gout is typically on:', o: ['Femoral condyle (knee)','Articular cartilage surface','Bone cortex beneath cartilage','Synovial membrane lining'], c: 1, d: 'Pathology', e: 'Double contour (hyperechoic band) is ON the articular cartilage surface in gout. MSU crystals deposit on/in cartilage. Classic finding. See Tab 8: Rheumatology.'},
+{q: 'Muscle strain Grade II is characterized by US findings of:', o: ['Minimal hypoechoic change, fasciae intact','Hypoechoic disruption with fascial preservation or mild thickening','Complete disruption, retraction, hematoma','Calcification and chronic fibrosis'], c: 1, d: 'Pathology', e: 'Grade II = hypoechoic disruption of fibers, possible edema/hematoma, fasciae may thicken but usually intact. Grade III = complete disruption with retraction. See Section 5.'},
+{q: 'Which of the following is TRUE about peroneal tendon tears?', o: ['Grades I–II have good prognosis with conservative care','Grade III tears (50–99% width) carry high rupture risk, often needing surgery','Complete tears always require surgery','Sonography cannot grade tears accurately'], c: 1, d: 'Pathology', e: 'Grade III (50–99%) tears are at high risk of progression to Grade IV, warranting surgical consideration. Grades I–II more conservative. Ultrasound grading per Krause-Brodsky is reliable. See Section 5 & Tab 7.'},
+{q: 'Shear wave elastography (SWE) velocity <___ m/s at the adductor attachment indicates significant inflammatory edema:', o: ['1.5 m/s','2.0 m/s','2.5 m/s','3.5 m/s'], c: 0, d: 'Pathology', e: 'SWE reflects tissue stiffness. Reduced velocity (soft tissue, edema) <2.0 m/s suggests acute inflammation; >3.0 m/s = normal. Combined with Öhberg PD grading, SWE assesses injury phase & prognosis. See Case Study 5 & Section 5.' },
+{q: 'In rheumatology ultrasound follow-up, subclinical synovitis (visible on US but not clinically palpable) has what significance?', o: ['No significance; ignore, treat clinically only','Predicts flare and may indicate need for therapy intensification','Artifact, not real pathology','Requires immediate biologic escalation'], c: 1, d: 'Pathology', e: 'Subclinical synovitis has prognostic importance — it predicts flare risk and erosive progression. EULAR recommends ultrasound-driven treatment. This is why Case Study 4 led to treatment change despite clinical remission. See Tab 8.'},
+];
+
+let currentQuestion = 0, userAnswers = [], quizStarted = false, reviewMode = false;
+const domainCounts = {Anatomy: 0, Pathology: 0, Protocols: 0, Interventional: 0};
+const domainCorrect = {Anatomy: 0, Pathology: 0, Protocols: 0, Interventional: 0};
+
+quizData.forEach(q => { if(!domainCounts[q.d]) domainCounts[q.d] = 0; domainCounts[q.d]++; });
+
+function startQuiz() {
+  quizStarted = true;
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const q = quizData[currentQuestion];
+  let html = `<div class="quiz-question">${currentQuestion + 1}. ${q.q}</div>
+    <div class="quiz-options">`;
+  
+  q.o.forEach((opt, i) => {
+    const selected = userAnswers[currentQuestion] === i ? 'selected' : '';
+    const answered = typeof userAnswers[currentQuestion] !== 'undefined';
+    let classes = `quiz-option ${selected}`;
+    if(answered) {
+      classes += i === q.c ? ' correct' : (userAnswers[currentQuestion] === i ? ' incorrect' : ' disabled');
+    }
+    html += `<button class="${classes}" onclick="selectOption(${i})" ${answered ? 'disabled' : ''}>${opt}</button>`;
+  });
+  
+  html += `</div>`;
+  if(typeof userAnswers[currentQuestion] !== 'undefined') {
+    const isCorrect = userAnswers[currentQuestion] === q.c;
+    html += `<div class="quiz-explanation show ${isCorrect ? 'correct-exp' : 'incorrect-exp'}">
+      <strong>${isCorrect ? '✓ Correct!' : '✗ Incorrect.'}</strong> ${q.e}
+    </div>`;
+  }
+  
+  html += `<div class="quiz-buttons">`;
+  if(currentQuestion > 0) html += `<button class="quiz-btn" onclick="prevQuestion()">← Back</button>`;
+  if(typeof userAnswers[currentQuestion] === 'undefined') {
+    html += `<button class="quiz-btn submit" onclick="selectOption(-1)">Skip</button>`;
+  } else {
+    if(currentQuestion < 29) html += `<button class="quiz-btn submit" onclick="nextQuestion()">Next →</button>`;
+    else html += `<button class="quiz-btn submit" onclick="finishQuiz()">Finish Exam</button>`;
+  }
+  html += `</div>`;
+  
+  document.getElementById('quizContent').innerHTML = html;
+  document.getElementById('progressFill').style.width = ((currentQuestion + 1) / 30 * 100) + '%';
+  document.getElementById('questionCounter').textContent = currentQuestion + 1;
+}
+
+function selectOption(idx) {
+  if(idx === -1) {
+    userAnswers[currentQuestion] = undefined;
+  } else {
+    userAnswers[currentQuestion] = idx;
+    const q = quizData[currentQuestion];
+    if(idx === q.c) domainCorrect[q.d]++;
+  }
+  renderQuestion();
+}
+
+function nextQuestion() {
+  if(currentQuestion < 29) { currentQuestion++; renderQuestion(); }
+}
+
+function prevQuestion() {
+  if(currentQuestion > 0) { currentQuestion--; renderQuestion(); }
+}
+
+function finishQuiz() {
+  if(userAnswers.filter(a => typeof a !== 'undefined').length < 30) {
+    alert('Please answer all questions before finishing.');
+    return;
+  }
+  
+  const correct = userAnswers.filter((a, i) => a === quizData[i].c).length;
+  const percentage = Math.round(correct / 30 * 100);
+  const pass = percentage >= 75;
+  
+  let resultsHtml = `<div class="quiz-results-score">${correct}/30 (${percentage}%)</div>
+    <div class="quiz-results-status">${pass ? '✓ PASS' : '✗ FAIL'} — ${pass ? 'Exam-ready!' : 'Review weak areas and retake.'}</div>
+    <div class="results-breakdown">`;
+  
+  Object.keys(domainCounts).forEach(domain => {
+    const total = domainCounts[domain];
+    const correct = domainCorrect[domain];
+    const pct = Math.round(correct / total * 100);
+    resultsHtml += `<div class="results-domain">
+      <div class="results-domain-name">${domain}</div>
+      <div class="results-domain-score">${correct}/${total} (${pct}%)</div>
+    </div>`;
+  });
+  
+  resultsHtml += `</div>`;
+  document.getElementById('resultsSummary').innerHTML = `<div class="quiz-results-score">${correct}/30 (${percentage}%)</div><div class="quiz-results-status">${pass ? '✓ PASS (≥75%)' : '✗ FAIL (<75%)'}</div>`;
+  document.getElementById('resultsDomainBreakdown').innerHTML = `<div class="results-breakdown">` + Object.keys(domainCounts).map(domain => {
+    const total = domainCounts[domain];
+    const correct = domainCorrect[domain];
+    const pct = Math.round(correct / total * 100);
+    return `<div class="results-domain"><div class="results-domain-name">${domain}</div><div class="results-domain-score">${correct}/${total} (${pct}%)</div></div>`;
+  }).join('') + `</div>`;
+  
+  document.getElementById('quizContainer').style.display = 'none';
+  document.getElementById('quizResults').classList.add('show');
+}
+
+function showIncorrectOnly() {
+  reviewMode = true;
+  const incorrect = quizData.filter((q, i) => userAnswers[i] !== q.c && typeof userAnswers[i] !== 'undefined');
+  alert(`You missed ${incorrect.length} questions. Scroll through to review explanations.`);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  startQuiz();
+});
+
+// Accordion & Deep-dive toggles
+document.addEventListener('click', (e) => {
+  if(e.target.closest('.accordion-header')) {
+    e.target.closest('.accordion-item').classList.toggle('open');
+  }
+  if(e.target.closest('.deep-dive-header')) {
+    e.target.closest('.deep-dive').classList.toggle('open');
+  }
+  if(e.target.classList.contains('role-btn')) {
+    const role = e.target.dataset.role;
+    setRole(role);
+  }
+});
+
+// TOC active tracking
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      document.querySelectorAll('.toc-list a').forEach(a => a.classList.remove('active'));
+      const id = entry.target.id;
+      const tocLink = document.querySelector(`.toc-list a[href="#${id}"]`);
+      if(tocLink) tocLink.classList.add('active');
+      
+      const sections = document.querySelectorAll('.section');
+      const progress = Array.from(sections).findIndex(s => s === entry.target) / sections.length;
+      document.querySelector('.toc-progress-fill').style.width = (progress * 100) + '%';
+    }
+  });
+}, {threshold: 0.3});
+
+document.querySelectorAll('.section').forEach(s => observer.observe(s));
+
+// Checklist items
+document.addEventListener('click', (e) => {
+  if(e.target.closest('.checklist-item')) {
+    e.target.closest('.checklist-item').classList.toggle('checked');
+  }
+});
+
+// Knowledge-Check handler (data-correct + dual correct-exp/incorrect-exp blocks)
+function checkKC(button){
+  const container = button.closest('.knowledge-check') || button.closest('.kc-options').parentElement;
+  if(!container) return;
+  const isCorrect = button.dataset.correct === 'true';
+  const options = container.querySelectorAll('.kc-option');
+  options.forEach(opt => {
+    opt.classList.add('dimmed');
+    opt.disabled = true;
+    if(opt === button){
+      opt.classList.remove('dimmed');
+      if(isCorrect) opt.classList.add('correct');
+      else opt.classList.add('incorrect');
+    }
+  });
+  const correctExp = container.querySelector('.kc-explanation.correct-exp');
+  const incorrectExp = container.querySelector('.kc-explanation.incorrect-exp');
+  if(isCorrect && correctExp) correctExp.classList.add('show');
+  else if(!isCorrect && incorrectExp) incorrectExp.classList.add('show');
+}
+document.querySelectorAll('.kc-option').forEach(btn => {
+  btn.addEventListener('click', function(){ checkKC(this); });
+});
+
+// Copyright protection
+document.addEventListener('contextmenu',function(e){e.preventDefault()});
+document.addEventListener('copy',function(e){e.preventDefault()});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&['c','u','s','p'].includes(e.key.toLowerCase()))e.preventDefault()});
+</script>

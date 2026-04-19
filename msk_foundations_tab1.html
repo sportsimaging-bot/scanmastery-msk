@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MSK Foundations: Physics, Tissue Characterization &amp; Scanning Principles &mdash; SonoAtlas Scan Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0F16;--surface:#0F172A;--card:#111827;--card-hover:#1a2332;--border:rgba(255,255,255,0.08);--border-accent:rgba(14,165,214,0.25);--accent:#0EA5D6;--accent-dim:rgba(14,165,214,0.08);--accent-glow:rgba(14,165,214,0.15);--teal:#14B8A6;--amber:#EEB430;--red:#EF4444;--green:#22C55E;--purple:#A78BFA;--text:#E2E8F0;--text-muted:#94A3B8;--text-dim:#64748B;--white:#FFFFFF;--font:'Open Sans',-apple-system,BlinkMacSystemFont,sans-serif;--radius:12px;--radius-sm:8px;--radius-xs:6px;--max-width:960px;--transition:0.25s ease}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;padding-top:88px}img{max-width:100%;display:block}a{color:var(--accent);text-decoration:none;transition:color var(--transition)}a:hover{color:#3CBDE8}
+.page-layout{display:grid;grid-template-columns:260px 1fr;gap:40px;max-width:1280px;margin:0 auto;padding:0 24px}@media(max-width:1024px){.page-layout{grid-template-columns:1fr}.sidebar{display:none}.mobile-toc-toggle{display:flex!important}}.main-content{padding:32px 0 80px;max-width:var(--max-width)}.section{padding:48px 0;border-bottom:1px solid var(--border);scroll-margin-top:100px}.section:last-child{border-bottom:none}
+.back-bar{position:fixed;top:0;left:0;right:0;z-index:10001;height:36px;background:rgba(11,15,22,0.98);backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,0.06);font-size:13px}.back-bar a{color:var(--accent);font-weight:600;display:flex;align-items:center;gap:6px}
+.tab-nav{position:fixed;top:36px;left:0;right:0;z-index:1000;background:rgba(11,15,22,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.08)}.tab-nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;height:48px;padding:0 12px}.tab-nav-home{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;color:#EEB430;font-size:18px;text-decoration:none;transition:all .25s;flex-shrink:0}.tab-nav-home:hover{background:rgba(238,180,48,0.1)}.tab-nav-divider{width:1px;height:28px;background:rgba(255,255,255,0.08);margin:0 8px;flex-shrink:0}.tab-nav-tabs{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}.tab-nav-tabs::-webkit-scrollbar{display:none}.tab-nav-tab{display:flex;align-items:center;justify-content:center;min-width:38px;height:34px;padding:0 10px;border-radius:6px;font-size:12px;font-weight:600;color:#64748B;text-decoration:none;transition:all .25s;white-space:nowrap;flex-shrink:0}.tab-nav-tab:hover{background:rgba(14,165,214,0.08);color:#94A3B8}.tab-nav-tab.active{background:rgba(14,165,214,0.15);color:#0EA5D6}.tab-nav-arrows{display:flex;align-items:center;gap:4px;margin-left:8px;flex-shrink:0}.tab-nav-arrow{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:6px;border:1px solid rgba(255,255,255,0.08);color:#94A3B8;text-decoration:none;font-size:16px;transition:all .25s}.tab-nav-arrow:hover{border-color:#0EA5D6;color:#0EA5D6;background:rgba(14,165,214,0.08)}.tab-nav-arrow.disabled{opacity:.3;pointer-events:none}
+.sidebar{position:sticky;top:112px;align-self:start;max-height:calc(100vh - 130px);overflow-y:auto;padding:20px 0;scrollbar-width:thin;scrollbar-color:var(--text-dim) transparent}.toc-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);margin-bottom:16px;padding-left:12px}.toc-section-title{font-size:15px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:10px;padding-left:12px;letter-spacing:0.2px}.toc-list{list-style:none}.toc-list li{margin-bottom:2px}.toc-list a{display:flex;align-items:center;gap:8px;padding:7px 12px;font-size:13px;color:var(--text-muted);border-radius:var(--radius-xs);border-left:2px solid transparent;transition:all var(--transition)}.toc-list a:hover{color:var(--text);background:var(--accent-dim);border-left-color:var(--accent)}.toc-list a.active{color:var(--accent);background:var(--accent-dim);border-left-color:var(--accent);font-weight:600}.toc-list .toc-number{font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:2px 6px;border-radius:4px;min-width:22px;text-align:center}.toc-progress{margin-top:16px;padding:12px;border-radius:var(--radius-sm);background:var(--surface)}.toc-progress-label{font-size:11px;color:var(--text-dim);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}.toc-progress-bar{height:4px;background:var(--border);border-radius:2px;overflow:hidden}.toc-progress-fill{height:100%;background:var(--accent);border-radius:2px;transition:width .4s;width:0%}
+.mobile-toc-toggle{display:none!important;position:fixed;bottom:24px;right:24px;width:48px;height:48px;border-radius:50%;background:var(--accent);color:var(--white);border:none;cursor:pointer;z-index:1000;align-items:center;justify-content:center;font-size:20px;box-shadow:0 4px 20px rgba(14,165,214,0.4)}.mobile-toc-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);z-index:999;overflow-y:auto;padding:24px}.mobile-toc-overlay.open{display:block}.mobile-toc-close{position:absolute;top:16px;right:16px;background:none;border:none;color:var(--text);font-size:24px;cursor:pointer}
+.course-header{padding:48px 0 32px;border-bottom:1px solid var(--border)}.course-badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);background:rgba(238,180,48,0.1);padding:4px 12px;border-radius:20px;margin-bottom:16px}.course-header h1{font-size:28px;font-weight:700;color:var(--white);line-height:1.3;margin-bottom:12px}.course-header .subtitle{font-size:16px;color:var(--text-muted);line-height:1.6;max-width:680px}.exam-alignment{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.exam-tag{font-size:11px;font-weight:600;padding:3px 10px;border-radius:12px;border:1px solid}.exam-tag.ardms{color:var(--accent);border-color:var(--accent);background:var(--accent-dim)}.exam-tag.sc{color:var(--teal);border-color:var(--teal);background:rgba(20,184,166,0.08)}.exam-tag.arrt{color:var(--purple);border-color:var(--purple);background:rgba(167,139,250,0.08)}.exam-tag.intl{color:var(--amber);border-color:var(--amber);background:rgba(238,180,48,0.08)}
+h2{font-size:22px;font-weight:700;color:var(--white);margin-bottom:8px;display:flex;align-items:center;gap:12px}h2 .section-number{font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);padding:4px 10px;border-radius:var(--radius-xs)}h3{font-size:18px;font-weight:600;color:var(--white);margin:32px 0 12px;padding-left:12px;border-left:3px solid var(--accent)}h4{font-size:15px;font-weight:600;color:var(--text);margin:24px 0 8px}.section-desc{font-size:15px;color:var(--text-muted);margin-bottom:24px;line-height:1.7}p{margin-bottom:16px}
+.info-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;transition:border-color var(--transition)}.info-card:hover{border-color:var(--border-accent)}.callout{border-radius:var(--radius);padding:20px 24px;margin:20px 0;border-left:4px solid}.callout.tip{background:rgba(14,165,214,0.06);border-color:var(--accent)}.callout.warn{background:rgba(239,68,68,0.06);border-color:var(--red)}.callout.pearl{background:rgba(238,180,48,0.06);border-color:var(--amber)}.callout.exam{background:rgba(167,139,250,0.06);border-color:var(--purple)}.callout-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}.callout.tip .callout-label{color:var(--accent)}.callout.warn .callout-label{color:var(--red)}.callout.pearl .callout-label{color:var(--amber)}.callout.exam .callout-label{color:var(--purple)}.ref-tag{display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:16px;height:16px;border-radius:50%;vertical-align:super;margin-left:2px;cursor:help}
+.accordion-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:8px;overflow:hidden}.accordion-header{padding:16px 20px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:14px;color:var(--text);transition:background var(--transition)}.accordion-header:hover{background:var(--card-hover)}.accordion-header .arrow{transition:transform .3s;font-size:12px;color:var(--text-dim)}.accordion-item.open .accordion-header .arrow{transform:rotate(180deg)}.accordion-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.accordion-item.open .accordion-body{max-height:5000px;padding:0 20px 20px}
+.table-wrap{overflow-x:auto;margin:20px 0;border-radius:var(--radius-sm);border:1px solid var(--border)}table{width:100%;border-collapse:collapse;font-size:13px}thead{background:var(--surface)}th{padding:12px 16px;text-align:left;font-weight:600;color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid var(--border)}td{padding:10px 16px;border-bottom:1px solid var(--border);color:var(--text-muted)}tr:last-child td{border-bottom:none}tr:hover td{background:var(--accent-dim)}td strong{color:var(--text)}
+.knowledge-check{background:var(--surface);border:1px solid var(--border-accent);border-radius:var(--radius);padding:24px;margin:28px 0}.kc-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--teal);margin-bottom:12px}.kc-question{font-size:15px;font-weight:600;color:var(--white);margin-bottom:16px}.kc-options{display:flex;flex-direction:column;gap:8px}.kc-option{padding:12px 16px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--card);cursor:pointer;font-size:14px;color:var(--text-muted);transition:all var(--transition);font-family:var(--font);text-align:left;width:100%}.kc-option:hover{border-color:var(--accent);color:var(--text)}.kc-option.correct{border-color:var(--green);background:rgba(34,197,94,0.08);color:var(--green)}.kc-option.incorrect{border-color:var(--red);background:rgba(239,68,68,0.06);color:var(--red)}.kc-option.dimmed{opacity:.4;pointer-events:none}.kc-explanation{margin-top:16px;padding:16px;border-radius:var(--radius-sm);font-size:13px;line-height:1.6;display:none}.kc-explanation.show{display:block}.kc-explanation.correct-exp{background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.2);color:var(--text)}.kc-explanation.incorrect-exp{background:rgba(239,68,68,0.04);border:1px solid rgba(239,68,68,0.15);color:var(--text)}
+.diagram-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin:24px 0;text-align:center}.diagram-wrap svg{max-width:100%;height:auto;margin:0 auto;display:block}.diagram-caption{font-size:12px;color:var(--text-dim);margin-top:12px;font-style:italic}
+.img-placeholder{background:var(--surface);border:2px dashed var(--border);border-radius:var(--radius);padding:40px 24px;text-align:center;margin:24px 0}.img-placeholder .ph-number{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--white);font-size:13px;font-weight:700;margin-bottom:10px}.img-placeholder .ph-label{font-size:13px;color:var(--text-dim)}.img-placeholder .ph-desc{font-size:12px;color:var(--text-dim);opacity:.7;margin-top:4px}
+.deep-dive{background:rgba(14,165,214,0.03);border:1px solid var(--border);border-radius:var(--radius);margin:20px 0;overflow:hidden}.deep-dive-header{padding:14px 20px;cursor:pointer;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--accent);transition:background var(--transition)}.deep-dive-header:hover{background:var(--accent-dim)}.deep-dive-header .dd-icon{font-size:16px;transition:transform .3s}.deep-dive.open .deep-dive-header .dd-icon{transform:rotate(90deg)}.deep-dive-body{max-height:0;overflow:hidden;transition:max-height .4s;padding:0 20px}.deep-dive.open .deep-dive-body{max-height:8000px;padding:0 20px 20px}
+
+.references-list{list-style:none;counter-reset:ref-counter}.references-list li{counter-increment:ref-counter;padding:8px 0 8px 32px;font-size:12px;color:var(--text-dim);line-height:1.5;border-bottom:1px solid var(--border);position:relative}.references-list li::before{content:counter(ref-counter);position:absolute;left:0;font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-dim);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;top:9px}.references-list li:last-child{border-bottom:none}
+.bottom-nav{display:flex;justify-content:space-between;align-items:center;max-width:900px;margin:48px auto 0;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08)}.bottom-nav-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;border:1px solid rgba(255,255,255,0.08);background:#111827;color:#E2E8F0;text-decoration:none;transition:all .25s;max-width:45%}.bottom-nav-btn:hover{border-color:#0EA5D6;background:#1a2332;color:#FFF}.bottom-nav-btn .arrow{font-size:20px;color:#0EA5D6;flex-shrink:0}.bottom-nav-btn .label{font-size:11px;color:#64748B;text-transform:uppercase;letter-spacing:1px;display:block}.bottom-nav-btn .title{font-size:14px;font-weight:600;display:block;margin-top:2px}.bottom-nav-btn.index-btn .arrow{color:#EEB430}
+@media(max-width:700px){.course-header h1{font-size:22px}h2{font-size:19px}.info-card{padding:16px}}
+.main-content{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+.kc-option,.role-btn,.tab-btn,.accordion-header,.deep-dive-header,.tab-nav-tab,.tab-nav-arrow,.bottom-nav-btn{-webkit-user-select:none;-moz-user-select:none;user-select:none}
+.copyright-bar{text-align:center;padding:24px 0;border-top:1px solid rgba(255,255,255,0.08);margin-top:32px;color:var(--text-dim);font-size:11px;letter-spacing:0.5px}.copyright-bar a{color:var(--amber);font-weight:600}
+.checklist-item{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:6px;cursor:pointer;transition:all var(--transition)}.checklist-item:hover{border-color:var(--accent)}.checklist-item.checked{border-color:var(--green);background:rgba(34,197,94,0.06)}.checklist-item .check-box{width:22px;height:22px;border:2px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all var(--transition);font-size:14px;color:transparent}.checklist-item.checked .check-box{border-color:var(--green);background:rgba(34,197,94,0.15);color:var(--green)}.checklist-item .check-label{font-size:13px;color:var(--text-muted)}.checklist-item.checked .check-label{color:var(--text)}
+.trainer-container{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin:24px 0}.trainer-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}.trainer-item{padding:16px;border:2px dashed var(--border);border-radius:var(--radius-sm);background:var(--surface);cursor:move;text-align:center;font-weight:600;color:var(--text);transition:all var(--transition);user-select:none}.trainer-item:hover{border-color:var(--accent);background:var(--card-hover)}.trainer-item.dragging{opacity:.6}.trainer-item.correct-order{border-color:var(--green);background:rgba(34,197,94,0.08)}.trainer-buttons{display:flex;gap:12px}.trainer-btn{padding:10px 20px;border-radius:var(--radius-sm);border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:var(--font);font-weight:600;transition:all var(--transition)}.trainer-btn:hover{border-color:var(--accent);color:var(--accent)}.trainer-btn.submit{background:var(--accent);color:var(--white);border-color:var(--accent)}.trainer-btn.submit:hover{background:#1BA9D0}.trainer-feedback{margin-top:20px;padding:16px;border-radius:var(--radius-sm);display:none}.trainer-feedback.show{display:block}.trainer-feedback.correct{background:rgba(34,197,94,0.08);border:1px solid rgba(34,197,94,0.2);color:var(--green)}.trainer-feedback.incorrect{background:rgba(239,68,68,0.06);border:1px solid rgba(239,68,68,0.2);color:var(--text)}
+
+.part-banner{margin:48px 0 24px;padding:14px 20px;border-radius:var(--radius-sm);background:linear-gradient(90deg,rgba(238,180,48,0.14) 0%,rgba(238,180,48,0.02) 100%);border-left:4px solid var(--amber);font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber)}
+.toc-part{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--amber);margin:14px 0 6px 12px;border-top:1px solid rgba(238,180,48,0.25);padding-top:10px}
+.toc-part:first-child{border-top:none;margin-top:0;padding-top:0}
+.ref-block{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 22px;margin:18px 0}
+.ref-block h3{color:#8cc8ff;font-size:15px;margin:0 0 8px;padding:0;border:none;letter-spacing:.2px}
+.ref-block .ref-sub{color:var(--text-dim);font-size:12px;font-style:italic;margin:0 0 12px}
+.ref-block ol{margin:0;padding-left:22px;color:var(--text);font-size:13px;line-height:1.6}
+.ref-block ol li{margin-bottom:7px}
+.ref-block ol li em{color:var(--text-muted)}
+.ref-block ol li strong{color:#e6edf3}
+.ref-block .cite-key{color:var(--amber);font-weight:600;margin-right:4px}
+.callout.update{background:rgba(20,184,166,0.06);border-color:var(--teal)}
+.callout.update .callout-label{color:var(--teal)}
+.callout.dynamic{background:rgba(167,139,250,0.06);border-color:var(--purple)}
+.callout.dynamic .callout-label{color:var(--purple)}
+.callout.pitfall{background:rgba(239,68,68,0.06);border-color:var(--red)}
+.callout.pitfall .callout-label{color:var(--red)}
+</style>
+</head>
+<body>
+
+<div class="back-bar">
+  <a href="index.html">← ScanMastery: MSK Ultrasound</a>
+</div>
+
+<div class="tab-nav">
+  <div class="tab-nav-inner">
+    <a href="index.html" class="tab-nav-home" title="Course Index">◆</a>
+    <div class="tab-nav-divider"></div>
+    <div class="tab-nav-tabs">
+      <a href="msk_foundations_tab1.html" class="tab-nav-tab active">01</a>
+      <a href="msk_shoulder_tab2.html" class="tab-nav-tab">02</a>
+      <a href="msk_elbow_tab3.html" class="tab-nav-tab">03</a>
+      <a href="msk_wrist_hand_tab4.html" class="tab-nav-tab">04</a>
+      <a href="msk_hip_pelvis_tab5.html" class="tab-nav-tab">05</a>
+      <a href="msk_knee_tab6.html" class="tab-nav-tab">06</a>
+      <a href="msk_ankle_foot_tab7.html" class="tab-nav-tab">07</a>
+      <a href="msk_rheumatology_tab8.html" class="tab-nav-tab">08</a>
+      <a href="msk_sports_medicine_tab9.html" class="tab-nav-tab">09</a>
+      <a href="msk_exam_review_tab10.html" class="tab-nav-tab">10</a>
+    </div>
+    <div class="tab-nav-arrows">
+      <a href="#" class="tab-nav-arrow disabled" title="Previous Tab">←</a>
+      <a href="msk_shoulder_tab2.html" class="tab-nav-arrow" title="Next Tab">→</a>
+    </div>
+  </div>
+</div>
+
+<div class="page-layout">
+  <aside class="sidebar">
+    <div class="toc-section-title">Foundations</div>
+    <h3 class="toc-title">Contents</h3>
+    <ul class="toc-list">
+      <div class="toc-part">Part I · Physics &amp; tissue</div>
+      <li><a href="#section-01" class="toc-link"><span class="toc-number">01</span> MSK Physics</a></li>
+      <li><a href="#section-02" class="toc-link"><span class="toc-number">02</span> Tissue Echogenicity</a></li>
+      <li><a href="#section-03" class="toc-link"><span class="toc-number">03</span> Anisotropy</a></li>
+      <div class="toc-part">Part II · Advanced modes</div>
+      <li><a href="#section-04" class="toc-link"><span class="toc-number">04</span> Doppler Modes</a></li>
+      <li><a href="#section-05" class="toc-link"><span class="toc-number">05</span> Elastography</a></li>
+      <div class="toc-part">Part III · Technique</div>
+      <li><a href="#section-06" class="toc-link"><span class="toc-number">06</span> Dynamic Scanning</a></li>
+      <li><a href="#section-07" class="toc-link"><span class="toc-number">07</span> Positioning</a></li>
+      <li><a href="#section-08" class="toc-link"><span class="toc-number">08</span> Measurements</a></li>
+      <li><a href="#section-09" class="toc-link"><span class="toc-number">09</span> Documentation</a></li>
+      <li><a href="#section-10" class="toc-link"><span class="toc-number">10</span> Artifacts</a></li>
+      <div class="toc-part">Part IV · Intervention &amp; credential</div>
+      <li><a href="#section-11" class="toc-link"><span class="toc-number">11</span> Interventional US</a></li>
+      <li><a href="#section-12" class="toc-link"><span class="toc-number">12</span> Certification</a></li>
+      <div class="toc-part">Part V · Review</div>
+      <li><a href="#quiz" class="toc-link"><span class="toc-number">Q</span> Quiz (15 Q)</a></li>
+    </ul>
+    <div class="toc-progress">
+      <div class="toc-progress-label">Progress</div>
+      <div class="toc-progress-bar"><div class="toc-progress-fill"></div></div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <div class="course-header">
+      <span class="course-badge">Scan Mastery MSK Course</span>
+      <h1>MSK Foundations: Physics, Tissue Characterization &amp; Scanning Principles</h1>
+      <p class="subtitle">Master the fundamental ultrasound physics, tissue identification, and scanning protocols that form the foundation of expert musculoskeletal imaging. Aligned with ARDMS RMSKS, Sonography Canada, EFSUMB, and ESSR/EULAR standards.</p>
+      <div class="exam-alignment">
+        <span class="exam-tag ardms">ARDMS RMSKS</span>
+        <span class="exam-tag sc">Sonography Canada</span>
+        <span class="exam-tag intl">EFSUMB</span>
+        <span class="exam-tag intl">ESSR/EULAR</span>
+        <span class="exam-tag ardms">ACR RhMSUS</span>
+      </div>
+    </div>
+
+    <div class="part-banner">Part I · Physics &amp; tissue fundamentals</div>
+    <section id="section-01" class="section">
+      <h2><span class="section-number">01</span> MSK-Specific Ultrasound Physics</h2>
+      <p class="section-desc">High-frequency ultrasound and careful transducer selection are the cornerstones of excellent MSK imaging. Understanding which probe to use for each anatomic depth is non-negotiable.</p>
+
+      <h3>Transducer Selection by Depth and Target</h3>
+      <p>Musculoskeletal ultrasound relies on linear array transducers (superficial structures) and curvilinear probes (deeper joints like the hip). The fundamental principle: <strong>start with the highest frequency that penetrates to your target structure. You can always decrease frequency, but you cannot add back resolution once lost.</strong></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Structure Depth</th>
+              <th>Target Tissue</th>
+              <th>Probe Type</th>
+              <th>Typical Frequency</th>
+              <th>Penetration</th>
+              <th>Axial Resolution</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Superficial (&lt;3cm)</strong></td>
+              <td>Tendons, ligaments, nerves, small joints</td>
+              <td>Linear array</td>
+              <td>12–18 MHz</td>
+              <td>2–4 cm</td>
+              <td>0.2–0.3 mm</td>
+            </tr>
+            <tr>
+              <td><strong>Mid-depth (3–6cm)</strong></td>
+              <td>Rotator cuff, distal tendons, nerve trunks</td>
+              <td>Linear array</td>
+              <td>8–12 MHz</td>
+              <td>4–7 cm</td>
+              <td>0.3–0.5 mm</td>
+            </tr>
+            <tr>
+              <td><strong>Deep (&gt;6cm)</strong></td>
+              <td>Hip joint, deep muscle, deep nerve</td>
+              <td>Curvilinear 3.5–5 MHz OR Linear 5–8 MHz</td>
+              <td>5–8 MHz</td>
+              <td>7–12 cm</td>
+              <td>0.5–1.0 mm</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Axial vs. Lateral Resolution at MSK Frequencies</h3>
+      <p><strong>Axial resolution</strong> (along the sound beam) is approximately λ/2 in near field, where λ is wavelength. At 12 MHz in soft tissue: λ ≈ 0.13 mm, so axial resolution ≈ 0.2 mm—exceptional. <strong>Lateral resolution</strong> depends on beam width and divergence. At high frequencies, the beam is narrower, so lateral resolution is also excellent but degrades beyond the focal zone. Use dynamic focusing and compound imaging to maintain lateral resolution across the depth of interest.</p>
+
+      <div class="callout tip">
+        <div class="callout-label">Pro Tip</div>
+        <p>In clinical practice: use a 15 MHz linear probe for most superficial structures (shoulder rotator cuff, elbow tendons, wrist ECU). Switch to 10 MHz if penetration is inadequate. For hip, use a 5 MHz curvilinear probe. Never sacrifice frequency for superficial structures—peripheral structures are where high resolution wins examinations.</p>
+      </div>
+
+      <h3>Compound Imaging and Extended Field-of-View</h3>
+      <p><strong>Compound imaging</strong> acquires data from multiple angles and synthesizes them into a single high-quality image, reducing speckle and enhancing borders. This is invaluable in MSK, where you need to see the long axis of tendons clearly.</p>
+      <p><strong>Extended field-of-view (panoramic)</strong> imaging stitches sequential B-mode frames to create a long-axis view of large tendons (e.g., Achilles, patellar) or long nerve segments. This is particularly useful in sports medicine and MSK rheumatology for documenting the full extent of pathology.</p>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 1/6</div>
+        <div class="kc-question">A 28-year-old runner presents with anterior knee pain. You want to image the patellar tendon in long axis. Which transducer and frequency would you select first?</div>
+        <div class="kc-options">
+          <button class="kc-option" data-correct="true" onclick="checkKC(this)">15 MHz linear array</button>
+          <button class="kc-option" onclick="checkKC(this)">5 MHz curvilinear</button>
+          <button class="kc-option" onclick="checkKC(this)">2.5 MHz phased array</button>
+          <button class="kc-option" onclick="checkKC(this)">10 MHz convex probe</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> The patellar tendon is superficial (0.5–2 cm from skin), so you start with the highest frequency that penetrates adequately. A 15 MHz linear array provides exceptional resolution (0.2–0.3 mm axial) and adequate penetration for knee tendons. You can always step down to 12 MHz or 10 MHz if needed, but starting high optimizes image quality.
+        </div>
+        <div class="kc-explanation incorrect-exp">
+          <strong>Not quite.</strong> Review the penetration depth and frequency trade-off. Superficial structures benefit from high-frequency probes; lower frequencies are reserved for deeper anatomy.
+        </div>
+      </div>
+    </section>
+
+
+    <section id="section-02" class="section">
+      <h2><span class="section-number">02</span> Tissue Echogenicity &amp; Characterization</h2>
+      <p class="section-desc">Ultrasound exploits the acoustic impedance differences between tissues. Mastering the echogenicity spectrum is the foundation of MSK diagnosis.</p>
+
+      <h3>The Echogenicity Spectrum</h3>
+      <p>The full range of tissue appearances, from brightest (hyperechoic) to darkest (anechoic), tells a story:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tissue Type</th>
+              <th>Echogenicity</th>
+              <th>Pattern</th>
+              <th>Acoustic Impedance Mismatch</th>
+              <th>Clinical Pearl</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bone cortex</strong></td>
+              <td>Hyperechoic (brightest)</td>
+              <td>Bright line; acoustic shadow below</td>
+              <td>Extreme (soft tissue → bone)</td>
+              <td>Shadowing beneath identifies bone</td>
+            </tr>
+            <tr>
+              <td><strong>Tendon</strong></td>
+              <td>Hyperechoic</td>
+              <td>Fibrillar (parallel lines, "bundles of straw")</td>
+              <td>High (collagen fibers)</td>
+              <td>Fibrillar pattern = normal; loss = pathology</td>
+            </tr>
+            <tr>
+              <td><strong>Ligament</strong></td>
+              <td>Hyperechoic</td>
+              <td>Compact, dense; less fibrillar than tendon</td>
+              <td>High</td>
+              <td>More echogenic than muscle; compact fibers</td>
+            </tr>
+            <tr>
+              <td><strong>Nerve</strong></td>
+              <td>Hyperechoic</td>
+              <td>Honeycomb/fascicular (epineurium, perineurium, endoneurium)</td>
+              <td>High (fascicular boundaries)</td>
+              <td>Honeycomb = normal; loss = compression/injury</td>
+            </tr>
+            <tr>
+              <td><strong>Muscle</strong></td>
+              <td>Hypoechoic to mixed</td>
+              <td>Mixed with hyperechoic perimysium; pennation pattern</td>
+              <td>Lower than tendon</td>
+              <td>Muscle fibers darker; perimysial planes brighter</td>
+            </tr>
+            <tr>
+              <td><strong>Cartilage</strong></td>
+              <td>Hypoechoic (thinner layer)</td>
+              <td>Thin anechoic-hypoechoic band over bone</td>
+              <td>Low</td>
+              <td>Normally &lt;3mm in most joints; thin is normal</td>
+            </tr>
+            <tr>
+              <td><strong>Joint fluid</strong></td>
+              <td>Anechoic (darkest)</td>
+              <td>Black; no internal echoes</td>
+              <td>Minimal</td>
+              <td>Normal effusion &lt;3–5 mm depending on joint</td>
+            </tr>
+            <tr>
+              <td><strong>Fat</strong></td>
+              <td>Variable (often hypoechoic)</td>
+              <td>Hypoechoic layers; less echo than muscle</td>
+              <td>Intermediate</td>
+              <td>Used to differentiate edema from fatty infiltration</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Preview — What Normal Tendon Echogenicity Looks Like in Practice</h3>
+      <p>Before learning the spectrum abstractly, see what a normal tendon actually looks like on ultrasound. Both images below are the <strong>same Achilles tendon</strong>, scanned in the two mandatory orthogonal planes. In long axis, the tendon shows the classic bright parallel fibrillar pattern &mdash; the &ldquo;bundle of straw&rdquo; &mdash; riding on the hyperechoic calcaneal cortex below. Rotate the probe 90&deg; and the same tendon becomes a well-defined oval of hyperechoic dots in short axis. This LAX/SAX pair is the reference appearance your eye should recognise instantly, so that any deviation from it stands out.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:24px 0;">
+        <div class="diagram-wrap" style="padding:16px;">
+          <img src="course_images/07_ankle/ankle_lecture_images/s100_achilles_long_us.png" alt="Normal Achilles tendon long axis ultrasound — bright parallel fibrillar pattern riding on the hyperechoic calcaneal cortex with clean posterior shadowing" style="max-width:100%;height:auto;border-radius:6px;">
+          <div class="diagram-caption"><strong>Normal Achilles tendon (long axis).</strong> Classic bright parallel fibrillar pattern (&ldquo;bundle of straw&rdquo;) with the hyperechoic cortex of the calcaneus below and clean posterior acoustic shadowing. Full case and pathology spectrum: Tab 7 &middot; Ankle &amp; Foot.</div>
+        </div>
+        <div class="diagram-wrap" style="padding:16px;">
+          <img src="course_images/07_ankle/ankle_lecture_images/s101_achilles_trans_us.png" alt="Normal Achilles tendon short axis ultrasound — oval hyperechoic tendon with fine dot-pattern fibrils above the calcaneal cortex" style="max-width:100%;height:auto;border-radius:6px;">
+          <div class="diagram-caption"><strong>Normal Achilles tendon (short axis &mdash; same tendon rotated 90&deg;).</strong> Well-defined oval of hyperechoic dots (the same fibrils seen end-on) with preserved thickness and smooth anterior and posterior borders. Same tissue, different plane.</div>
+        </div>
+      </div>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Pearl</div>
+        <p><strong>"If it looks like a bundle of straw, it's a tendon. If it looks like a honeycomb, it's a nerve."</strong> These two patterns are fundamental to MSK diagnosis. Master these visual signatures and you will correctly identify tissues under pressure.</p>
+      </div>
+
+      <h3>Fibrillar Pattern in Tendons vs. Ligaments</h3>
+      <p>Both tendons and ligaments are composed of aligned collagen fibers. <strong>Tendons</strong> typically show a more pronounced <strong>fibrillar pattern</strong> with distinct, parallel hyperechoic lines separated by hypoechoic septa. <strong>Ligaments</strong> are more densely packed; their fibers are shorter and less regularly aligned, giving them a more uniform hyperechoic appearance. In practice, tendons move; ligaments stabilize—this functional difference is reflected in their structural appearance.</p>
+
+      <h3>Fascicular Pattern in Nerves</h3>
+      <p>Normal peripheral nerves display three layers: the <strong>epineurium</strong> (outer hyperechoic sheath), <strong>perineurium</strong> (intermediate layer surrounding bundles), and <strong>endoneurium</strong> (surrounding individual axons). Together, these create the characteristic <strong>honeycomb or fascicular appearance</strong>—multiple round hypoechoic fascicles separated by hyperechoic connective tissue. Loss of this pattern indicates compression, swelling, or structural disruption.</p>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 2/6</div>
+        <div class="kc-question">A patient presents with wrist pain. You identify a hypoechoic structure in long axis with a honeycomb pattern and mild edema around it. What structure are you most likely imaging?</div>
+        <div class="kc-options">
+          <button class="kc-option" onclick="checkKC(this)">Extensor carpi radialis longus tendon</button>
+          <button class="kc-option" data-correct="true" onclick="checkKC(this)">Median nerve at the carpal tunnel</button>
+          <button class="kc-option" onclick="checkKC(this)">Flexor carpi radialis tendon</button>
+          <button class="kc-option" onclick="checkKC(this)">Radial artery</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> The honeycomb/fascicular pattern is pathognomonic for nerves. The surrounding edema suggests compression or carpal tunnel syndrome. Tendons would show a fibrillar pattern, not honeycomb.
+        </div>
+        <div class="kc-explanation incorrect-exp">
+          <strong>Not quite.</strong> Review the tissue patterns: tendons have a fibrillar pattern (parallel lines), while nerves have a fascicular/honeycomb pattern. The honeycomb pattern you identified is diagnostic for nerve.
+        </div>
+      </div>
+    </section>
+
+    <section id="section-03" class="section">
+      <h2><span class="section-number">03</span> Anisotropy — The MSK Sonographer's #1 Enemy</h2>
+      <p class="section-desc">Anisotropy is a critical phenomenon in MSK ultrasound. Understanding when it occurs and how to mitigate it separates beginner from expert sonographers.</p>
+
+      <h3>Definition &amp; Physical Basis</h3>
+      <p><strong>Anisotropy</strong> is the angle-dependent change in ultrasound echo intensity from fibrous structures. Tendons and ligaments, composed of parallel collagen fibers, reflect ultrasound most strongly when the beam is perpendicular (90°) to the fiber direction. When the beam strikes at an angle greater than ~7° from perpendicular, reflection decreases sharply, making the tissue appear falsely hypoechoic or even anechoic—mimicking a tear.</p>
+
+      <p><strong>An angle of >7° from perpendicular causes visible loss of echogenicity.</strong> This is not pathology — it is physics.</p>
+
+      <div class="diagram-wrap" style="max-width:720px;margin:20px auto;padding:16px;">
+        <video src="images/shoulder/normal_cases/lt_biceps_anisotropy_demo_4x3.mp4" autoplay loop muted playsinline style="max-width:100%;height:auto;border-radius:6px;display:block;">
+          Your browser does not support embedded video. Open <code>images/shoulder/normal_cases/lt_biceps_anisotropy_demo_4x3.mp4</code> directly.
+        </video>
+        <div class="diagram-caption"><strong>Anisotropy demonstration — long head of biceps, short axis.</strong> Watch the tendon toggle between bright (fibers perpendicular to the beam) and dark (fibers angled away) as the probe is rocked. Nothing is changing in the tendon — only the beam-to-fiber angle. This is the single most important artifact to master.</div>
+      </div>
+
+      <h3>How to Use Anisotropy to Your Advantage</h3>
+      <p>Anisotropy is usually taught as the enemy, but in experienced hands it is a diagnostic tool. Two uses come up almost daily:</p>
+      <ul>
+        <li><strong>The "rock test" — is this a tear or just anisotropy?</strong> A hypoechoic spot that brightens as you heel-toe the probe back to perpendicular is anisotropy. A hypoechoic spot that stays dark through every beam angle is a tear, tendinosis, or fluid. If the dark area lights up, stop worrying about pathology.</li>
+        <li><strong>Nerve vs. tendon — differential anisotropy.</strong> Tendons are intensely anisotropic; nerves are much less so. When you angle off perpendicular, the adjacent tendon darkens dramatically while the nerve stays relatively bright. This is how you confirm the median nerve at the carpal tunnel, the ulnar nerve at the cubital tunnel, or any nerve running alongside tendons.</li>
+        <li><strong>Finding a curving tendon's true path.</strong> As a tendon dives toward its insertion, the portion that darkens tells you where the fibers are turning away from perpendicular — a real-time map of fiber direction that guides your heel-toe back onto axis.</li>
+      </ul>
+
+      <h3>Anisotropy vs. Pathology: A Critical Distinction</h3>
+      <p>The art of MSK ultrasound is differentiating anisotropy from true pathology. Here's how:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Anisotropy</th>
+              <th>True Pathology (Tear/Strain)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Appearance</strong></td>
+              <td>Falsely hypoechoic; fibrillations persist</td>
+              <td>Loss of fibrillar architecture; discontinuity</td>
+            </tr>
+            <tr>
+              <td><strong>Location</strong></td>
+              <td>In transition zones; area of probe angulation</td>
+              <td>Specific anatomic site of injury</td>
+            </tr>
+            <tr>
+              <td><strong>Response to probe angle</strong></td>
+              <td>Brightens when perpendicular angle restored</td>
+              <td>Hypoechoic area persists at all angles</td>
+            </tr>
+            <tr>
+              <td><strong>Power Doppler</strong></td>
+              <td>No flow (unless acute inflammation)</td>
+              <td>Flow may be present (neovascularity in acute/chronic)</td>
+            </tr>
+            <tr>
+              <td><strong>Dynamic probe maneuver ("heel-toe")</strong></td>
+              <td>Disappears; returns to normal echogenicity</td>
+              <td>Persists; structural defect remains</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>The Heel-Toe Technique</h3>
+      <p>Place the transducer perpendicular to the tendon. Gently <strong>rock the probe heel-to-toe (or anterior-posterior)</strong> while observing the hypoechoic area. If it vanishes as you adjust the angle, <strong>it is anisotropy.</strong> If it persists, it is likely pathology. This dynamic maneuver is your most powerful tool to avoid false alarms.</p>
+
+      <div class="diagram-wrap">
+        <svg viewBox="0 0 860 300" xmlns="http://www.w3.org/2000/svg">
+          <!-- Background -->
+          <rect width="860" height="300" fill="#0F172A"/>
+          
+          <!-- Title -->
+          <text x="430" y="25" font-size="16" fill="#E2E8F0" text-anchor="middle" font-weight="600">Anisotropy Principle: Probe Angle vs. Echogenicity</text>
+          
+          <!-- Left side: Incorrect angle -->
+          <g>
+            <text x="180" y="55" font-size="12" fill="#EEB430" font-weight="600" text-anchor="middle">Incorrect Angle (&gt;7°)</text>
+            
+            <!-- Tendon fibers -->
+            <g id="fibers-wrong">
+              <line x1="80" y1="100" x2="280" y2="100" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="75" y1="115" x2="275" y2="115" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="80" y1="130" x2="280" y2="130" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="75" y1="145" x2="275" y2="145" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="80" y1="160" x2="280" y2="160" stroke="#0EA5D6" stroke-width="3"/>
+            </g>
+            
+            <!-- Probe at wrong angle -->
+            <line x1="150" y1="60" x2="130" y2="190" stroke="#EF4444" stroke-width="4"/>
+            <path d="M 150 60 L 160 55 L 155 70" fill="#EF4444"/>
+            <text x="180" y="210" font-size="11" fill="#EF4444" font-weight="600" text-anchor="middle">Falsely Hypoechoic</text>
+          </g>
+          
+          <!-- Right side: Correct angle -->
+          <g>
+            <text x="680" y="55" font-size="12" fill="#22C55E" font-weight="600" text-anchor="middle">Correct Angle (Perpendicular)</text>
+            
+            <!-- Tendon fibers -->
+            <g id="fibers-correct">
+              <line x1="580" y1="100" x2="780" y2="100" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="575" y1="115" x2="775" y2="115" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="580" y1="130" x2="780" y2="130" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="575" y1="145" x2="775" y2="145" stroke="#0EA5D6" stroke-width="3"/>
+              <line x1="580" y1="160" x2="780" y2="160" stroke="#0EA5D6" stroke-width="3"/>
+            </g>
+            
+            <!-- Probe perpendicular -->
+            <line x1="680" y1="70" x2="680" y2="190" stroke="#22C55E" stroke-width="4"/>
+            <path d="M 680 70 L 690 65 L 670 65" fill="#22C55E"/>
+            <text x="680" y="210" font-size="11" fill="#22C55E" font-weight="600" text-anchor="middle">Bright Fibrillar</text>
+          </g>
+          
+          <!-- Legend -->
+          <text x="50" y="260" font-size="12" fill="#E2E8F0" font-weight="600">Key Principle:</text>
+          <text x="50" y="280" font-size="11" fill="#94A3B8">Rock the probe. If hypoechoic area disappears = anisotropy. If it persists = true pathology.</text>
+        </svg>
+        <div class="diagram-caption">Anisotropy depends on probe angle relative to fiber direction. Perpendicular insonation maximizes echo intensity.</div>
+      </div>
+
+      <h3>Common Anisotropy Trap Sites</h3>
+      <p>Be extra vigilant in these anatomic regions where anisotropy is a frequent mimic:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>Rotator cuff critical zone:</strong> 1–2 cm proximal to insertion where fibers begin to diverge and angle.</li>
+        <li><strong>Distal biceps at radial tuberosity:</strong> Tendon wraps around bone; angle naturally increases.</li>
+        <li><strong>Achilles insertion:</strong> Tendon fans out; fiber direction varies with depth.</li>
+        <li><strong>Common extensor origin (lateral epicondyle):</strong> Origins fan; easy to miss perpendicularity.</li>
+      </ul>
+
+      <div class="callout tip">
+        <div class="callout-label">Pro Tip</div>
+        <p><strong>When in doubt, rock the probe.</strong> If the hypoechoic area disappears, it was anisotropy, not a tear. Document this maneuver in your report: "Hypoechoic area on initial scanning resolved with heel-toe angulation, consistent with anisotropy rather than structural defect."</p>
+      </div>
+
+      <h3>Compound Imaging as Anisotropy Mitigation</h3>
+      <p>Modern ultrasound machines offer <strong>compound imaging</strong>, which insonates tissue from multiple angles and synthesizes the data. This reduces the appearance of anisotropy because you're no longer relying on a single beam direction. When available, enable compound imaging for tendon and ligament assessment to minimize false-negative findings.</p>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 3/6</div>
+        <div class="kc-question">During rotator cuff scanning, you identify a hypoechoic area in the supraspinatus tendon at the critical zone. You rock the transducer slightly (heel-toe maneuver), and the area brightens significantly, returning to normal fibrillar pattern. What is your interpretation?</div>
+        <div class="kc-options">
+          <button class="kc-option" data-correct="true" onclick="checkKC(this)">Anisotropy artifact; normal tendon</button>
+          <button class="kc-option" onclick="checkKC(this)">Partial-thickness rotator cuff tear</button>
+          <button class="kc-option" onclick="checkKC(this)">Full-thickness rotator cuff tear</button>
+          <button class="kc-option" onclick="checkKC(this)">Rotator cuff strain with edema</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> The critical zone is notorious for anisotropy due to tendon geometry. The fact that the hypoechoic area resolved with angle adjustment confirms anisotropy, not structural pathology. This is precisely why the heel-toe technique is essential in MSK imaging.
+        </div>
+        <div class="kc-explanation incorrect-exp">
+          <strong>Not quite.</strong> The key finding here is that the area brightened with angulation adjustment. This dynamic response is pathognomonic for anisotropy, not structural tear. Review the table of anisotropy vs. pathology differences.
+        </div>
+      </div>
+    </section>
+
+    <div class="part-banner">Part II · Advanced imaging modes</div>
+    <section id="section-04" class="section">
+      <h2><span class="section-number">04</span> Doppler Modes in MSK Ultrasound</h2>
+      <p class="section-desc">Doppler assessment reveals the vascular response to pathology. Master these modes to detect active inflammation and guide treatment decisions.</p>
+
+      <h3>Power Doppler</h3>
+      <p><strong>Power Doppler</strong> detects blood flow using phase shift information rather than frequency shift. It is <strong>exquisitely sensitive to slow flow</strong> and does not angle-depend like color Doppler. In MSK ultrasound, Power Doppler is used to detect <strong>neovascularity—new blood vessels associated with inflammation, healing, or chronic tendinopathy.</strong></p>
+
+      <p><strong>Clinical interpretation:</strong> Power Doppler signal in a tendon = active inflammation or recent injury. Absence of power Doppler in a hypoechoic tendon = chronic degenerative change. This distinction guides treatment (e.g., platelet-rich plasma injection may benefit neovascularity but not chronic degenerative tendon).</p>
+
+      <h3>Color Doppler</h3>
+      <p><strong>Color Doppler</strong> displays the direction and speed of blood flow in a 2D color overlay on B-mode. In MSK, color Doppler is less sensitive than power Doppler for low-flow states but provides directional information useful in assessing vessel patency and hemodynamic flow patterns.</p>
+
+      <div class="diagram-wrap" style="max-width:620px;margin:20px auto;padding:16px;">
+        <img src="course_images/04_wrist_hand/wh_path_mcp_hyperemia_doppler.png" alt="Metacarpophalangeal joint with active synovitis — color Doppler showing intra-articular hyperemia" style="max-width:100%;height:auto;border-radius:6px;">
+        <div class="diagram-caption"><strong>Active synovitis — Doppler hyperemia.</strong> MCP joint with color Doppler signal filling the synovial recess, indicating active inflammation (grade-3 equivalent). This is the kind of finding that changes a rheumatology treatment plan. Full case: Tab 4 · Wrist/Hand and Tab 8 · Rheumatology.</div>
+      </div>
+
+      <h3>Microvascular Doppler (SMI/MV-Flow)</h3>
+      <p>Newer machines offer <strong>superb microvascular imaging (SMI)</strong> or <strong>micro-vascular flow (MV-Flow)</strong>—advanced Doppler modes that detect very small vessels and slow flow. These modes are increasingly used in sports medicine and MSK rheumatology to grade inflammatory burden and monitor treatment response.</p>
+
+      <h3>OMERACT Power Doppler Grading (0–3)</h3>
+      <p>The OMERACT (Outcome Measures in Rheumatology) initiative standardized Power Doppler grading for tendon and joint assessment:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>Grade 0:</strong> No power Doppler signal</li>
+        <li><strong>Grade 1:</strong> Minimal Doppler signal in &lt;25% of structure</li>
+        <li><strong>Grade 2:</strong> Moderate signal in 25–50% of structure</li>
+        <li><strong>Grade 3:</strong> Extensive Doppler signal in &gt;50% of structure</li>
+      </ul>
+
+      <h3>Modified Öhberg Tendon Vascularity Score (0–4)</h3>
+      <p>For tendons specifically, the <strong>modified Öhberg score</strong> provides a finer grading of neovascular intratendinous and peritendinous flow. This is particularly useful in sports medicine to quantify response to interventions. (See SonaCalc reference for Achilles tendon integration.)</p>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Pearl</div>
+        <p><strong>"Power Doppler in a tendon = neovascularity = active pathology. No Doppler in a tear = chronic/degenerative."</strong> Use Power Doppler to differentiate active from degenerative tendon disease and to monitor response to therapy.</p>
+      </div>
+
+      <h3>Doppler Optimization for MSK</h3>
+      <p>To maximize sensitivity without false positives, optimize these parameters:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>PRF (pulse repetition frequency):</strong> Lower PRF = better sensitivity to slow flow (typical MSK: 500–1000 Hz).</li>
+        <li><strong>Wall filter:</strong> Lower wall filters can detect slow flow but risk artifact. Use medium filters for tendons.</li>
+        <li><strong>Gain:</strong> Increase until noise appears, then back off slightly. Excessive gain introduces speckle artifact.</li>
+        <li><strong>Persistence:</strong> Higher persistence smooths the image and reduces flicker; use judiciously to avoid obscuring true signal.</li>
+      </ul>
+    </section>
+
+    <section id="section-05" class="section">
+      <h2><span class="section-number">05</span> Elastography in MSK Ultrasound</h2>
+      <div class="callout update">
+        <div class="callout-label">2024–25 update · SWE thresholds</div>
+        <p><strong>Shear-wave elastography is moving from research to clinic.</strong> The WFUMB 2021 guideline + 2023–24 meta-analyses support three practice-changing thresholds: (1) painful Achilles tendons show <strong>reduced</strong> stiffness (paradoxically "softer" — disorganised collagen) vs healthy controls; (2) median-nerve SWE ≥ ~60&nbsp;kPa supports CTS when clinical + CSA equivocal; (3) pre/post-training stiffness change tracks rehabilitation response. Registry blueprints now expect candidates to know that MSK SWE must be used in <em>relaxed</em> muscle / tendon — stretch artificially raises measured stiffness.</p>
+      </div>
+
+      <p class="section-desc">Elastography quantifies tissue stiffness, adding a mechanical dimension to diagnosis. Two modalities dominate: strain and shear wave elastography.</p>
+
+      <h3>Strain Elastography (Compression-Based)</h3>
+      <p><strong>Strain elastography</strong> is qualitative: the operator gently compresses the tissue while the machine compares pre- and post-compression echo patterns. Soft tissue (like muscle or fluid) compresses more; stiff tissue (like fibrosis or scar) compresses less. The result is a color map: red/yellow = soft, blue/green = stiff.</p>
+
+      <p><strong>Advantages:</strong> No special probe required; works on any ultrasound system with strain elastography software.<br/>
+      <strong>Limitations:</strong> Operator-dependent; difficult to standardize.</p>
+
+      <h3>Shear Wave Elastography (SWE)</h3>
+      <p><strong>Shear wave elastography</strong> is quantitative: the machine generates a mechanical pulse that propagates through tissue, and measures the speed of propagation. Stiffer tissues transmit shear waves faster. Results are reported in meters/second (m/s) or kilopascals (kPa). Typical range for normal soft tissues: 1–5 m/s.</p>
+
+      <div role="region" class="role-content" data-role="msk-specialist sports-medicine">
+        <h4>SWE Applications in MSK</h4>
+        <p><strong>Tendon stiffness:</strong> Normal tendons have SWE values typically 4–6 m/s. Acute tears may show lower values (&lt;3 m/s) due to edema and disruption; chronic degenerative tissue may show higher values (&gt;6 m/s) due to fibrosis.</p>
+
+        <p><strong>Ulnar Collateral Ligament (UCL) at elbow:</strong> Normal UCL SWE values are <strong>4.0–5.2 m/s</strong>. Athletes with UCL injury may show reduced stiffness acutely or elevated stiffness if scarring. SWE trends guide rehabilitation.</p>
+
+        <p><strong>Achilles tendon:</strong> Normal Achilles midportion: 5–7 m/s. Degenerative Achilles may show both elevated and reduced values depending on the stage of degeneration.</p>
+      </div>
+
+      <div role="region" class="role-content" data-role="student sonographer all">
+        <h4>SWE Clinical Significance</h4>
+        <p>SWE provides an objective number that complements B-mode assessment. However, <strong>SWE does not replace your eyes.</strong> A stiff SWE value without corresponding B-mode abnormality may reflect fibrosis or training adaptation. Conversely, a normal SWE in the setting of B-mode tendon abnormality (hypoechoic, disrupted fibrillation) indicates acute injury.</p>
+      </div>
+
+      <h3>Muscle Elastography</h3>
+      <p>Elastography is increasingly applied to muscle assessment, where it can detect early fibrosis and differentiation between muscle strain and structural damage. Normal muscle is relatively soft (2–3 m/s); injured muscle with edema may show variable values.</p>
+
+      <h3>Nerve Elastography</h3>
+      <p>Compressed nerves (e.g., carpal tunnel syndrome, ulnar tunnel syndrome) show elevated SWE values due to edema and structural changes. Elastography is emerging as a quantitative marker of compression severity, though it has not yet achieved consensus standardization.</p>
+
+      <div class="callout tip">
+        <div class="callout-label">Pro Tip</div>
+        <p><strong>"SWE gives you a number. It doesn't replace your eyes—correlate with B-mode always."</strong> Use elastography as an adjunct to B-mode assessment, not as a standalone diagnostic tool. A patient's clinical presentation must align with both B-mode and elastography findings.</p>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 5/6</div>
+        <div class="kc-question">You measure the UCL at the elbow using SWE and obtain a value of 3.2 m/s. B-mode shows a slightly hypoechoic, thickened ligament. What is your most likely interpretation?</div>
+        <div class="kc-options">
+          <button class="kc-option" data-correct="true" onclick="checkKC(this)">Acute UCL injury with edema; reduced stiffness</button>
+          <button class="kc-option" onclick="checkKC(this)">Chronic UCL scarring with fibrosis</button>
+          <button class="kc-option" onclick="checkKC(this)">Normal UCL with training adaptation</button>
+          <button class="kc-option" onclick="checkKC(this)">UCL calcification</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> A SWE value of 3.2 m/s is below the normal range of 4.0–5.2 m/s for the UCL. Combined with B-mode hypoechoic thickening, this indicates acute injury with edema. Chronic scarring would show elevated SWE; normal ligament would show 4.0–5.2 m/s and normal B-mode appearance.
+        </div>
+        <div class="kc-explanation incorrect-exp">
+          <strong>Not quite.</strong> Review the normal SWE range for the UCL (4.0–5.2 m/s). A value of 3.2 m/s indicates reduced stiffness, typical of edema and acute injury, not chronic scarring or calcification.
+        </div>
+      </div>
+    </section>
+
+    <div class="part-banner">Part III · Technique, ergonomics &amp; protocol</div>
+    <section id="section-06" class="section">
+      <h2><span class="section-number">06</span> Dynamic Scanning — The MSK Ultrasound Superpower</h2>
+      <div class="callout pearl">
+        <div class="callout-label">Term · Sonopalpation</div>
+        <p><strong>Sonopalpation</strong> = pressing the probe gently over the structure the patient reports as painful and watching the real-time image. It localises pain to a specific anatomical target (e.g., the peroneus brevis over the lateral malleolus, or the exact point of tenderness in a plantar plate). It is one of ultrasound&rsquo;s unique diagnostic moves — neither MRI nor CT can do it. Sonography Canada and ARDMS blueprints recognise sonopalpation as a core MSK skill.</p>
+      </div>
+
+      <p class="section-desc">Real-time assessment of movement reveals pathology that static imaging misses. Dynamic scanning is MSK ultrasound's unique advantage over MRI.</p>
+
+      <h3>Preview — A Paired Probe-Position Photo and Sonogram</h3>
+      <p>Throughout this course you will see paired probe-position photos and their resulting ultrasound images. Training your eye to jump from the probe&rsquo;s real-world placement to the expected sonographic view is the fastest path to reproducible scanning.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:24px 0;">
+        <div class="diagram-wrap" style="padding:16px;">
+          <img src="course_images/07_ankle/ankle_lecture_images/s100_achilles_long_pos.jpeg" alt="Probe position for Achilles tendon long-axis scan — patient prone, probe on posterior ankle" style="max-width:100%;height:auto;border-radius:6px;">
+          <div class="diagram-caption"><strong>Probe position.</strong> Achilles tendon, long axis — patient prone with foot over the table edge. Full protocol: Tab 7 · Ankle/Foot.</div>
+        </div>
+        <div class="diagram-wrap" style="padding:16px;">
+          <img src="course_images/07_ankle/ankle_lecture_images/s100_achilles_long_us.png" alt="Achilles tendon long-axis ultrasound — hyperechoic fibrillar tendon with calcaneal insertion" style="max-width:100%;height:auto;border-radius:6px;">
+          <div class="diagram-caption"><strong>Resulting sonogram.</strong> Normal Achilles in long axis — uniform fibrillar pattern inserting onto the calcaneus. Full protocol: Tab 7 · Ankle/Foot.</div>
+        </div>
+      </div>
+
+      <h3>Why MSK Ultrasound Beats MRI for Dynamic Assessment</h3>
+      <p>MRI is exquisite for anatomic detail, but it is static—it captures one moment in time. <strong>Ultrasound is dynamic:</strong> you assess tissue response to active motion, stress, and provocation in real-time. This allows you to:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li>Reproduce the patient's pain and correlate with imaging findings.</li>
+        <li>Detect dynamic instability and subluxation that may not be apparent at rest.</li>
+        <li>Assess functional capacity and tissue response to load.</li>
+        <li>Guide targeted intervention with live needle visualization.</li>
+      </ul>
+
+      <h3>Types of Dynamic Maneuvers</h3>
+      <p><strong>Stress testing</strong> applies force to assess structural integrity (e.g., valgus stress to the elbow UCL, anterior drawer to the knee ACL).</p>
+      <p><strong>Provocative maneuvers</strong> reproduce pain and demonstrate the patient's symptoms (e.g., subacromial impingement test, ulnar nerve subluxation during wrist flexion).</p>
+      <p><strong>Functional assessment</strong> evaluates tissue behavior during sport-specific or work-related movements.</p>
+
+      <h3>Dynamic Tests by Joint</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Joint</th>
+              <th>Dynamic Test</th>
+              <th>Pathology Detected</th>
+              <th>Technique</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Shoulder</strong></td>
+              <td>Crass/modified Crass test; impingement maneuver</td>
+              <td>Subacromial impingement, RC tendon abrasion</td>
+              <td>Patient arm behind back; elevate shoulder; scan rotator cuff migration</td>
+            </tr>
+            <tr>
+              <td><strong>Elbow</strong></td>
+              <td>Valgus stress (UCL); ulnar nerve subluxation; biceps S/P flexion</td>
+              <td>UCL insufficiency; ulnar nerve instability; distal biceps pathology</td>
+              <td>Arm flexed 90°; apply valgus load; observe UCL and nerve motion</td>
+            </tr>
+            <tr>
+              <td><strong>Wrist</strong></td>
+              <td>ECU subluxation test; flexion/extension</td>
+              <td>ECU instability; dynamic tenosynovitis</td>
+              <td>Patient forearm supinated; hand rotates; observe ECU course</td>
+            </tr>
+            <tr>
+              <td><strong>Hip</strong></td>
+              <td>Snapping hip maneuver; flexion/abduction</td>
+              <td>Iliopsoas/IT band snapping; femoroacetabular impingement</td>
+              <td>Patient supine or side-lying; flex/abduct hip; scan for snapping motion</td>
+            </tr>
+            <tr>
+              <td><strong>Knee</strong></td>
+              <td>Dynamic meniscal extrusion; extension/flexion; Lachman test</td>
+              <td>Meniscal pathology; ACL insufficiency; patellar tracking</td>
+              <td>Patient supine; flex/extend knee; observe meniscal displacement</td>
+            </tr>
+            <tr>
+              <td><strong>Ankle</strong></td>
+              <td>Peroneal tendon subluxation; Achilles Thompson maneuver</td>
+              <td>Peroneal subluxation; Achilles discontinuity</td>
+              <td>Patient prone; plantarflex/dorsiflex ankle; observe tendon course and calf squeeze</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Shoulder Impingement Dynamic Test</h3>
+      <p>The subacromial impingement dynamic test: with the patient's arm behind the back, elevate the shoulder (Crass test position) while scanning the rotator cuff in long axis. Observe for:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li>Tendon abrasion against the acromion.</li>
+        <li>Superior migration of the tendon head into the subacromial space.</li>
+        <li>Changes in subacromial space width during motion.</li>
+      </ul>
+      <p>This <strong>dynamic assessment is unique to ultrasound</strong> and cannot be replicated on MRI or other static imaging.</p>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Pearl</div>
+        <p><strong>"If your MSK exam doesn't include dynamic components, you're doing half the exam."</strong> Dynamic scanning transforms ultrasound from a passive imaging tool into an interactive diagnostic and therapeutic assessment. This is the hallmark of expert MSK sonography.</p>
+      </div>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 6/6</div>
+        <div class="kc-question">During elbow ultrasound, you observe that the ulnar nerve subluxates medially during wrist flexion and returns to the cubital tunnel during extension. B-mode shows mild hypoechoic thickening and the honeycomb pattern is intact. What is your most likely clinical interpretation?</div>
+        <div class="kc-options">
+          <button class="kc-option" data-correct="true" onclick="checkKC(this)">Ulnar nerve subluxation/instability; mild compression</button>
+          <button class="kc-option" onclick="checkKC(this)">Severe ulnar tunnel syndrome with nerve enlargement</button>
+          <button class="kc-option" onclick="checkKC(this)">Ulnar nerve transection</button>
+          <button class="kc-option" onclick="checkKC(this)">Normal variant ulnar nerve without pathology</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> The dynamic visualization of subluxation (medially during flexion) combined with mild thickening indicates dynamic compression/instability. The intact honeycomb pattern suggests no severe intrinsic nerve pathology. This is a classic example of dynamic scanning revealing findings that would be missed on static imaging.
+        </div>
+        <div class="kc-explanation incorrect-exp">
+          <strong>Not quite.</strong> The dynamic motion you're observing—subluxation during movement—is the key finding. This dynamic instability is the hallmark of compression. Severe stenosis would show more structural change and loss of honeycomb. Review the relationship between dynamic findings and compression severity.
+        </div>
+      </div>
+    </section>
+
+
+    <section id="section-07" class="section">
+      <h2><span class="section-number">07</span> Patient Positioning &amp; Ergonomics</h2>
+      <p class="section-desc">Proper positioning optimizes image quality and ensures patient comfort and reproducibility. Standards are defined by ESSR, AIUM, and BMUS guidelines.</p>
+
+      <h3>General Principles</h3>
+      <p>Position the patient to:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li>Access the structure of interest with the probe perpendicular whenever possible.</li>
+        <li>Stabilize the area to reduce patient movement and artifact.</li>
+        <li>Ensure patient comfort to minimize voluntary muscle contraction.</li>
+        <li>Facilitate dynamic maneuvers and stress testing as needed.</li>
+      </ul>
+
+      <h3>Standardized Positioning by Joint (ESSR/AIUM Standards)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Joint</th>
+              <th>Patient Position</th>
+              <th>Probe Orientation for Long Axis</th>
+              <th>Key Considerations</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Shoulder</strong></td>
+              <td>Seated; arm at side, externally rotated for RC, internally rotated for biceps</td>
+              <td>Sagittal (parallel to patient midline)</td>
+              <td>Crass position for impingement testing; support arm on pillow</td>
+            </tr>
+            <tr>
+              <td><strong>Elbow</strong></td>
+              <td>Seated facing examiner; elbow flexed 90°</td>
+              <td>Sagittal (parallel to humerus)</td>
+              <td>Forearm supinated for biceps; neutral for TCL; supinated for UCL</td>
+            </tr>
+            <tr>
+              <td><strong>Wrist</strong></td>
+              <td>Seated; hand on towel, wrist neutral or slightly extended</td>
+              <td>Sagittal (along forearm axis)</td>
+              <td>Dorsal and volar compartments require rotation; ECU testing in supination</td>
+            </tr>
+            <tr>
+              <td><strong>Hip</strong></td>
+              <td>Supine for anterior recess; lateral decubitus for posterior structures</td>
+              <td>Sagittal (parallel to femoral neck)</td>
+              <td>Flex knee for anterior; extend for posterior; deep probe needed</td>
+            </tr>
+            <tr>
+              <td><strong>Knee</strong></td>
+              <td>Supine 30° flexion for patellofemoral; prone for posterior compartment</td>
+              <td>Sagittal (along knee axis)</td>
+              <td>Knee supports for comfort; pillows under knee and ankle</td>
+            </tr>
+            <tr>
+              <td><strong>Ankle</strong></td>
+              <td>Prone; feet off table to allow plantarflexion; lateral side-lying for peroneal</td>
+              <td>Sagittal (along long axis of tendon)</td>
+              <td>Good skin contact, thick gel; Thompson test for Achilles</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Joint-Specific Positioning</h3>
+      <p>Each joint has an optimal patient position. The ankle/foot exam uses prone positioning with the feet off the end of the table to allow unrestricted plantarflexion — the best setup for Achilles access. The knee exam uses ~30° flexion for patellar tendon long-axis imaging, which flattens the tendon against the probe and eliminates angle-related anisotropy.</p>
+
+      <h3>Sonographer Ergonomics</h3>
+      <p>Spend 8+ hours a day scanning? Ergonomic practice prevents injury:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>Probe hold:</strong> Grip with relaxed fingers; avoid gripping tension. Use wrist rather than finger motion.</li>
+        <li><strong>Forearm position:</strong> Keep forearm neutral (not radially or ulnarly deviated).</li>
+        <li><strong>Ultrasound machine height:</strong> Adjust so you scan at waist to chest height, not stooped.</li>
+        <li><strong>Patient table height:</strong> Set to your hip level when standing, or sit to reduce strain.</li>
+        <li><strong>Frequent breaks:</strong> Scan 50–60 minutes, then rest 10 minutes.</li>
+      </ul>
+
+      <h3>Gel Contact &amp; Acoustic Coupling</h3>
+      <p><strong>Good skin contact, lots of thick gel</strong> — the universal maxim of MSK scanning. Inadequate gel creates air pockets that attenuate the beam. Use liberal amounts of high-quality coupling gel. For hairy skin, consider a light coupling pad or brief clipping. For bony prominences (e.g., acromion, lateral epicondyle), adapt the probe footprint to maintain contact.</p>
+    </section>
+
+    <section id="section-08" class="section">
+      <h2><span class="section-number">08</span> Measurement Technique &amp; Normal Values</h2>
+      <p class="section-desc">Objective measurements provide reproducibility and enable tracking of pathology over time. Standardized technique is essential.</p>
+
+      <h3>General Measurement Principles</h3>
+      <p><strong>Standardize your measurement site:</strong> always measure at a consistent location (e.g., tendon thickness at insertion vs. midportion). <strong>Use calipers:</strong> most ultrasound machines have electronic caliper tools. <strong>Measure perpendicular to the long axis</strong> for tendon thickness (transverse diameter). <strong>Side-to-side comparison:</strong> any asymmetry &gt;20% may be clinically significant.</p>
+
+      <h3>Normal Reference Values in MSK Ultrasound</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Structure</th>
+              <th>Site</th>
+              <th>Normal Range</th>
+              <th>Age/BMI Adjustments</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Supraspinatus tendon</strong></td>
+              <td>At insertion</td>
+              <td>4–6 mm</td>
+              <td>Slightly thicker in older, athletic populations</td>
+            </tr>
+            <tr>
+              <td><strong>Common extensor tendon</strong></td>
+              <td>At lateral epicondyle origin</td>
+              <td>~4 mm (normal &lt;5 mm)</td>
+              <td>Minimal age variation</td>
+            </tr>
+            <tr>
+              <td><strong>Common flexor tendon</strong></td>
+              <td>At medial epicondyle origin</td>
+              <td>~5 mm (normal &lt;6 mm)</td>
+              <td>Minimal age variation</td>
+            </tr>
+            <tr>
+              <td><strong>Achilles tendon</strong></td>
+              <td>Midportion (3 cm above insertion)</td>
+              <td>4–6 mm</td>
+              <td>May be thicker in athletes; BMI-dependent</td>
+            </tr>
+            <tr>
+              <td><strong>Patellar tendon</strong></td>
+              <td>Midportion</td>
+              <td>4–5 mm</td>
+              <td>Thicker in athletes</td>
+            </tr>
+            <tr>
+              <td><strong>Median nerve CSA</strong></td>
+              <td>At carpal tunnel entrance</td>
+              <td>8.13 mm² (±1.5 mm²)</td>
+              <td>CSA &gt;10 mm² suggests mild carpal tunnel; &gt;12 mm² suggests moderate/severe</td>
+            </tr>
+            <tr>
+              <td><strong>Ulnar nerve CSA</strong></td>
+              <td>At cubital tunnel</td>
+              <td>&lt;9 mm²</td>
+              <td>CSA &gt;10 mm² suggests compression</td>
+            </tr>
+            <tr>
+              <td><strong>Hip anterior recess (joint fluid)</strong></td>
+              <td>At femoral head</td>
+              <td>&lt;5 mm</td>
+              <td>&gt;7 mm indicates effusion in adults</td>
+            </tr>
+            <tr>
+              <td><strong>Suprapatellar pouch</strong></td>
+              <td>Above patella with knee extended</td>
+              <td>&lt;4 mm (fluid)</td>
+              <td>&gt;5 mm indicates effusion</td>
+            </tr>
+            <tr>
+              <td><strong>Plantar fascia</strong></td>
+              <td>At calcaneal origin</td>
+              <td>2–4 mm</td>
+              <td>&gt;4.5 mm suggests plantar fasciitis</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Side-to-Side Comparison</h3>
+      <p><strong>Asymmetry &gt;20% is considered clinically significant.</strong> For example, if the contralateral (unaffected) side measures 5 mm and the affected side measures 7 mm, the asymmetry is (7–5)/5 = 40%, which exceeds the 20% threshold. However, baseline measurements vary with body habitus and training status, so clinical context always applies.</p>
+
+      <h3>Age and BMI Effects</h3>
+      <p>Some tissues naturally thicken with age or increased BMI. Tendons in sedentary older adults are often 5–10% thicker than in young athletes. Conversely, athletic adaptation (e.g., elite volleyball players) can produce tendon thickening without pathology. Always correlate measurements with echogenicity (normal bright and fibrillar vs. pathologic hypoechoic) and clinical symptoms.</p>
+
+      <div class="deep-dive">
+        <div class="deep-dive-header">
+          <span class="dd-icon">→</span>
+          <span>Interactive: Measurement Reference Lookup</span>
+        </div>
+        <div class="deep-dive-body">
+          <p>Use the table above to check normal ranges for any MSK structure. When you measure a structure on ultrasound:</p>
+          <ol style="margin-left:20px; margin-bottom:16px;">
+            <li>Identify the structure and measurement site.</li>
+            <li>Look up the normal range in the table.</li>
+            <li>Compare your measurement to the range. If within normal, note as such. If abnormal, document exact value and side-to-side asymmetry percentage.</li>
+            <li>Correlate echogenicity and clinical findings before rendering diagnosis.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-09" class="section">
+      <h2><span class="section-number">09</span> Documentation Standards (AIUM/ESSR/BMUS)</h2>
+      <p class="section-desc">Professional documentation is non-negotiable. It ensures reproducibility, supports medicolegal defense, and enables quality improvement.</p>
+
+      <h3>AIUM MSK Practice Parameter Requirements</h3>
+      <p>The American Institute of Ultrasound in Medicine (AIUM) mandates that MSK ultrasound examinations include:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>Indication:</strong> Clinical reason for referral.</li>
+        <li><strong>Patient history:</strong> Relevant symptoms and timeline.</li>
+        <li><strong>Comparison:</strong> Contralateral side assessment when appropriate.</li>
+        <li><strong>Technique:</strong> Probe used, patient position, maneuvers performed.</li>
+        <li><strong>Findings:</strong> Systematic description of anatomy and any abnormalities (echogenicity, size, continuity, vascularity, dynamic response).</li>
+        <li><strong>Conclusion:</strong> Summary and correlation with clinical presentation.</li>
+        <li><strong>Impression:</strong> Diagnostic statement.</li>
+      </ul>
+
+      <h3>ESSR Technical Guidelines</h3>
+      <p>The European Society of Musculoskeletal Radiology (ESSR) adds emphasis on:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>Dynamic imaging:</strong> Documentation of functional assessment (maneuvers, stress tests).</li>
+        <li><strong>Structured reporting:</strong> Use of standardized terminology and grading systems (e.g., OMERACT for tendon vascularity).</li>
+        <li><strong>Clip documentation:</strong> Cine loops in both long and short axes for pathology.</li>
+      </ul>
+
+      <h3>BMUS Professional Practice Standards</h3>
+      <p>The British Medical Ultrasound Society (BMUS) emphasizes:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li>Operator competency and certification.</li>
+        <li>Image archiving and traceability.</li>
+        <li>Quality assurance and peer review processes.</li>
+      </ul>
+
+      <h3>Ontario Health Imaging Quality Standards</h3>
+      <p>Ontario Health (formerly Health Quality Ontario) mandates quality reporting for publicly funded ultrasound, including documentation of examination completion, quality metrics, and findings attribution.</p>
+
+      <div class="callout exam">
+        <div class="callout-label">Exam Pearl</div>
+        <p><strong>"If you didn't document it, you didn't do it."</strong> In medicolegal scenarios, your documentation IS your exam. Incomplete documentation undermines clinical confidence and creates liability. Document dynamic maneuvers, vascularity grading, and side-to-side comparisons explicitly.</p>
+      </div>
+
+      <h3>Structured Reporting Template</h3>
+      <p>Modern ultrasound systems support structured reporting, which enforces systematic documentation. A typical MSK template includes:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>Indication:</strong> [Select from dropdown]</li>
+        <li><strong>Anatomy assessed:</strong> [Structure + side]</li>
+        <li><strong>Echogenicity:</strong> [Normal / Hyperechoic / Hypoechoic / Anechoic / Mixed]</li>
+        <li><strong>Size/Thickness:</strong> [Exact measurement with units]</li>
+        <li><strong>Continuity:</strong> [Continuous / Disrupted / Partial disruption / Full disruption]</li>
+        <li><strong>Vascularity (Power Doppler):</strong> [OMERACT Grade 0–3]</li>
+        <li><strong>Dynamic findings:</strong> [Stability / Subluxation / Pain reproduction / Other]</li>
+        <li><strong>Conclusion:</strong> [Diagnostic statement]</li>
+      </ul>
+    </section>
+
+    <section id="section-10" class="section">
+      <h2><span class="section-number">10</span> Artifacts in MSK Imaging</h2>
+      <p class="section-desc">Artifacts are generated by limitations of ultrasound physics and machine processing. Recognizing them prevents misinterpretation.</p>
+
+      <h3>Anisotropy (Reviewed in Section 3)</h3>
+      <p>Angle-dependent echogenicity loss from parallel-fiber structures. Mitigated by heel-toe angulation and compound imaging.</p>
+
+      <h3>Reverberation Artifact</h3>
+      <p>Multiple reflections within a confined space (e.g., between transducer and bone surface, or within fluid-filled cavities) produce repeating echoes. Appears as parallel lines below the primary echo. In MSK, reverberation is common deep to bone and rarely a diagnostic issue but can obscure subtle findings if the machine gain is too high.</p>
+
+      <h3>Posterior Acoustic Enhancement</h3>
+      <p>Anechoic or hypoechoic structures (fluid, low-echo tissue) attenuate the beam less, so tissues deep to them appear unusually bright. Classic example: a hypoechoic lesion with bright appearance posterior to it. In MSK, enhanced brightness deep to a tendon tear (tear acts as a "window") can mimic normal tissue. Differentiate by examining the disrupted appearance of the tendon itself.</p>
+
+      <h3>Posterior Acoustic Shadowing</h3>
+      <p>High-impedance structures (bone, calcification) attenuate the beam strongly, creating dark regions deep to them. Bone cortex produces a shadow ("acoustic shadow sign"). Calcifications within tendons also create shadowing. Shadowing can obscure pathology deep to the calcification. Try to image from different angles to see past the shadow.</p>
+
+      <h3>Ring-Down Artifact</h3>
+      <p>Crystalline deposits (calcium pyrophosphate, monosodium urate) cause multiple micro-reverberations, producing a characteristic "comet-tail" or "ring-down" pattern. This is seen in gout (needle-shaped crystals) and pseudogout/CPPD (rhomboid-shaped crystals), but the artifact pattern helps identify the pathology.</p>
+
+      <h3>Mirror Artifact</h3>
+      <p>A reflective surface (bone, tendon sheath) acts as a mirror, creating a mirror-image duplicate of structures on the opposite side. Recognized by its position (equidistant from the mirror) and the fact that it disappears if you angle the probe differently. Rarely a diagnostic issue in MSK but can confuse anatomy if not recognized.</p>
+
+      <h3>Speed of Sound Artifact</h3>
+      <p>If ultrasound passes through tissue with different sound speed than assumed by the machine (e.g., through scar tissue or calcification), the system misplaces echoes. This causes apparent enlargement or distortion of structures. Recognized by asymmetric appearance when compared to contralateral side.</p>
+
+      <h3>Artifact Recognition in Clinical Practice</h3>
+      <p>The key to avoiding artifact misinterpretation:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li>Use multiple probe angles and positions.</li>
+        <li>Compare to contralateral side (side-to-side symmetry is reassuring; asymmetry warrants investigation).</li>
+        <li>Check B-mode and Doppler in conjunction (artifact typically affects only B-mode; Doppler signal may persist or be abnormal).</li>
+        <li>Correlate with clinical findings and history.</li>
+      </ul>
+
+      <div class="knowledge-check">
+        <div class="kc-label">Knowledge Check 10/6</div>
+        <div class="kc-question">While imaging the Achilles tendon, you note a bright echo deep to a small calcification within the tendon midportion. You suspect this bright area is posterior acoustic enhancement rather than true pathology. What is your best confirmatory approach?</div>
+        <div class="kc-options">
+          <button class="kc-option" data-correct="true" onclick="checkKC(this)">Angle the probe to image from a different direction; bright area should resolve or change appearance</button>
+          <button class="kc-option" onclick="checkKC(this)">Apply more gel and increase gain to confirm the bright area</button>
+          <button class="kc-option" onclick="checkKC(this)">Use Doppler to detect flow in the bright area</button>
+          <button class="kc-option" onclick="checkKC(this)">Measure the bright area with calipers to confirm it's larger than the tendon</button>
+        </div>
+        <div class="kc-explanation correct-exp">
+          <strong>Correct!</strong> Posterior acoustic enhancement is an artifact dependent on the beam path. By changing your probe angle, you alter that path and the artifact changes or resolves. This is the most reliable way to confirm you're dealing with artifact, not true pathology. Artifacts are typically geometry-dependent.
+        </div>
+        <div class="kc-explanation incorrect-exp">
+          <strong>Not quite.</strong> Posterior acoustic enhancement is a geometric artifact dependent on beam path. The best way to confirm it is to change the geometry (probe angle) and observe if the finding changes. Increasing gain or applying gel won't specifically address geometric artifacts.
+        </div>
+      </div>
+    </section>
+
+    <div class="part-banner">Part IV · Intervention &amp; credentialing</div>
+    <section id="section-11" class="section">
+      <h2><span class="section-number">11</span> Interventional Ultrasound — Overview</h2>
+      <p class="section-desc">US-guided procedures elevate MSK imaging from diagnosis to therapy. Foundational knowledge of needle visualization and safety is essential.</p>
+
+      <h3>US-Guided Injection Principles</h3>
+      <p><strong>In-plane technique:</strong> The needle is inserted parallel to the transducer face, allowing visualization of the entire needle shaft and tip as they traverse to the target. Optimal control and precision; the image is intuitive.</p>
+      <p><strong>Out-of-plane technique:</strong> The needle crosses perpendicular to the transducer face. Only the needle tip (a small cross-section) is visible. Faster to enter, but harder to track. Often used in emergency/POCUS settings.</p>
+
+      <h3>Needle Visualization Techniques</h3>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li><strong>Hydrodissection:</strong> Inject saline first to separate tissue planes, improving needle visibility and reducing tissue trauma.</li>
+        <li><strong>Echogenic needles:</strong> Needles with textured surfaces reflect ultrasound better, improving visibility.</li>
+        <li><strong>Dynamic scanning:</strong> Move the transducer during needle advancement to maintain visualization.</li>
+      </ul>
+
+      <h3>Aspiration &amp; Biopsy</h3>
+      <p><strong>Aspiration</strong> uses a needle to withdraw fluid (bursa fluid, joint fluid, cyst contents) for analysis or therapeutic decompression. <strong>Biopsy</strong> uses larger-bore needles or biopsy guns to obtain tissue for histologic diagnosis. Both require strict sterile technique and adherence to BMUS guidelines for MSK injections.</p>
+
+      <h3>BMUS Guidelines for MSK Injections</h3>
+      <p>The British Medical Ultrasound Society mandates:</p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li>Operator competency certification and ongoing training.</li>
+        <li>Sterile technique (sterile gloves, probe cover, sterile gel).</li>
+        <li>Pre-procedure informed consent.</li>
+        <li>Appropriate local anesthetic and corticosteroid/biological agents.</li>
+        <li>Real-time visualization of needle and target structure.</li>
+        <li>Post-procedure documentation including needle path, drugs injected, and patient response.</li>
+      </ul>
+
+      <div role="region" class="role-content" data-role="er-pocus">
+        <h4>Interventional US in ER/POCUS</h4>
+        <p>Emergency physicians using point-of-care ultrasound may perform aspiration of joint effusions (knee, shoulder) or bursal collections. Strict adherence to in-plane technique, sterile procedure, and machine-specific competency is mandatory. Out-of-plane technique may be used in resource-limited settings, but in-plane is preferred for safety.</p>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-label">Warning</div>
+        <p>Interventional procedures carry risks: infection, nerve damage, tendon rupture, anaphylaxis (to injected agents). Operator competency and sterile technique are non-negotiable. Pursue formal training and certification before performing MSK injections independently.</p>
+      </div>
+    </section>
+
+    <section id="section-12" class="section">
+      <h2><span class="section-number">12</span> Certification Pathways — Complete Landscape</h2>
+      <div class="callout update">
+        <div class="callout-label">2024–26 update · AI &amp; POCUS on current blueprints</div>
+        <p>ARDMS RMSKS, Sonography Canada CPS-MSK, and ACR RhMSUS outlines all now include an <strong>AI &amp; POCUS literacy</strong> strand. Expect 1–3 questions on: (i) recognising AI-flagged regions as <em>assistive</em>, not diagnostic; (ii) POCUS vs consultative MSK US scope (AIUM 2024 statement); and (iii) the candidate's obligation to document AI tool version when clinical decisions rely on it. Do not conflate AI-quantified measurements with guideline-endorsed cutoffs unless the tool has been validated in that body region.</p>
+      </div>
+
+      <p class="section-desc">Multiple certification pathways exist for MSK sonography. Understanding your options is crucial for career planning.</p>
+
+      <h3>ARDMS Registry for Musculoskeletal Sonography (RMSKS)</h3>
+      <p><strong>Format:</strong> 170 multiple-choice questions; 3-hour exam; computer-delivered.</p>
+      <p><strong>Content domains:</strong></p>
+      <ul style="margin-left:20px; margin-bottom:16px;">
+        <li>Anatomy (33%): Cross-sectional anatomy, normal variants, pathologic patterns.</li>
+        <li>Pathology (42%): Recognition and characterization of MSK disease.</li>
+        <li>Scanning protocols (21%): Technical approach, positioning, documentation.</li>
+        <li>Interventional procedures (4%): US-guided injection and biopsy basics.</li>
+      </ul>
+      <p><strong>Eligibility:</strong> Registered ultrasound technologist (RDMS) or physician with MSK experience. Self-study and formal MSK courses are available through major ultrasound organizations.</p>
+
+      <h3>ACR RhMSUS (American College of Radiology Rheumatology MSK Ultrasound)</h3>
+      <p><strong>Status:</strong> As of Spring 2026, the ACR is evaluating the continuation of this certification. Consult ACR website for current status.</p>
+      <p><strong>Format (historical):</strong> 100 questions; 2-hour exam; focus on rheumatologic pathology (inflammatory arthritis, vasculitis, crystal disease).</p>
+
+      <h3>Sonography Canada CRGS (Certified Registered General Sonographer)</h3>
+      <p><strong>Format:</strong> Written exam (multiple-choice and short-answer) plus clinical competency assessment.</p>
+      <p><strong>MSK content:</strong> Integrated into general sonography curriculum; MSK-specific modules available through Sonography Canada.</p>
+      <p><strong>Continuing education:</strong> Required for credential maintenance (annual CEUs).</p>
+
+      <h3>BMUS/SCoR (British Medical Ultrasound Society / Society and College of Radiographers)</h3>
+      <p><strong>Format:</strong> Accreditation pathway; written exam and practical competency assessment.</p>
+      <p><strong>MSK specialist:</strong> Advanced practitioner certification available; requires documented clinical experience and mentorship.</p>
+
+      <h3>ASAR (Australian Sonographers Association Registry)</h3>
+      <p><strong>MSKUS (MSK Ultrasound) Specialist:</strong> 1-year MSK interventional procedures certificate; requires sonographer baseline certification + 1 year dedicated MSK training.</p>
+
+      <h3>International Certifications</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Organization</th>
+              <th>Country/Region</th>
+              <th>Certification Type</th>
+              <th>Key Focus</th>
+              <th>Requirements</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>EFSUMB</strong> (European Federation)</td>
+              <td>Europe</td>
+              <td>MSK Diploma; Level III certification</td>
+              <td>Comprehensive MSK imaging + interventional skills</td>
+              <td>Exam + practical assessment; 3–5 years experience recommended</td>
+            </tr>
+            <tr>
+              <td><strong>ESSR</strong> (European Society of MSK Radiology)</td>
+              <td>Europe</td>
+              <td>Membership; ESSR course certifications</td>
+              <td>Technical excellence and research contribution</td>
+              <td>Advanced practitioner level; peer-reviewed contributions</td>
+            </tr>
+            <tr>
+              <td><strong>EULAR</strong> (European League Against Rheumatism)</td>
+              <td>Europe</td>
+              <td>Rheumatology US certification (joint with ESSR)</td>
+              <td>Inflammatory/rheumatologic disease assessment</td>
+              <td>Specialized training + exam</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Career Pathways by Certification</h3>
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Generalist Sonographer → ARDMS RMSKS</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="accordion-body">
+          <p><strong>Timeline:</strong> 2–3 years (1–2 years clinical MSK + 6–12 months focused study).</p>
+          <p><strong>Path:</strong> RDMS certification → 1–2 years general ultrasound → dedicated MSK rotation or course → RMSKS exam.</p>
+          <p><strong>Career:</strong> Hospital radiology departments, imaging centers, MSK clinics, interventional pain centers.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Sonographer → Interventional Specialist (ASAR/BMUS)</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="accordion-body">
+          <p><strong>Timeline:</strong> 3–4 years (1–2 years sonography baseline + 1–2 years interventional MSK training).</p>
+          <p><strong>Path:</strong> Sonography certification → MSK imaging experience → formal interventional training program → certification exam.</p>
+          <p><strong>Career:</strong> Interventional radiology departments, sports medicine clinics, rheumatology practices, orthopedic surgery centers.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Radiologist/Physician → MSK Specialist (EFSUMB/ESSR)</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="accordion-body">
+          <p><strong>Timeline:</strong> 2–3 years (dedicated MSK imaging fellowship or training).</p>
+          <p><strong>Path:</strong> Radiology residency → MSK fellowship (if available) OR clinical rotation + self-study → EFSUMB/ESSR exam.</p>
+          <p><strong>Career:</strong> Musculoskeletal imaging leadership, academic medicine, specialized sports medicine teams, research.</p>
+        </div>
+      </div>
+
+      <h3>Continuing Education &amp; Maintenance</h3>
+      <p>Most certifications require ongoing continuing medical education (CME) or continuing education units (CEUs). ARDMS RMSKS requires 30 continuing education credits every 3 years. Stay current with literature, attend conferences (AIUM, ESSR, Sonography Canada), and document your learning.</p>
+    </section>
+
+    <div class="part-banner">Part V · Practice, review &amp; references</div>
+    <section id="section-trainer" class="section">
+      <h2>Interactive: Tissue Echogenicity Ranking Trainer</h2>
+      <p class="section-desc">Test your mastery of tissue echogenicity by ranking tissues from most to least echogenic. Drag and arrange the tiles below.</p>
+
+      <div class="trainer-container">
+        <div class="trainer-items" id="trainer-items">
+          <div class="trainer-item" draggable="true" data-tissue="muscle">Muscle</div>
+          <div class="trainer-item" draggable="true" data-tissue="bone">Bone Cortex</div>
+          <div class="trainer-item" draggable="true" data-tissue="cartilage">Cartilage</div>
+          <div class="trainer-item" draggable="true" data-tissue="tendon">Tendon</div>
+          <div class="trainer-item" draggable="true" data-tissue="fluid">Fluid</div>
+          <div class="trainer-item" draggable="true" data-tissue="nerve">Nerve</div>
+        </div>
+        <div class="trainer-buttons">
+          <button class="trainer-btn submit" onclick="submitTrainer()">Check Answer</button>
+          <button class="trainer-btn" onclick="resetTrainer()">Reset</button>
+        </div>
+        <div class="trainer-feedback" id="trainer-feedback"></div>
+      </div>
+
+      <p style="margin-top:24px; font-size:13px; color:var(--text-dim);"><strong>Correct order (most to least echogenic):</strong> Bone Cortex → Tendon = Nerve → Ligament → Muscle → Cartilage → Fluid (anechoic)</p>
+    </section>
+
+    <section id="quiz" class="section">
+      <h2>Quiz: MSK Foundations (15 Questions)</h2>
+      <p class="section-desc">Test your knowledge across all 12 sections. This quiz is ungraded; use it to identify areas for further study.</p>
+      <div id="quiz-container"></div>
+    </section>
+
+    <section id="references" class="section">
+      <h2><span class="section-number">R</span> References &amp; Further Reading</h2>
+      <p class="section-desc">Curated references for MSK foundations — weighted toward AIUM, ESSR, EFSUMB, BMUS and 2024–26 updates. Items marked ★ are high-yield for RMSKS / Sonography Canada / CCI exams.</p>
+
+      <div class="ref-block">
+        <h3>Practice parameters &amp; technical guidelines</h3>
+        <p class="ref-sub">Official scope-of-practice and technique documents</p>
+        <ol>
+          <li><span class="cite-key">AIUM 2022</span> <strong>AIUM Practice Parameter for the Performance of a Musculoskeletal Ultrasound Examination</strong>. American Institute of Ultrasound in Medicine, revised 2022. <em>— the US practice-parameter document. ★</em></li>
+          <li><span class="cite-key">ESSR 2017/22</span> <strong>ESSR Musculoskeletal Ultrasound Technical Guidelines I–VI</strong>. European Society of Musculoskeletal Radiology; reaffirmed 2022. <em>— the most-cited regional technique document. ★</em></li>
+          <li><span class="cite-key">EFSUMB 2023</span> Martinoli C, et al. EFSUMB Musculoskeletal US Position Paper (Update). <em>Ultraschall in der Medizin</em> 2023.</li>
+          <li><span class="cite-key">BMUS 2023</span> British Medical Ultrasound Society. Guidelines for Professional Practice and Scope of Practice. 2023.</li>
+          <li><span class="cite-key">SC 2022</span> Sonography Canada. CPS-MSK Competency Profile and Scope of Practice. 2022 revision.</li>
+          <li><span class="cite-key">CCI 2024</span> Consortium for the Credentialing of MSK Ultrasound. MSK US credentialing candidate handbook. 2024 edition.</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>Physics, probes &amp; image optimisation</h3>
+        <p class="ref-sub">Acoustics, frequency selection, compound imaging, panoramic US</p>
+        <ol>
+          <li><span class="cite-key">Bianchi 2007</span> Bianchi S, Martinoli C. <strong>Ultrasound of the Musculoskeletal System</strong>. Springer, 2nd ed. — foundational text for probe / frequency decisions. ★</li>
+          <li><span class="cite-key">Jacobson 2018</span> Jacobson JA. <em>Fundamentals of Musculoskeletal Ultrasound</em>, 3rd ed. Elsevier 2018. — anisotropy and artefact chapter widely cited.</li>
+          <li><span class="cite-key">Drakonaki 2012</span> Drakonaki EE. <em>Ultrasound elastography for musculoskeletal applications</em>. Br J Radiol 2012;85(1019):1435–45.</li>
+          <li><span class="cite-key">Taljanovic 2017</span> Taljanovic MS, et al. <em>Shear-wave elastography: basic physics and MSK applications</em>. RadioGraphics 2017;37:855–70.</li>
+          <li><span class="cite-key">Martinoli 2010</span> Martinoli C. <em>Musculoskeletal ultrasound: technical considerations</em>. Eur J Radiol 2010;73(1):138–45.</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>Tissue echogenicity &amp; anisotropy</h3>
+        <p class="ref-sub">Hierarchy, artefact physics, heel-toe technique</p>
+        <ol>
+          <li><span class="cite-key">Crass 1993</span> Crass JR, van Holsbeeck M, Montalvo J. <em>Ultrasound of the shoulder</em>. Semin Ultrasound CT MR 1993;14(2):97–110.</li>
+          <li><span class="cite-key">Connell 2007</span> Connell D, et al. <em>The characteristic appearance of tendons on US</em>. Clin Radiol 2007;62(9):828–36.</li>
+          <li><span class="cite-key">Rutten 2006</span> Rutten MJCM, Jager GJ, Blickman JG. <em>US of the rotator cuff: pitfalls, limitations and artifacts</em>. RadioGraphics 2006;26:589–604. — seminal anisotropy pitfalls paper. ★</li>
+          <li><span class="cite-key">Wiesinger 2017</span> Wiesinger HP, et al. Influence of US probe positioning on thickness and echogenicity. Ultrasound Med Biol 2017;43(3):531–41.</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>Doppler &amp; advanced modes</h3>
+        <p class="ref-sub">Colour / power Doppler, superb microvascular imaging (SMI), contrast-enhanced US</p>
+        <ol>
+          <li><span class="cite-key">OMERACT 2019</span> Bruyn GA, et al. OMERACT definitions for ultrasonographic pathologies and elementary lesions of MSK structures. <em>Semin Arthritis Rheum</em> 2019;49:176–80. — Doppler scoring definitions. ★</li>
+          <li><span class="cite-key">EULAR 2021</span> Torp-Pedersen S, Terslev L, et al. EULAR standardised procedures for Doppler US examination of joints. <em>Ann Rheum Dis</em> 2021. — Doppler gain / PRF standardisation. ★</li>
+          <li><span class="cite-key">Wortsman 2024</span> Wortsman X. <em>Superb microvascular imaging in MSK US — practical review</em>. J Ultrasound Med 2024 (update, shows SMI can detect flow below PD threshold).</li>
+          <li><span class="cite-key">CEUS 2020</span> Sidhu PS, et al. <em>The EFSUMB guidelines and recommendations for the clinical practice of CEUS in non-hepatic applications</em>. Ultraschall Med 2020;41(2):184–216.</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>Elastography — 2023–2025 updates</h3>
+        <p class="ref-sub">SWE tendon stiffness, clinical thresholds, new nerve applications</p>
+        <ol>
+          <li><span class="cite-key">Taljanovic 2024</span> Taljanovic MS, et al. <em>SWE of tendons — current clinical use and thresholds</em>. Ultrasonography 2024.</li>
+          <li><span class="cite-key">Caresio 2023</span> Caresio C, et al. <em>Quantitative SWE in Achilles tendinopathy</em>. Eur Radiol 2023. — showed reduced stiffness in tendinopathic Achilles vs healthy.</li>
+          <li><span class="cite-key">Prado-Costa 2024</span> Prado-Costa R, et al. <em>Ultrasound elastography — clinical applications in peripheral nerves</em>. Front Neurol 2024.</li>
+          <li><span class="cite-key">WFUMB 2021</span> WFUMB Guidelines 5 — MSK elastography. Ultrasound Med Biol 2021.</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>Dynamic scanning &amp; sonopalpation</h3>
+        <p class="ref-sub">Real-time manoeuvres unique to US</p>
+        <ol>
+          <li><span class="cite-key">Moraux 2013</span> Moraux A, et al. <em>Dynamic US of peripheral nerves and tendons</em>. JBR-BTR 2013.</li>
+          <li><span class="cite-key">Finnoff 2019</span> Finnoff JT, et al. <em>American Medical Society for Sports Medicine position statement: interventional musculoskeletal ultrasound in sports medicine</em>. Clin J Sport Med 2015 (reaffirmed 2019).</li>
+          <li><span class="cite-key">Bianchi 2020</span> Bianchi S, et al. <em>Practical recommendations for dynamic US: shoulder, wrist and ankle</em>. J Ultrasound 2020.</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>Artefacts &amp; quality</h3>
+        <ol>
+          <li><span class="cite-key">Feldman 2009</span> Feldman MK, Katyal S, Blackwood MS. <em>US artifacts</em>. RadioGraphics 2009;29(4):1179–89.</li>
+          <li><span class="cite-key">Quien 2018</span> Quien MM, Saric M. <em>Ultrasound artifacts: classification, applied physics, and clinical significance</em>. J Am Soc Echocardiogr 2018 (principles transfer to MSK).</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>AI, POCUS &amp; 2024–26 directions</h3>
+        <p class="ref-sub">Emerging tools candidates should recognise on current registry blueprints</p>
+        <ol>
+          <li><span class="cite-key">Hirschmann 2024</span> Hirschmann A, et al. <em>Artificial intelligence in MSK ultrasound — current state and outlook</em>. Skeletal Radiol 2024.</li>
+          <li><span class="cite-key">ACEP 2023</span> American College of Emergency Physicians. <em>Emergency US standard reporting guidelines — MSK applications</em>. 2023 update.</li>
+          <li><span class="cite-key">Wu 2024</span> Wu CH, et al. <em>Point-of-care MSK US in primary care and sports medicine — scope 2024</em>. PM&amp;R 2024.</li>
+          <li><span class="cite-key">AIUM 2024</span> AIUM Statement on Recommended Training Guidelines for POCUS. 2024.</li>
+        </ol>
+      </div>
+
+      <div class="ref-block">
+        <h3>Credentialing pathways</h3>
+        <ol>
+          <li><span class="cite-key">ARDMS</span> ARDMS Registered Musculoskeletal Sonographer (RMSKS) candidate handbook 2024. <a href="https://www.ardms.org" style="color:#8cc8ff">ardms.org</a></li>
+          <li><span class="cite-key">SC</span> Sonography Canada CPS-MSK examination blueprint, 2023 revision.</li>
+          <li><span class="cite-key">ACR RhMSUS</span> American College of Rheumatology Rheumatology MSK Ultrasound Certification (RhMSUS) handbook 2023.</li>
+          <li><span class="cite-key">EULAR</span> EULAR Education/Competency assessment in MSK US. 2023.</li>
+        </ol>
+      </div>
+
+    </section>
+
+    <div class="bottom-nav">
+      <button class="bottom-nav-btn disabled" style="pointer-events:none; opacity:0.3;">
+        <span class="arrow">←</span>
+        <span>
+          <span class="label">Previous Tab</span>
+          <span class="title">N/A (First Tab)</span>
+        </span>
+      </button>
+      <a href="msk_shoulder_tab2.html" class="bottom-nav-btn">
+        <span>
+          <span class="label">Next Tab</span>
+          <span class="title">02 — Shoulder Anatomy &amp; Pathology</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div class="copyright-bar">
+      © 2026 <strong>SonoAtlas</strong> — ScanMastery MSK Course by Jag Dhanju, DMS. All rights reserved.
+    </div>
+  </main>
+</div>
+
+<button class="mobile-toc-toggle" onclick="toggleMobileTOC()">≡</button>
+<div class="mobile-toc-overlay" id="mobile-toc-overlay">
+  <button class="mobile-toc-close" onclick="toggleMobileTOC()">✕</button>
+  <div class="toc-section-title">Foundations</div>
+    <h3 class="toc-title">Contents</h3>
+  <ul class="toc-list">
+    <li><a href="#section-01" onclick="toggleMobileTOC()"><span class="toc-number">01</span> MSK Physics</a></li>
+    <li><a href="#section-02" onclick="toggleMobileTOC()"><span class="toc-number">02</span> Tissue Echogenicity</a></li>
+    <li><a href="#section-03" onclick="toggleMobileTOC()"><span class="toc-number">03</span> Anisotropy</a></li>
+    <li><a href="#section-04" onclick="toggleMobileTOC()"><span class="toc-number">04</span> Doppler Modes</a></li>
+    <li><a href="#section-05" onclick="toggleMobileTOC()"><span class="toc-number">05</span> Elastography</a></li>
+    <li><a href="#section-06" onclick="toggleMobileTOC()"><span class="toc-number">06</span> Dynamic Scanning</a></li>
+    <li><a href="#section-07" onclick="toggleMobileTOC()"><span class="toc-number">07</span> Positioning</a></li>
+    <li><a href="#section-08" onclick="toggleMobileTOC()"><span class="toc-number">08</span> Measurements</a></li>
+    <li><a href="#section-09" onclick="toggleMobileTOC()"><span class="toc-number">09</span> Documentation</a></li>
+    <li><a href="#section-10" onclick="toggleMobileTOC()"><span class="toc-number">10</span> Artifacts</a></li>
+    <li><a href="#section-11" onclick="toggleMobileTOC()"><span class="toc-number">11</span> Interventional US</a></li>
+    <li><a href="#section-12" onclick="toggleMobileTOC()"><span class="toc-number">12</span> Certification</a></li>
+    <li><a href="#quiz" onclick="toggleMobileTOC()"><span class="toc-number">Q</span> Quiz (15 Q)</a></li>
+  </ul>
+</div>
+
+<script>
+const quizData = [
+  {
+    question: "A 32-year-old pitcher complains of shoulder pain. You want to image the supraspinatus tendon. Which probe and frequency would you choose?",
+    options: ["2.5 MHz phased array", "5 MHz curvilinear", "12–15 MHz linear array", "1 MHz sector"],
+    correct: 2,
+    explanation: "The supraspinatus is superficial (1–3 cm). A 12–15 MHz linear array provides optimal axial resolution (0.2–0.3 mm). Lower frequencies sacrifice resolution; higher frequencies don't penetrate adequately, but you choose the highest frequency that reaches your target."
+  },
+  {
+    question: "You identify a hypoechoic area in the distal biceps tendon. When you rock the probe perpendicular, the area brightens and becomes clearly fibrillar. What is the most likely explanation?",
+    options: ["Partial tendon tear", "Anisotropy artifact", "Tendon strain with edema", "Tenosynovitis"],
+    correct: 1,
+    explanation: "The fact that the hypoechoic area resolved with angulation adjustment is pathognomonic for anisotropy. This is NOT a structural tear. The heel-toe technique is your gold standard to differentiate anisotropy from pathology."
+  },
+  {
+    question: "Power Doppler shows grade 2 (OMERACT) signal within a thickened Achilles tendon that appears hypoechoic on B-mode. No focal discontinuity is noted. What does this suggest?",
+    options: ["Chronic degenerative tendon without active pathology", "Acute or active tendinopathy with neovascularity", "Normal Achilles tendon variant", "Complete Achilles rupture"],
+    correct: 1,
+    explanation: "Power Doppler signal = neovascularity = active inflammation. Combined with B-mode hypoechogenicity and thickening, this indicates acute or subacute tendinopathy, not chronic degeneration (which would lack Doppler signal)."
+  },
+  {
+    question: "On shear wave elastography, the median nerve CSA at the carpal tunnel measures 11.2 mm², and you observe mild hypoechoic swelling of the nerve. What is the clinical significance?",
+    options: ["Normal finding; no carpal tunnel syndrome", "Mild carpal tunnel syndrome; CSA mildly elevated", "Moderate to severe carpal tunnel; CSA markedly elevated", "Nerve tumor"],
+    correct: 1,
+    explanation: "Normal median nerve CSA is ~8.13 mm². A value of 11.2 mm² exceeds normal but is in the mild compression range (10–12 mm² typically indicates mild CTS). Moderate/severe CTS shows CSA >12 mm²."
+  },
+  {
+    question: "During a dynamic elbow scan, you observe subluxation of the ulnar nerve medially when the elbow is flexed. The honeycomb pattern is intact on B-mode. What does dynamic scanning reveal that static imaging cannot?",
+    options: ["Nerve tear", "Nerve compression severity", "Dynamic instability and functional abnormality", "Nerve vessel patency"],
+    correct: 2,
+    explanation: "Dynamic scanning's superpower is revealing motion and functional behavior. The subluxation you observe—a dynamic phenomenon—would be missed on static MRI or static ultrasound. This reveals dynamic compression and instability, not apparent at rest."
+  },
+  {
+    question: "You measure the supraspinatus tendon on the affected shoulder as 7.2 mm and the contralateral (normal) side as 6.0 mm. What is the asymmetry percentage, and is it significant?",
+    options: ["12%; not significant", "20%; borderline significant", "1.2 mm absolute difference; always significant", "17%; below the 20% threshold"],
+    correct: 1,
+    explanation: "Asymmetry percentage = (7.2–6.0) / 6.0 = 1.2 / 6.0 = 0.20 = 20%. The threshold for significance is >20%, so 20% is right at the boundary. Borderline findings always require clinical correlation."
+  },
+  {
+    question: "When documenting your MSK ultrasound findings, which of the following is NOT required by AIUM standards?",
+    options: ["Patient history and indication", "Side-to-side comparison (when applicable)", "Dynamic maneuver results", "Operator's favorite equipment brand"],
+    correct: 3,
+    explanation: "AIUM mandates: indication, patient history, anatomy assessed, technique, findings (echogenicity, size, continuity, vascularity), dynamic results, and conclusion. Operator preference is not a mandated element."
+  },
+  {
+    question: "An ultrasound artifact appears as multiple repeating echoes deep to bone cortex. What artifact is this?",
+    options: ["Anisotropy", "Reverberation", "Posterior acoustic enhancement", "Mirror artifact"],
+    correct: 1,
+    explanation: "Reverberation (multiple reflections in confined spaces) produces repeating echoes. Posterior acoustic enhancement brightens structures deep to anechoic areas. Both are common in MSK; reverberation deep to bone is predictable and rarely misinterpreted."
+  },
+  {
+    question: "You are planning an ultrasound-guided injection to the subacromial bursa. What technique offers the best needle visualization and control?",
+    options: ["Out-of-plane technique (needle perpendicular to transducer)", "In-plane technique (needle parallel to transducer face)", "Blind technique (no ultrasound guidance)", "Ultrasound after-access confirmation only"],
+    correct: 1,
+    explanation: "In-plane technique allows visualization of the entire needle shaft and tip throughout the procedure. Out-of-plane is faster but provides only tip visualization. In-plane is preferred for best control and safety."
+  },
+  {
+    question: "Which certification pathway is best suited for a sonographer wanting to specialize in interventional MSK procedures?",
+    options: ["ARDMS RMSKS only", "ASAR 1-year MSK interventional certificate or BMUS advanced practitioner", "ACR RhMSUS only", "No specific pathway required"],
+    correct: 1,
+    explanation: "ASAR (Australian Sonographers Association) offers a 1-year dedicated MSK interventional certificate. BMUS offers advanced practitioner certification with interventional focus. ARDMS RMSKS includes interventional basics but is not intervention-focused. ACR RhMSUS is being evaluated for continuation."
+  },
+  {
+    question: "In the context of MSK ultrasound, what does the term 'OMERACT' primarily standardize?",
+    options: ["Probe cleaning protocols", "Power Doppler grading (0–3) for vascularity assessment", "Transducer frequency selection", "Patient positioning techniques"],
+    correct: 1,
+    explanation: "OMERACT (Outcome Measures in Rheumatology) standardized the grading of Power Doppler signal in tendons and joints: Grade 0 (none), Grade 1 (minimal, <25%), Grade 2 (moderate, 25–50%), Grade 3 (extensive, >50%)."
+  },
+  {
+    question: "What is the critical angle threshold beyond which anisotropy causes visible echogenicity loss in fibrous structures?",
+    options: ["2–3°", ">7° from perpendicular", "15–20°", "No angle dependency (anisotropy is constant)"],
+    correct: 1,
+    explanation: "An angle of >7° from perpendicular causes noticeable loss of echogenicity in tendons and ligaments due to anisotropy. This is a key landmark in clinical practice."
+  },
+  {
+    question: "A 45-year-old patient with rheumatoid arthritis has Power Doppler grading of 3 (OMERACT) in the common extensor tendon origin at the elbow. What does Grade 3 indicate?",
+    options: ["No disease activity", "Minimal inflammatory neovascularity (<25% of structure)", "Extensive neovascularity (>50% of structure); active inflammation", "Chronic fibrosis"],
+    correct: 2,
+    explanation: "Grade 3 Power Doppler = extensive signal in >50% of the structure. This indicates significant active inflammation and neovascularity, typical of active rheumatologic disease. Used to monitor disease activity and treatment response."
+  },
+  {
+    question: "You are imaging the patellar tendon using a 15 MHz linear probe. The image quality is excellent in the proximal tendon but degraded in the distal portion. What is the most likely explanation?",
+    options: ["Equipment malfunction", "Probe frequency is too high; penetration limited at depth", "Patient movement artifact", "Tendon pathology obscures distal detail"],
+    correct: 1,
+    explanation: "High frequencies provide excellent axial resolution but limited penetration. At depth (>3–4 cm), higher frequencies attenuate and are no longer optimal. This is expected; you would lower frequency (to 10 or 8 MHz) for the distal portion if detail is needed."
+  },
+  {
+    question: "What is the key clinical distinction when interpreting the findings of compound imaging versus conventional B-mode for tendon assessment?",
+    options: ["Compound imaging eliminates anisotropy artifact; conventional B-mode is prone to anisotropy mimic", "Conventional B-mode is superior for tendon pathology; compound imaging is for cardiac only", "There is no difference; both techniques are identical", "Compound imaging requires higher patient radiation exposure"],
+    correct: 0,
+    explanation: "Compound imaging synthesizes data from multiple angles, reducing angle-dependent artifacts like anisotropy. This improves sensitivity for true pathology (tears, strains) while reducing false positives from anisotropy. Conventional B-mode is more angle-dependent."
+  }
+];
+
+function renderQuiz() {
+  const container = document.getElementById('quiz-container');
+  container.innerHTML = '';
+  quizData.forEach((q, idx) => {
+    const html = `
+      <div class="knowledge-check" style="margin-bottom:32px;">
+        <div class="kc-label">Question ${idx+1}/15</div>
+        <div class="kc-question">${q.question}</div>
+        <div class="kc-options">
+          ${q.options.map((opt, oi) => `
+            <button class="kc-option" onclick="handleQuizOption(this, ${idx}, ${oi}, ${q.correct})" style="text-align:left;">
+              ${opt}
+            </button>
+          `).join('')}
+        </div>
+        <div class="kc-explanation" id="quiz-exp-${idx}" style="display:none;"></div>
+      </div>
+    `;
+    container.innerHTML += html;
+  });
+}
+
+function handleQuizOption(btn, qIdx, optIdx, correct) {
+  const options = btn.parentElement.querySelectorAll('.kc-option');
+  const exp = document.getElementById(`quiz-exp-${qIdx}`);
+  
+  if (optIdx === correct) {
+    btn.classList.add('correct');
+    exp.classList.add('show', 'correct-exp');
+    exp.innerHTML = `<strong>Correct!</strong> ${quizData[qIdx].explanation}`;
+  } else {
+    btn.classList.add('incorrect');
+    exp.classList.add('show', 'incorrect-exp');
+    exp.innerHTML = `<strong>Not quite.</strong> ${quizData[qIdx].explanation}`;
+  }
+  
+  options.forEach(o => {
+    if (o !== btn) o.classList.add('dimmed');
+    o.style.pointerEvents = 'none';
+  });
+}
+
+function checkKC(btn) {
+  const isCorrect = btn.hasAttribute('data-correct');
+  const container = btn.closest('.knowledge-check');
+  const options = container.querySelectorAll('.kc-option');
+  const correct = container.querySelector('[data-correct="true"]');
+  const exp = container.querySelector('.kc-explanation');
+  
+  options.forEach(o => {
+    o.classList.add('dimmed');
+    o.style.pointerEvents = 'none';
+  });
+  
+  if (isCorrect) {
+    btn.classList.add('correct');
+    exp.classList.add('show', 'correct-exp');
+  } else {
+    btn.classList.add('incorrect');
+    correct.classList.add('correct');
+    exp.classList.add('show', 'incorrect-exp');
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderQuiz();
+  document.querySelectorAll('.accordion-header').forEach(header => {
+    header.addEventListener('click', () => {
+      header.closest('.accordion-item').classList.toggle('open');
+    });
+  });
+  
+  document.querySelectorAll('.deep-dive-header').forEach(header => {
+    header.addEventListener('click', () => {
+      header.closest('.deep-dive').classList.toggle('open');
+    });
+  });
+  
+  document.querySelectorAll('.toc-link').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.querySelectorAll('.toc-link').forEach(l => l.classList.remove('active'));
+      link.classList.add('active');
+    });
+  });
+  
+  window.addEventListener('scroll', () => {
+    updateProgress();
+  });
+  
+  updateProgress();
+});
+
+function updateProgress() {
+  const sections = document.querySelectorAll('.section');
+  const scrollPos = window.scrollY + 150;
+  let completed = 0;
+  
+  sections.forEach(section => {
+    if (section.offsetTop + section.offsetHeight < scrollPos) {
+      completed++;
+    }
+  });
+  
+  const progress = (completed / sections.length) * 100;
+  document.querySelector('.toc-progress-fill').style.width = progress + '%';
+}
+
+function toggleMobileTOC() {
+  document.getElementById('mobile-toc-overlay').classList.toggle('open');
+}
+
+// Trainer functions
+let trainerOrder = [];
+function initTrainer() {
+  const items = document.querySelectorAll('.trainer-item');
+  items.forEach(item => {
+    item.addEventListener('dragstart', e => {
+      e.dataTransfer.effectAllowed = 'move';
+      e.target.classList.add('dragging');
+    });
+    item.addEventListener('dragend', e => {
+      e.target.classList.remove('dragging');
+    });
+  });
+  
+  document.getElementById('trainer-items').addEventListener('dragover', e => {
+    e.preventDefault();
+    e.dataTransfer.dropEffect = 'move';
+  });
+  
+  document.getElementById('trainer-items').addEventListener('drop', e => {
+    e.preventDefault();
+    const afterElement = getDragAfterElement(document.getElementById('trainer-items'), e.clientY);
+    const dragging = document.querySelector('.trainer-item.dragging');
+    if (afterElement == null) {
+      document.getElementById('trainer-items').appendChild(dragging);
+    } else {
+      document.getElementById('trainer-items').insertBefore(dragging, afterElement);
+    }
+  });
+}
+
+function getDragAfterElement(container, y) {
+  const draggableElements = [...container.querySelectorAll('.trainer-item:not(.dragging)')];
+  return draggableElements.reduce((closest, child) => {
+    const box = child.getBoundingClientRect();
+    const offset = y - box.top - box.height / 2;
+    if (offset < 0 && offset > closest.offset) {
+      return { offset: offset, element: child };
+    } else {
+      return closest;
+    }
+  }, { offset: Number.NEGATIVE_INFINITY }).element;
+}
+
+function submitTrainer() {
+  const correct = ['bone', 'tendon', 'nerve', 'muscle', 'cartilage', 'fluid'];
+  const items = [...document.querySelectorAll('.trainer-item')];
+  const current = items.map(i => i.dataset.tissue);
+  const feedback = document.getElementById('trainer-feedback');
+  
+  let score = 0;
+  items.forEach((item, idx) => {
+    if (current[idx] === correct[idx]) {
+      item.classList.add('correct-order');
+      score++;
+    }
+  });
+  
+  feedback.classList.add('show');
+  if (score === 6) {
+    feedback.classList.add('correct');
+    feedback.innerHTML = `<strong>Perfect!</strong> You have mastered the tissue echogenicity spectrum. ${score}/6 correct.`;
+  } else {
+    feedback.classList.add('incorrect');
+    feedback.innerHTML = `<strong>${score}/6 correct.</strong> Correct order: Bone Cortex (brightest) → Tendon → Nerve → Muscle → Cartilage → Fluid (anechoic/darkest). Try again!`;
+  }
+}
+
+function resetTrainer() {
+  document.querySelectorAll('.trainer-item').forEach(i => i.classList.remove('correct-order'));
+  document.getElementById('trainer-feedback').classList.remove('show', 'correct', 'incorrect');
+  document.getElementById('trainer-items').innerHTML = '';
+  document.getElementById('trainer-items').innerHTML = `
+    <div class="trainer-item" draggable="true" data-tissue="muscle">Muscle</div>
+    <div class="trainer-item" draggable="true" data-tissue="bone">Bone Cortex</div>
+    <div class="trainer-item" draggable="true" data-tissue="cartilage">Cartilage</div>
+    <div class="trainer-item" draggable="true" data-tissue="tendon">Tendon</div>
+    <div class="trainer-item" draggable="true" data-tissue="fluid">Fluid</div>
+    <div class="trainer-item" draggable="true" data-tissue="nerve">Nerve</div>
+  `;
+  initTrainer();
+}
+
+document.addEventListener('DOMContentLoaded', initTrainer);
+</script>
+
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('copy',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['c','u','s','p'].includes(e.key.toLowerCase()))e.preventDefault();});
+</script>
+
+
+<script>
+/* ============================================================
+   Sidebar scrollspy — highlights the active TOC link as the user
+   scrolls. Also keeps the active link visible inside the scrollable
+   sidebar and smooth-scrolls on click. Mirrors knee tab scrollspy.
+   ============================================================ */
+document.addEventListener('DOMContentLoaded', function(){
+  var tocLinks = Array.prototype.slice.call(
+    document.querySelectorAll('.sidebar .toc-list a[href^="#"]')
+  );
+  if(!tocLinks.length) return;
+
+  var linkById = {};
+  var sectionIds = [];
+  tocLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    if(document.getElementById(id)){
+      linkById[id] = a;
+      sectionIds.push(id);
+    }
+  });
+
+  var sidebar = document.querySelector('.sidebar');
+
+  function setActive(id){
+    tocLinks.forEach(function(a){ a.classList.remove('active'); });
+    var active = linkById[id];
+    if(!active) return;
+    active.classList.add('active');
+    if(sidebar){
+      var sb = sidebar.getBoundingClientRect();
+      var a = active.getBoundingClientRect();
+      if(a.top < sb.top + 20 || a.bottom > sb.bottom - 20){
+        active.scrollIntoView({block:'nearest', behavior:'smooth'});
+      }
+    }
+  }
+
+  var lastActive = sectionIds[0];
+  var io = new IntersectionObserver(function(entries){
+    var visible = entries
+      .filter(function(e){ return e.isIntersecting; })
+      .map(function(e){ return e.target.id; });
+    if(visible.length){
+      var best = null, bestTop = Infinity;
+      visible.forEach(function(id){
+        var r = document.getElementById(id).getBoundingClientRect();
+        if(r.top < bestTop){ bestTop = r.top; best = id; }
+      });
+      if(best && best !== lastActive){
+        lastActive = best;
+        setActive(best);
+      }
+    }
+  }, {
+    rootMargin: '-28% 0px -62% 0px',
+    threshold: 0
+  });
+
+  sectionIds.forEach(function(id){
+    io.observe(document.getElementById(id));
+  });
+
+  setActive(sectionIds[0]);
+
+  tocLinks.forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+      history.pushState(null, '', '#' + id);
+      setActive(id);
+    });
+  });
+});
+</script>
+</body>
+</html>

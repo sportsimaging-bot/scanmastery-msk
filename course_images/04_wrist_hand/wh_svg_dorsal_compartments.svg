@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 580" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="retGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7799bb"/>
+      <stop offset="100%" stop-color="#4a6680"/>
+    </linearGradient>
+    <radialGradient id="radBone" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f7ecd0"/>
+      <stop offset="100%" stop-color="#c4a868"/>
+    </radialGradient>
+    <radialGradient id="ulnBone" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f0e4c0"/>
+      <stop offset="100%" stop-color="#bca060"/>
+    </radialGradient>
+    <filter id="ss">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="780" height="580" fill="#1a1a2e" rx="10"/>
+
+  <text x="390" y="30" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700" letter-spacing="0.5">DORSAL EXTENSOR COMPARTMENTS (1–6)</text>
+  <text x="390" y="48" text-anchor="middle" fill="#8899aa" font-size="10">Axial cross-section at distal radius / ulna · Dorsal at top</text>
+
+  <!-- ═══ RADIUS ═══ -->
+  <path d="M80,310 Q80,210 200,195 Q350,180 420,210 Q460,230 460,310 Q460,395 420,415 Q350,440 200,430 Q80,415 80,310Z"
+        fill="url(#radBone)" stroke="#b8a060" stroke-width="2" opacity="0.55" filter="url(#ss)"/>
+  <text x="270" y="318" text-anchor="middle" fill="#7a6830" font-size="16" font-weight="700">RADIUS</text>
+
+  <!-- ═══ ULNA ═══ -->
+  <path d="M505,275 Q505,215 560,200 Q615,190 650,210 Q685,235 685,290 Q685,360 650,385 Q615,405 560,398 Q505,385 505,340Z"
+        fill="url(#ulnBone)" stroke="#b8a060" stroke-width="2" opacity="0.55" filter="url(#ss)"/>
+  <text x="595" y="310" text-anchor="middle" fill="#7a6830" font-size="14" font-weight="700">ULNA</text>
+
+  <!-- ═══ LISTER'S TUBERCLE ═══ -->
+  <ellipse cx="385" cy="188" rx="18" ry="14" fill="#ddc880" stroke="#b8a060" stroke-width="2" filter="url(#ss)"/>
+
+  <!-- ═══ EXTENSOR RETINACULUM ═══ -->
+  <path d="M55,175 Q390,125 720,175" stroke="url(#retGrad)" stroke-width="10" fill="none" opacity="0.55" stroke-linecap="round"/>
+  <path d="M55,175 Q390,135 720,175Z" fill="url(#retGrad)" opacity="0.06"/>
+
+  <!-- ═══ SEPTA ═══ -->
+  <line x1="170" y1="155" x2="170" y2="210" stroke="#5577aa" stroke-width="2.5" opacity="0.5"/>
+  <line x1="278" y1="145" x2="278" y2="198" stroke="#5577aa" stroke-width="2.5" opacity="0.5"/>
+  <line x1="385" y1="140" x2="385" y2="188" stroke="#5577aa" stroke-width="2.5" opacity="0.5"/>
+  <line x1="475" y1="148" x2="495" y2="205" stroke="#5577aa" stroke-width="2.5" opacity="0.5"/>
+  <line x1="560" y1="155" x2="560" y2="200" stroke="#5577aa" stroke-width="2.5" opacity="0.5"/>
+  <line x1="645" y1="162" x2="645" y2="210" stroke="#5577aa" stroke-width="2.5" opacity="0.5"/>
+
+  <!-- ═══ COMPARTMENT 1 — de Quervain's ═══ -->
+  <circle cx="110" cy="176" r="14" fill="#e05555" stroke="#b83030" stroke-width="1.8" filter="url(#ss)"/>
+  <text x="110" y="181" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">APL</text>
+  <circle cx="145" cy="170" r="12" fill="#e07070" stroke="#c04040" stroke-width="1.5" filter="url(#ss)"/>
+  <text x="145" y="175" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">EPB</text>
+  <!-- Badge -->
+  <circle cx="128" cy="120" r="18" fill="#e05555" opacity="0.9" filter="url(#ss)"/>
+  <text x="128" y="126" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">1</text>
+  <line x1="128" y1="138" x2="128" y2="160" stroke="#e05555" stroke-width="1.2"/>
+
+  <!-- ═══ COMPARTMENT 2 ═══ -->
+  <circle cx="210" cy="162" r="13" fill="#e8a44a" stroke="#c47e20" stroke-width="1.5" filter="url(#ss)"/>
+  <text x="210" y="167" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">ECRL</text>
+  <circle cx="245" cy="158" r="13" fill="#e8a44a" stroke="#c47e20" stroke-width="1.5" filter="url(#ss)"/>
+  <text x="245" y="163" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">ECRB</text>
+  <!-- Badge -->
+  <circle cx="228" cy="112" r="18" fill="#e8a44a" opacity="0.9" filter="url(#ss)"/>
+  <text x="228" y="118" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">2</text>
+  <line x1="228" y1="130" x2="228" y2="148" stroke="#e8a44a" stroke-width="1.2"/>
+
+  <!-- ═══ COMPARTMENT 3 ═══ -->
+  <circle cx="330" cy="152" r="13" fill="#3fb950" stroke="#2a8a3a" stroke-width="1.8" filter="url(#ss)"/>
+  <text x="330" y="157" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">EPL</text>
+  <!-- Badge -->
+  <circle cx="330" cy="105" r="18" fill="#3fb950" opacity="0.9" filter="url(#ss)"/>
+  <text x="330" y="111" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">3</text>
+  <line x1="330" y1="123" x2="330" y2="139" stroke="#3fb950" stroke-width="1.2"/>
+
+  <!-- ═══ COMPARTMENT 4 ═══ -->
+  <circle cx="415" cy="155" r="11" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ss)"/>
+  <circle cx="438" cy="153" r="11" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ss)"/>
+  <circle cx="458" cy="155" r="11" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ss)"/>
+  <circle cx="478" cy="158" r="11" fill="#4a90d9" stroke="#2c5f9e" stroke-width="1.3" filter="url(#ss)"/>
+  <text x="415" y="159" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">ED</text>
+  <text x="438" y="157" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">ED</text>
+  <text x="458" y="159" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">ED</text>
+  <text x="478" y="162" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">ED</text>
+  <!-- EI (distinct shade) -->
+  <circle cx="498" cy="162" r="11" fill="#5bb8e8" stroke="#3090b0" stroke-width="1.5" filter="url(#ss)"/>
+  <text x="498" y="166" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">EI</text>
+  <!-- Badge -->
+  <circle cx="455" cy="108" r="18" fill="#4a90d9" opacity="0.9" filter="url(#ss)"/>
+  <text x="455" y="114" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">4</text>
+  <line x1="455" y1="126" x2="455" y2="143" stroke="#4a90d9" stroke-width="1.2"/>
+
+  <!-- ═══ COMPARTMENT 5 ═══ -->
+  <circle cx="535" cy="170" r="13" fill="#c084d9" stroke="#8a4aad" stroke-width="1.8" filter="url(#ss)"/>
+  <text x="535" y="175" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">EDM</text>
+  <!-- Badge -->
+  <circle cx="535" cy="120" r="18" fill="#c084d9" opacity="0.9" filter="url(#ss)"/>
+  <text x="535" y="126" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">5</text>
+  <line x1="535" y1="138" x2="535" y2="157" stroke="#c084d9" stroke-width="1.2"/>
+
+  <!-- ═══ COMPARTMENT 6 ═══ -->
+  <circle cx="615" cy="182" r="14" fill="#d47090" stroke="#b04060" stroke-width="1.8" filter="url(#ss)"/>
+  <text x="615" y="187" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">ECU</text>
+  <!-- Badge -->
+  <circle cx="615" cy="128" r="18" fill="#d47090" opacity="0.9" filter="url(#ss)"/>
+  <text x="615" y="134" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">6</text>
+  <line x1="615" y1="146" x2="615" y2="168" stroke="#d47090" stroke-width="1.2"/>
+
+  <!-- Orientation -->
+  <text x="30" y="310" fill="#556677" font-size="11" font-weight="600">RADIAL</text>
+  <text x="710" y="310" fill="#556677" font-size="11" font-weight="600">ULNAR</text>
+
+  <!-- ═══ RETINACULUM LABEL ═══ -->
+  <line x1="685" y1="168" x2="730" y2="80" stroke="#789" stroke-width="0.8"/>
+  <text x="680" y="72" fill="#7799bb" font-size="11" font-weight="600">Extensor</text>
+  <text x="680" y="86" fill="#7799bb" font-size="11" font-weight="600">Retinaculum</text>
+
+  <!-- Lister's label -->
+  <line x1="385" y1="178" x2="385" y2="82" stroke="#789" stroke-width="0.8"/>
+  <text x="385" y="76" text-anchor="middle" fill="#ddc880" font-size="10" font-weight="600">Lister's Tubercle</text>
+
+  <!-- de Quervain's highlight -->
+  <rect x="88" y="120" width="82" height="76" rx="8" fill="none" stroke="#e05555" stroke-width="2" stroke-dasharray="6,3" opacity="0.6"/>
+
+  <!-- ═══ COMPARTMENT TABLE ═══ -->
+  <rect x="30" y="450" width="720" height="118" rx="8" fill="#111825" stroke="#2a3a4a" stroke-width="1"/>
+  <text x="390" y="472" text-anchor="middle" fill="#e0e0e0" font-size="12" font-weight="700">CONTENTS &amp; CLINICAL SIGNIFICANCE</text>
+
+  <!-- Row 1 -->
+  <circle cx="60" cy="498" r="10" fill="#e05555" opacity="0.9"/>
+  <text x="60" y="503" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">1</text>
+  <text x="78" y="494" fill="#e0e0e0" font-size="10" font-weight="600">APL + EPB</text>
+  <text x="78" y="508" fill="#8899aa" font-size="9">de Quervain's tenosynovitis</text>
+
+  <circle cx="298" cy="498" r="10" fill="#e8a44a" opacity="0.9"/>
+  <text x="298" y="503" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">2</text>
+  <text x="316" y="494" fill="#e0e0e0" font-size="10" font-weight="600">ECRL + ECRB</text>
+  <text x="316" y="508" fill="#8899aa" font-size="9">Intersection syndrome</text>
+
+  <circle cx="542" cy="498" r="10" fill="#3fb950" opacity="0.9"/>
+  <text x="542" y="503" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">3</text>
+  <text x="560" y="494" fill="#e0e0e0" font-size="10" font-weight="600">EPL</text>
+  <text x="560" y="508" fill="#8899aa" font-size="9">Around Lister's tubercle</text>
+
+  <!-- Row 2 -->
+  <circle cx="60" cy="543" r="10" fill="#4a90d9" opacity="0.9"/>
+  <text x="60" y="548" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">4</text>
+  <text x="78" y="539" fill="#e0e0e0" font-size="10" font-weight="600">ED (×4) + EI</text>
+  <text x="78" y="553" fill="#8899aa" font-size="9">Largest compartment</text>
+
+  <circle cx="298" cy="543" r="10" fill="#c084d9" opacity="0.9"/>
+  <text x="298" y="548" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">5</text>
+  <text x="316" y="539" fill="#e0e0e0" font-size="10" font-weight="600">EDM</text>
+  <text x="316" y="553" fill="#8899aa" font-size="9">Extensor digiti minimi</text>
+
+  <circle cx="542" cy="543" r="10" fill="#d47090" opacity="0.9"/>
+  <text x="542" y="548" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">6</text>
+  <text x="560" y="539" fill="#e0e0e0" font-size="10" font-weight="600">ECU</text>
+  <text x="560" y="553" fill="#8899aa" font-size="9">ECU subsheath instability</text>
+
+  <!-- Attribution -->
+  <text x="390" y="576" text-anchor="middle" fill="#445566" font-size="7">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

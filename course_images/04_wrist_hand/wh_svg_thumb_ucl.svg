@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <!-- Radial gradient for bones -->
+    <radialGradient id="boneGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f7ecd0"/>
+      <stop offset="100%" stop-color="#c4a868"/>
+    </radialGradient>
+
+    <!-- Drop shadow for bones -->
+    <filter id="boneShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-opacity="0.4" flood-color="#000"/>
+    </filter>
+
+    <!-- Arrow markers -->
+    <marker id="arrowR2" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <path d="M0,0 L6,2.5 L0,5" fill="none" stroke="#e05555" stroke-width="1"/>
+    </marker>
+  </defs>
+
+  <!-- Main background -->
+  <rect width="780" height="420" fill="#1a1a2e" rx="10"/>
+
+  <!-- Title -->
+  <text x="390" y="28" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700">THUMB UCL — GAMEKEEPER'S / SKIER'S THUMB</text>
+  <text x="390" y="45" text-anchor="middle" fill="#8899aa" font-size="9">1st MCP joint · Ulnar aspect · Coronal view</text>
+
+  <!-- ═══ PANEL A: NORMAL ═══ -->
+  <rect x="15" y="60" width="235" height="290" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+  <text x="132" y="82" text-anchor="middle" fill="#3fb950" font-size="13" font-weight="700">A. NORMAL</text>
+
+  <!-- Proximal Phalanx -->
+  <rect x="52" y="105" width="65" height="125" rx="8" fill="url(#boneGrad)" stroke="#8b7a4a" stroke-width="1.5" filter="url(#boneShadow)"/>
+  <text x="84" y="172" text-anchor="middle" fill="#3d3020" font-size="11" font-weight="600">PP</text>
+
+  <!-- Metacarpal (slight valgus angle) -->
+  <g transform="translate(105, 185) rotate(8)">
+    <rect x="0" y="0" width="75" height="125" rx="10" fill="url(#boneGrad)" stroke="#8b7a4a" stroke-width="1.5" filter="url(#boneShadow)"/>
+    <text x="37" y="70" text-anchor="middle" fill="#3d3020" font-size="11" font-weight="600">MC 1</text>
+  </g>
+
+  <!-- Joint space -->
+  <rect x="62" y="228" width="100" height="16" rx="3" fill="#2a2a40" stroke="#555" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.8"/>
+
+  <!-- UCL (proper, intact) -->
+  <path d="M70,225 Q88,242 125,255"
+        stroke="#4a90d9" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="48" y="265" fill="#4a90d9" font-size="8" font-weight="700">UCL</text>
+  <text x="43" y="275" fill="#8899aa" font-size="7">(proper)</text>
+
+  <!-- Accessory UCL -->
+  <path d="M72,218 Q95,228 128,235"
+        stroke="#e8a44a" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="6,4" opacity="0.85"/>
+  <text x="35" y="205" fill="#e8a44a" font-size="7" font-weight="600">Acc UCL</text>
+
+  <!-- Adductor aponeurosis -->
+  <path d="M60,180 Q68,210 75,245 Q82,280 88,310"
+        stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <text x="25" y="290" fill="#7ec88b" font-size="8" font-weight="600">Adductor</text>
+  <text x="25" y="302" fill="#7ec88b" font-size="8" font-weight="600">Aponeurosis</text>
+
+  <!-- ═══ PANEL B: PARTIAL TEAR ═══ -->
+  <rect x="270" y="60" width="235" height="290" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+  <text x="387" y="82" text-anchor="middle" fill="#e8a44a" font-size="13" font-weight="700">B. PARTIAL TEAR</text>
+
+  <!-- Proximal Phalanx -->
+  <rect x="307" y="105" width="65" height="125" rx="8" fill="url(#boneGrad)" stroke="#8b7a4a" stroke-width="1.5" filter="url(#boneShadow)"/>
+  <text x="339" y="172" text-anchor="middle" fill="#3d3020" font-size="11" font-weight="600">PP</text>
+
+  <!-- Metacarpal (slight valgus angle) -->
+  <g transform="translate(360, 185) rotate(8)">
+    <rect x="0" y="0" width="75" height="125" rx="10" fill="url(#boneGrad)" stroke="#8b7a4a" stroke-width="1.5" filter="url(#boneShadow)"/>
+    <text x="37" y="70" text-anchor="middle" fill="#3d3020" font-size="11" font-weight="600">MC 1</text>
+  </g>
+
+  <!-- Joint space (slightly wider) -->
+  <rect x="317" y="228" width="110" height="18" rx="3" fill="#2a2a40" stroke="#555" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.8"/>
+
+  <!-- UCL (thickened, irregular) -->
+  <path d="M315,220 Q330,245 365,260"
+        stroke="#e8a44a" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <!-- Hypoechoic zone marker -->
+  <ellipse cx="340" cy="232" rx="12" ry="8" fill="#663322" stroke="#e8a44a" stroke-width="1.5" stroke-dasharray="3,2" opacity="0.6"/>
+  <text x="305" y="270" fill="#e8a44a" font-size="8" font-weight="700">Thickened</text>
+  <text x="310" y="282" fill="#e8a44a" font-size="8" font-weight="700">UCL</text>
+
+  <!-- Adductor aponeurosis (normal position) -->
+  <path d="M305,180 Q315,215 325,250 Q332,285 340,310"
+        stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- ═══ PANEL C: STENER LESION ═══ -->
+  <rect x="525" y="60" width="235" height="290" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+  <text x="642" y="82" text-anchor="middle" fill="#e05555" font-size="13" font-weight="700">C. STENER LESION</text>
+
+  <!-- Proximal Phalanx -->
+  <rect x="562" y="105" width="65" height="125" rx="8" fill="url(#boneGrad)" stroke="#8b7a4a" stroke-width="1.5" filter="url(#boneShadow)"/>
+  <text x="594" y="172" text-anchor="middle" fill="#3d3020" font-size="11" font-weight="600">PP</text>
+
+  <!-- Metacarpal (slight valgus angle) -->
+  <g transform="translate(615, 185) rotate(8)">
+    <rect x="0" y="0" width="75" height="125" rx="10" fill="url(#boneGrad)" stroke="#8b7a4a" stroke-width="1.5" filter="url(#boneShadow)"/>
+    <text x="37" y="70" text-anchor="middle" fill="#3d3020" font-size="11" font-weight="600">MC 1</text>
+  </g>
+
+  <!-- Joint space (wide gap) -->
+  <rect x="572" y="228" width="120" height="20" rx="3" fill="#2a2a40" stroke="#555" stroke-width="0.5" stroke-dasharray="2,2" opacity="0.8"/>
+
+  <!-- Retracted UCL stump (yo-yo sign) — bigger and more prominent -->
+  <ellipse cx="568" cy="155" rx="16" ry="14" fill="#e05555" stroke="#a83030" stroke-width="2" opacity="0.9" filter="url(#boneShadow)"/>
+  <text x="568" y="160" text-anchor="middle" fill="#fff" font-size="7" font-weight="700">UCL</text>
+
+  <!-- Arrow showing retraction -->
+  <path d="M575,210 Q572,185 568,165" stroke="#e05555" stroke-width="2" fill="none" marker-end="url(#arrowR2)"/>
+
+  <!-- Adductor aponeurosis (INTERPOSED) -->
+  <path d="M560,175 Q568,205 575,240 Q582,275 590,310"
+        stroke="#7ec88b" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Interposition label -->
+  <text x="535" y="220" fill="#e05555" font-size="8" font-weight="700">Aponeurosis</text>
+  <text x="535" y="232" fill="#e05555" font-size="8" font-weight="700">INTERPOSED</text>
+  <path d="M590,215 Q580,215 568,210" stroke="#e05555" stroke-width="1.5" fill="none" stroke-dasharray="3,2"/>
+
+  <!-- Gap where UCL should be -->
+  <path d="M580,228 Q595,245 620,260" stroke="#e05555" stroke-width="2.5" fill="none" stroke-dasharray="5,4" opacity="0.6"/>
+
+  <!-- Stener legend box — bigger and clearer -->
+  <rect x="560" y="120" width="155" height="38" rx="5" fill="#3a1515" stroke="#e05555" stroke-width="1.5"/>
+  <text x="637" y="137" text-anchor="middle" fill="#e05555" font-size="10" font-weight="700">STENER LESION</text>
+  <text x="637" y="152" text-anchor="middle" fill="#ff9999" font-size="8">= surgical indication</text>
+
+  <!-- ═══ CLINICAL NOTE BAR ═══ -->
+  <rect x="15" y="365" width="750" height="42" rx="6" fill="#1a2838" stroke="#2a4a5a" stroke-width="1.2"/>
+  <text x="35" y="385" fill="#5bb8e8" font-size="10" font-weight="700">Key US Finding:</text>
+  <text x="135" y="385" fill="#aabbcc" font-size="9">A round/oval mass proximal to MCP joint on ulnar side = displaced UCL stump (yo-yo sign). Adductor aponeurosis</text>
+  <text x="135" y="400" fill="#aabbcc" font-size="9">lies between stump and insertion → prevents healing → requires surgical repair.</text>
+
+  <!-- Attribution -->
+  <text x="390" y="415" text-anchor="middle" fill="#445566" font-size="7">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

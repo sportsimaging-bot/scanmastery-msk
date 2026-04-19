@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <!-- Gradient for nodule texture -->
+    <radialGradient id="noduleGradient" cx="35%" cy="35%">
+      <stop offset="0%" style="stop-color:#f5a844;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#e8a44a;stop-opacity:0.2" />
+    </radialGradient>
+
+    <!-- Gradient for cord hypoechoic look -->
+    <linearGradient id="cordGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e85555;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#d04545;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#c03535;stop-opacity:0.6" />
+    </linearGradient>
+
+    <!-- Progression arrows -->
+    <marker id="arrowGray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8" fill="none" stroke="#666" stroke-width="2"/>
+    </marker>
+  </defs>
+
+  <!-- Main background -->
+  <rect width="800" height="440" fill="#1a1a2e" rx="10"/>
+
+  <!-- Title -->
+  <text x="400" y="28" text-anchor="middle" fill="#e0e0e0" font-size="16" font-weight="700">DUPUYTREN'S DISEASE — PALMAR FIBROMATOSIS</text>
+  <text x="400" y="46" text-anchor="middle" fill="#8899aa" font-size="10">Palmar fascia anatomy · Disease progression · Ultrasound appearance</text>
+
+  <!-- ═══════════════════ PANEL A: NORMAL ANATOMY ═══════════════════ -->
+  <rect x="12" y="55" width="250" height="310" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+  <text x="137" y="76" text-anchor="middle" fill="#7ec88b" font-size="13" font-weight="700">A. NORMAL ANATOMY</text>
+
+  <!-- Wider palm outline with finger stubs -->
+  <path d="M50,360 L50,170 Q50,130 65,110 L70,100 M70,100 L70,85 M137,95 L137,80 M200,100 L200,85 Q215,130 215,170 L215,360"
+        fill="none" stroke="#445" stroke-width="1.5" opacity="0.6"/>
+  <!-- Palm body -->
+  <ellipse cx="137" cy="250" rx="85" ry="110" fill="#2a2a35" stroke="#445" stroke-width="1" opacity="0.4"/>
+
+  <!-- Pretendinous bands (normal, thin, parallel with slight curve) - 5 bands -->
+  <path d="M75,360 Q75,200 75,120" stroke="#7ec88b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M100,360 Q100,200 98,120" stroke="#7ec88b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M137,360 Q137,200 137,110" stroke="#7ec88b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M174,360 Q174,200 176,120" stroke="#7ec88b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M200,360 Q200,200 200,130" stroke="#7ec88b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Natatory ligament (transverse palmar fibers) - horizontal connections -->
+  <path d="M70,280 Q137,270 205,280" stroke="#7ec88b" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M70,240 Q137,225 205,240" stroke="#7ec88b" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M70,200 Q137,185 205,200" stroke="#7ec88b" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+
+  <!-- Labels -->
+  <text x="220" y="180" fill="#7ec88b" font-size="9" font-weight="600">Pretendinous</text>
+  <text x="220" y="192" fill="#7ec88b" font-size="9" font-weight="600">bands (normal)</text>
+  <text x="220" y="240" fill="#7ec88b" font-size="8" font-weight="500">Natatory</text>
+  <text x="220" y="250" fill="#7ec88b" font-size="8" font-weight="500">ligament</text>
+
+  <!-- Flexor tendons at bottom (circles to show spatial relationship) -->
+  <circle cx="100" cy="340" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <circle cx="137" cy="345" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <circle cx="175" cy="340" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <text x="137" y="365" text-anchor="middle" fill="#c06030" font-size="8" font-weight="600">Flexor tendons (deep)</text>
+
+  <!-- ═══════════════════ PANEL B: EARLY — NODULE ═══════════════════ -->
+  <rect x="275" y="55" width="250" height="310" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+  <text x="400" y="76" text-anchor="middle" fill="#e8a44a" font-size="13" font-weight="700">B. EARLY — NODULE</text>
+
+  <!-- Wider palm outline with finger stubs -->
+  <path d="M298,360 L298,170 Q298,130 313,110 L318,100 M318,100 L318,85 M385,95 L385,80 M448,100 L448,85 Q463,130 463,170 L463,360"
+        fill="none" stroke="#445" stroke-width="1.5" opacity="0.6"/>
+  <!-- Palm body -->
+  <ellipse cx="385" cy="250" rx="85" ry="110" fill="#2a2a35" stroke="#445" stroke-width="1" opacity="0.4"/>
+
+  <!-- Pretendinous bands (some still normal, some thickened) -->
+  <path d="M323,360 Q323,200 323,130" stroke="#7ec88b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M348,360 Q348,200 346,125" stroke="#e8a44a" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M385,360 Q385,200 385,115" stroke="#e8a44a" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M422,360 Q422,200 424,130" stroke="#7ec88b" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Natatory ligament -->
+  <path d="M318,280 Q385,270 452,280" stroke="#7ec88b" stroke-width="2.5" fill="none" opacity="0.4" stroke-linecap="round"/>
+  <path d="M318,240 Q385,225 452,240" stroke="#7ec88b" stroke-width="2.5" fill="none" opacity="0.4" stroke-linecap="round"/>
+
+  <!-- PROMINENT NODULE with gradient showing hypoechoic texture -->
+  <ellipse cx="367" cy="200" rx="25" ry="18" fill="url(#noduleGradient)" stroke="#e8a44a" stroke-width="2.5" opacity="0.9"/>
+  <ellipse cx="365" cy="197" rx="20" ry="14" fill="none" stroke="#f5a844" stroke-width="1" opacity="0.4"/>
+  <text x="367" y="206" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">Nodule</text>
+
+  <!-- Arrow pointing to nodule -->
+  <line x1="400" y1="200" x2="465" y2="200" stroke="#999" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="470" y="196" fill="#e8a44a" font-size="8" font-weight="600">Hypoechoic</text>
+  <text x="470" y="207" fill="#e8a44a" font-size="8" font-weight="600">nodule</text>
+  <text x="470" y="217" fill="#8899aa" font-size="7">(ring/little finger)</text>
+
+  <!-- Clinical notes -->
+  <text x="288" y="350" fill="#aabbcc" font-size="8">• Firm palpable lump</text>
+  <text x="288" y="362" fill="#aabbcc" font-size="8">• No contracture yet</text>
+
+  <!-- Flexor tendons at bottom -->
+  <circle cx="348" cy="340" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <circle cx="385" cy="345" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <circle cx="423" cy="340" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <text x="385" y="365" text-anchor="middle" fill="#c06030" font-size="8" font-weight="600">Flexor tendons (deep)</text>
+
+  <!-- ═══════════════════ PANEL C: LATE — CORD + CONTRACTURE ═══════════════════ -->
+  <rect x="538" y="55" width="250" height="310" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1.5"/>
+  <text x="663" y="76" text-anchor="middle" fill="#e05555" font-size="13" font-weight="700">C. LATE — CORD</text>
+
+  <!-- Palm outline (more realistic) -->
+  <path d="M561,360 L561,170 Q561,130 576,110 L581,100 M581,100 L581,85 M663,95 L663,80 M745,100 L745,85 Q760,130 760,170 L760,290 Q755,330 735,350"
+        fill="none" stroke="#445" stroke-width="1.5" opacity="0.6"/>
+  <!-- Palm body -->
+  <ellipse cx="663" cy="250" rx="85" ry="110" fill="#2a2a35" stroke="#445" stroke-width="1" opacity="0.4"/>
+
+  <!-- Contracted ring finger - realistic curved shape -->
+  <path d="M630,95 Q615,65 608,40 Q605,25 610,20 Q618,18 625,30 Q635,55 640,85 Q642,110 638,140"
+        stroke="#445" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <path d="M630,95 Q615,65 608,40 Q605,25 610,20 Q618,18 625,30 Q635,55 640,85 Q642,110 638,140"
+        stroke="#e05555" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Thickened cord - clearly thickened bands with parallel structure -->
+  <!-- Left cord (more affected) -->
+  <path d="M596,360 L596,200 Q595,155 592,100" stroke="url(#cordGradient)" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <path d="M604,360 L604,205 Q603,160 600,105" stroke="#e05555" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Right cord (less affected) -->
+  <path d="M640,360 L640,205 Q640,165 638,115" stroke="#e05555" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M648,360 L648,210 Q648,170 646,120" stroke="#d04545" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Multiple nodules inline showing progression -->
+  <ellipse cx="598" cy="280" rx="19" ry="13" fill="#e05555" stroke="#e05555" stroke-width="2" opacity="0.6"/>
+  <ellipse cx="598" cy="220" rx="21" ry="14" fill="#e85555" stroke="#e05555" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="600" cy="150" rx="18" ry="12" fill="#e05555" stroke="#e05555" stroke-width="2" opacity="0.6"/>
+
+  <!-- Contracture indicator -->
+  <path d="M610,85 Q590,60 575,40" stroke="#e05555" stroke-width="2.5" fill="none" marker-end="url(#arrowGray)" stroke-linecap="round"/>
+  <text x="545" y="70" fill="#e05555" font-size="8" font-weight="700">MCP flexion</text>
+  <text x="545" y="82" fill="#e05555" font-size="8" font-weight="700">contracture</text>
+
+  <!-- Cord labels -->
+  <text x="670" y="210" fill="#e05555" font-size="8" font-weight="600">Thickened cord</text>
+  <text x="670" y="222" fill="#8899aa" font-size="7">(3-5 nodules)</text>
+
+  <!-- Clinical notes -->
+  <text x="551" y="350" fill="#aabbcc" font-size="8">• Hypoechoic cord superficial to</text>
+  <text x="551" y="362" fill="#aabbcc" font-size="8">  flexor tendons</text>
+
+  <!-- Flexor tendons at bottom -->
+  <circle cx="610" cy="340" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <circle cx="663" cy="345" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <circle cx="710" cy="340" r="5.5" fill="#c06030" stroke="#904020" stroke-width="1"/>
+  <text x="663" y="365" text-anchor="middle" fill="#c06030" font-size="8" font-weight="600">Flexor tendons (deep)</text>
+
+  <!-- ═══════════════════ PROGRESSION ARROWS BETWEEN PANELS ═══════════════════ -->
+  <path d="M265,200 L273,200" stroke="#666" stroke-width="2.5" fill="none" marker-end="url(#arrowGray)"/>
+  <path d="M528,200 L536,200" stroke="#666" stroke-width="2.5" fill="none" marker-end="url(#arrowGray)"/>
+  <text x="269" y="195" text-anchor="middle" fill="#888" font-size="7" font-weight="600">Thickens</text>
+  <text x="532" y="195" text-anchor="middle" fill="#888" font-size="7" font-weight="600">Cords form</text>
+
+  <!-- ═══════════════════ CLINICAL NOTE BAR (ROOMIER) ═══════════════════ -->
+  <rect x="12" y="376" width="776" height="44" rx="5" fill="#1a2838" stroke="#2a4a5a" stroke-width="1"/>
+  <text x="28" y="396" fill="#5bb8e8" font-size="10" font-weight="700">US Role:</text>
+  <text x="95" y="396" fill="#aabbcc" font-size="9">Differentiate superficial Dupuytren's cord (palmar fascia, hypoechoic) from deeper flexor tendon pathology. Measure cord thickness and nodule extent.</text>
+  <text x="95" y="410" fill="#aabbcc" font-size="9">Guide percutaneous needle aponeurotomy or collagenase injection planning. MCP contracture reduces treatment success rates.</text>
+
+  <!-- Attribution -->
+  <text x="400" y="432" text-anchor="middle" fill="#445566" font-size="7" font-weight="500">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>

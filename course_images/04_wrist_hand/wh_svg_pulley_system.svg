@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dfc888"/>
+      <stop offset="50%" stop-color="#f5e6c0"/>
+      <stop offset="100%" stop-color="#dfc888"/>
+    </linearGradient>
+    <filter id="ds5">
+      <feDropShadow dx="1" dy="1.5" stdDeviation="2" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="860" height="400" fill="#1a1a2e" rx="10"/>
+
+  <text x="430" y="28" text-anchor="middle" fill="#e0e0e0" font-size="15" font-weight="700" letter-spacing="0.5">FLEXOR TENDON PULLEY SYSTEM</text>
+  <text x="430" y="44" text-anchor="middle" fill="#8899aa" font-size="10">Lateral view · Palmar (volar) surface at bottom · Finger extended</text>
+
+  <!-- ═══ BONES — realistic shapes ═══ -->
+  <!-- Distal Phalanx (tapered tip) -->
+  <path d="M22,148 Q22,128 45,118 L85,118 Q115,118 118,135 L118,195 Q118,212 95,218 L52,218 Q22,212 22,195Z"
+        fill="url(#bg5)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="70" y="175" text-anchor="middle" fill="#7a6830" font-size="11" font-weight="700">DP</text>
+
+  <!-- Middle Phalanx -->
+  <rect x="158" y="130" width="200" height="90" rx="14" fill="url(#bg5)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="258" y="182" text-anchor="middle" fill="#7a6830" font-size="12" font-weight="700">MP</text>
+
+  <!-- Proximal Phalanx -->
+  <rect x="408" y="126" width="225" height="96" rx="16" fill="url(#bg5)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="520" y="182" text-anchor="middle" fill="#7a6830" font-size="12" font-weight="700">PP</text>
+
+  <!-- Metacarpal (wider at head) -->
+  <path d="M680,120 L820,124 Q842,130 842,155 L842,200 Q842,228 820,232 L680,236 Q660,232 660,205 L660,152 Q660,124 680,120Z"
+        fill="url(#bg5)" stroke="#b8a060" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="755" y="184" text-anchor="middle" fill="#7a6830" font-size="13" font-weight="700">MC</text>
+
+  <!-- Joint spaces -->
+  <rect x="116" y="132" width="44" height="86" rx="6" fill="#222238" stroke="#444" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="138" y="180" text-anchor="middle" fill="#556" font-size="8">DIP</text>
+  <rect x="356" y="128" width="54" height="92" rx="6" fill="#222238" stroke="#444" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="383" y="180" text-anchor="middle" fill="#556" font-size="8">PIP</text>
+  <rect x="631" y="124" width="32" height="98" rx="6" fill="#222238" stroke="#444" stroke-width="0.8" stroke-dasharray="3,2"/>
+  <text x="647" y="180" text-anchor="middle" fill="#556" font-size="8">MCP</text>
+
+  <!-- ═══ FLEXOR TENDONS ═══ -->
+  <!-- FDP (deeper, continuous to DP) -->
+  <path d="M830,252 L650,255 Q520,258 383,258 Q258,260 138,260 L70,222"
+        stroke="#b85525" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- FDS (superficial, splits at chiasma and inserts MP) -->
+  <path d="M830,262 L650,265 Q520,268 383,266"
+        stroke="#d07848" stroke-width="5.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <!-- FDS insertion at MP sides -->
+  <path d="M383,266 Q370,258 363,240" stroke="#d07848" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M383,266 Q370,274 363,290" stroke="#d07848" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.5" stroke-dasharray="6,3"/>
+
+  <!-- ═══ ANNULAR PULLEYS ═══ -->
+  <!-- A5 (smallest, at DIP) -->
+  <rect x="48" y="218" width="26" height="36" rx="5" fill="#4a90d9" opacity="0.85" stroke="#2c5f9e" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="61" y="241" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">A5</text>
+
+  <!-- A4 (over mid MP) -->
+  <rect x="215" y="218" width="36" height="38" rx="5" fill="#4a90d9" opacity="0.85" stroke="#2c5f9e" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="233" y="242" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">A4</text>
+
+  <!-- A3 (at PIP joint) -->
+  <rect x="365" y="218" width="28" height="36" rx="5" fill="#4a90d9" opacity="0.85" stroke="#2c5f9e" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="379" y="241" text-anchor="middle" fill="#fff" font-size="11" font-weight="700">A3</text>
+
+  <!-- A2 (strongest, over PP) — LARGER -->
+  <rect x="460" y="216" width="62" height="42" rx="5" fill="#4a90d9" opacity="0.92" stroke="#2c5f9e" stroke-width="2" filter="url(#ds5)"/>
+  <text x="491" y="243" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">A2</text>
+
+  <!-- A1 (at MCP — trigger finger) — HIGHLIGHTED RED -->
+  <rect x="648" y="216" width="50" height="42" rx="5" fill="#e05555" opacity="0.92" stroke="#b83030" stroke-width="2" filter="url(#ds5)"/>
+  <text x="673" y="243" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">A1</text>
+
+  <!-- ═══ CRUCIATE PULLEYS (X-shapes) ═══ -->
+  <!-- C3 -->
+  <g opacity="0.75">
+    <line x1="146" y1="220" x2="172" y2="255" stroke="#7ec88b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="172" y1="220" x2="146" y2="255" stroke="#7ec88b" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="159" y="275" text-anchor="middle" fill="#7ec88b" font-size="10" font-weight="600">C3</text>
+
+  <!-- C2 -->
+  <g opacity="0.75">
+    <line x1="318" y1="220" x2="344" y2="255" stroke="#7ec88b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="344" y1="220" x2="318" y2="255" stroke="#7ec88b" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="331" y="275" text-anchor="middle" fill="#7ec88b" font-size="10" font-weight="600">C2</text>
+
+  <!-- C1 -->
+  <g opacity="0.75">
+    <line x1="416" y1="220" x2="442" y2="255" stroke="#7ec88b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="442" y1="220" x2="416" y2="255" stroke="#7ec88b" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="429" y="275" text-anchor="middle" fill="#7ec88b" font-size="10" font-weight="600">C1</text>
+
+  <!-- ═══ PALMAR APONEUROSIS ═══ -->
+  <rect x="768" y="240" width="35" height="30" rx="4" fill="#c084d9" opacity="0.7" stroke="#8a4aad" stroke-width="1.5" filter="url(#ds5)"/>
+  <text x="785" y="260" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">PA</text>
+
+  <!-- ═══ VOLAR PLATES (arcs at joints) ═══ -->
+  <path d="M122,218 Q138,210 156,218" stroke="#e8a44a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M360,216 Q383,204 408,216" stroke="#e8a44a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M635,216 Q647,206 662,216" stroke="#e8a44a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="138" y="210" text-anchor="middle" fill="#e8a44a" font-size="8" font-weight="600">VP</text>
+  <text x="383" y="200" text-anchor="middle" fill="#e8a44a" font-size="8" font-weight="600">VP</text>
+  <text x="648" y="204" text-anchor="middle" fill="#e8a44a" font-size="8" font-weight="600">VP</text>
+
+  <!-- ═══ LABELS (below) ═══ -->
+  <!-- Tendon labels -->
+  <line x1="250" y1="258" x2="250" y2="310" stroke="#789" stroke-width="0.7"/>
+  <text x="250" y="324" text-anchor="middle" fill="#b85525" font-size="10" font-weight="600">FDP</text>
+  <text x="250" y="337" text-anchor="middle" fill="#8899aa" font-size="8">inserts DP base</text>
+
+  <line x1="500" y1="268" x2="560" y2="316" stroke="#789" stroke-width="0.7"/>
+  <text x="563" y="314" fill="#d07848" font-size="10" font-weight="600">FDS</text>
+  <text x="563" y="327" fill="#8899aa" font-size="8">splits at chiasma</text>
+  <text x="563" y="339" fill="#8899aa" font-size="8">inserts MP sides</text>
+
+  <!-- A1 = trigger finger -->
+  <line x1="673" y1="262" x2="673" y2="310" stroke="#789" stroke-width="0.7"/>
+  <text x="673" y="324" text-anchor="middle" fill="#e05555" font-size="10" font-weight="600">Trigger Finger</text>
+  <text x="673" y="337" text-anchor="middle" fill="#cc8888" font-size="9">A1 thickening</text>
+
+  <!-- A2/A4 note -->
+  <line x1="491" y1="262" x2="491" y2="295" stroke="#789" stroke-width="0.7"/>
+  <text x="491" y="308" text-anchor="middle" fill="#4a90d9" font-size="9" font-weight="600">A2 + A4 = strongest</text>
+
+  <!-- PA label -->
+  <line x1="785" y1="274" x2="785" y2="310" stroke="#789" stroke-width="0.7"/>
+  <text x="785" y="324" text-anchor="middle" fill="#c084d9" font-size="9" font-weight="600">Palmar</text>
+  <text x="785" y="336" text-anchor="middle" fill="#c084d9" font-size="9" font-weight="600">Aponeurosis</text>
+
+  <!-- ═══ LEGEND ═══ -->
+  <rect x="15" y="60" width="190" height="62" rx="6" fill="#111825" stroke="#2a3a4a" stroke-width="1"/>
+  <text x="28" y="78" fill="#ccc" font-size="10" font-weight="600">LEGEND</text>
+  <rect x="28" y="86" width="14" height="10" rx="3" fill="#4a90d9"/>
+  <text x="48" y="95" fill="#aaa" font-size="9">Annular (A1–A5)</text>
+  <line x1="125" y1="94" x2="131" y2="86" stroke="#7ec88b" stroke-width="2.5"/>
+  <line x1="131" y1="94" x2="125" y2="86" stroke="#7ec88b" stroke-width="2.5"/>
+  <text x="138" y="95" fill="#aaa" font-size="9">Cruciate (C1–C3)</text>
+  <rect x="28" y="102" width="14" height="10" rx="3" fill="#e05555"/>
+  <text x="48" y="111" fill="#aaa" font-size="9">A1 (trigger site)</text>
+  <line x1="125" y1="108" x2="139" y2="108" stroke="#e8a44a" stroke-width="3"/>
+  <text x="146" y="112" fill="#aaa" font-size="9">Volar Plates</text>
+
+  <text x="430" y="392" text-anchor="middle" fill="#445566" font-size="7">© SonoAtlas / CCMSU — Original diagram</text>
+</svg>
